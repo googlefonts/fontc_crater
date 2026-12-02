@@ -21,12 +21,12 @@
   },
   {
     "configs": {
-      "silnrsi/font-abyssinica/$VIRTUAL/google/fonts/ofl/abyssinicasil/config.yaml": "1f7e65b0e7",
-      "silnrsi/font-akatab/$VIRTUAL/google/fonts/ofl/akatab/config.yaml": "54e989b80b",
-      "silnrsi/font-akatab/$VIRTUAL/google/fonts/ofl/tirra/config.yaml": "faaa0ba74f",
-      "silnrsi/font-alkalami/$VIRTUAL/google/fonts/ofl/alkalami/config.yaml": "aac8fee846",
-      "silnrsi/font-andika/$VIRTUAL/google/fonts/ofl/andika/config.yaml": "ca568520c6",
-      "silnrsi/font-annapurna/$VIRTUAL/google/fonts/ofl/annapurnasil/config.yaml": "5bd915dff1",
+      "googlefonts/font-abyssinica/$VIRTUAL/google/fonts/ofl/abyssinicasil/config.yaml": "1f7e65b0e7",
+      "googlefonts/font-akatab/$VIRTUAL/google/fonts/ofl/akatab/config.yaml": "54e989b80b",
+      "googlefonts/font-akatab/$VIRTUAL/google/fonts/ofl/tirra/config.yaml": "faaa0ba74f",
+      "googlefonts/font-alkalami/$VIRTUAL/google/fonts/ofl/alkalami/config.yaml": "aac8fee846",
+      "googlefonts/font-andika/$VIRTUAL/google/fonts/ofl/andika/config.yaml": "ca568520c6",
+      "googlefonts/font-annapurna/$VIRTUAL/google/fonts/ofl/annapurnasil/config.yaml": "5bd915dff1",
       "silnrsi/font-bjcree/$VIRTUAL/google/fonts/ofl/bjcree/config.yaml": "5f901e4186",
       "silnrsi/font-charis/$VIRTUAL/google/fonts/ofl/charissil/config.yaml": "f99e75143a",
       "silnrsi/font-daibannasil/$VIRTUAL/google/fonts/ofl/daibannasil/config.yaml": "dcf3e10a5a",
@@ -88,7 +88,7 @@
       "itfoundry/kumar/$VIRTUAL/google/fonts/ofl/kumaroneoutline/config.yaml": "551e277f8f",
       "jonpinhorn/shrikhand/$VIRTUAL/google/fonts/ofl/shrikhand/config.yaml": "c11c9b0720",
       "lipiraval/Mogra/$VIRTUAL/google/fonts/ofl/mogra/config.yaml": "048039d237",
-      "mooniak/abhaya-libre-font/$VIRTUAL/google/fonts/ofl/abhayalibre/config.yaml": "ade314aa67",
+      "googlefonts/abhaya-libre-font/$VIRTUAL/google/fonts/ofl/abhayalibre/config.yaml": "ade314aa67",
       "mooniak/yaldevi-font/$VIRTUAL/google/fonts/ofl/yaldevicolombo/config.yaml": "bd4f7c3222"
     },
     "reason": "built with ITF's hindkit, which runs AFDKO's makeotf on UFO masters exported from the .glyphs files, with the repo's GlyphOrderAndAliasDB and features/; Google Fonts ships those builds, so neither uses fontmake, gftools or fontc",
@@ -97,7 +97,7 @@
   {
     "configs": {
       "42dot/42dot-Sans/sources/config_variable.yaml": "d23e87fe44",
-      "42dot/Asta-Sans/sources/config_variable.yaml": "62b8301ac4",
+      "googlefonts/Asta-Sans/sources/config_variable.yaml": "62b8301ac4",
       "Gissio/font_tiny5/sources/config.yaml": "cd350d5028",
       "Gue3bara/Cairo/sources/cairo.yaml": "73d16933c6",
       "Gue3bara/Cairo/sources/cairoplay.yaml": "73d16933c6",
@@ -158,8 +158,8 @@
   },
   {
     "configs": {
-      "aliftype/amiri/$VIRTUAL/google/fonts/ofl/amiri/config.yaml": "04d40ee68c",
-      "aliftype/amiri/$VIRTUAL/google/fonts/ofl/amiriquran/config.yaml": "480bb746e9"
+      "googlefonts/amiri/$VIRTUAL/google/fonts/ofl/amiri/config.yaml": "04d40ee68c",
+      "googlefonts/amiri/$VIRTUAL/google/fonts/ofl/amiriquran/config.yaml": "480bb746e9"
     },
     "reason": "the repo's Makefile compiles each style with scripts/build.py, which adds the matching AmiriLatin UFO and the features from sources/Amiri.fea (and slants the italics); crater builds Amiri.glyphspackage alone",
     "link": "https://github.com/aliftype/amiri/blob/04d40ee68cc6b8cb6870eca81a8a7451165aa95a/Makefile#L34-L61"
@@ -176,7 +176,7 @@
   {
     "configs": {
       "stipub/stixfonts/$VIRTUAL/google/fonts/ofl/stixtwomath/config.yaml": "c4afdf3fa5",
-      "vaishnavimurthy/Akaya-Telivigala/$VIRTUAL/google/fonts/ofl/akayatelivigala/config.yaml": "93b31e45b6"
+      "googlefonts/Akaya-Telivigala/$VIRTUAL/google/fonts/ofl/akayatelivigala/config.yaml": "93b31e45b6"
     },
     "reason": "the repo's build.sh replaces the layout before compiling: STIX's tools/preprocess-ufo.py renames the glyphs and copies GDEF, GSUB, GPOS, MATH and cmap in from STIXTwoMath-Regular.input.ttf; Akaya Telivigala's build.sh swaps the features for includes of Source/Features/*_GSUB.txt and *_GPOS.txt; crater builds the source with its own features",
     "link": "https://github.com/stipub/stixfonts/blob/c4afdf3fa5390159ef24aca1db5e957487c23897/build.sh#L47-L54"
