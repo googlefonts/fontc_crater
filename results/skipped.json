@@ -45,7 +45,7 @@
       "silnrsi/font-nuosu/$VIRTUAL/google/fonts/ofl/nuosusil/config.yaml": "1e9b50a3cb",
       "silnrsi/font-padauk/$VIRTUAL/google/fonts/ofl/padauk/config.yaml": "278b8efb03",
       "silnrsi/font-ramsina/$VIRTUAL/google/fonts/ofl/ramsina/config.yaml": "29f057928d",
-      "silnrsi/font-ruwudu/$VIRTUAL/google/fonts/ofl/ruwudu/config.yaml": "b5aa4e6438",
+      "googlefonts/font-ruwudu/$VIRTUAL/google/fonts/ofl/ruwudu/config.yaml": "b5aa4e6438",
       "silnrsi/font-scheherazade/$VIRTUAL/google/fonts/ofl/scheherazadenew/config.yaml": "60e64560db"
     },
     "reason": "built by SIL's smith (MutatorMath instances, psfufo2ttf, .feax features), and Google Fonts ships SIL's release binaries, so neither uses fontmake, gftools or fontc",
@@ -102,10 +102,10 @@
       "googlefonts/Cairo/sources/cairo.yaml": "73d16933c6",
       "googlefonts/Cairo/sources/cairoplay.yaml": "73d16933c6",
       "RedHatOfficial/Overpass/sources/config.yaml": "c580d28bfa",
-      "TikTok/TikTokSans/sources/config.yaml": "1cfe2b707a",
+      "googlefonts/TikTokSans/sources/config.yaml": "1cfe2b707a",
       "googlefonts/LxgwWenkaiTC/sources/project.yaml": "a5cf76f5bd",
       "aaronbell/signika/sources/config.yaml": "bd066259b5",
-      "arrowtype/shantell-sans/$VIRTUAL/google/fonts/ofl/shantellsans/config.yaml": "68f5eca149",
+      "googlefonts/shantell-sans/$VIRTUAL/google/fonts/ofl/shantellsans/config.yaml": "68f5eca149",
       "googlefonts/sawarabi-mincho/sources/config.yaml": "8bd1525717",
       "googlefonts/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountgriddouble/config.yaml": "af0818eaeb",
       "googlefonts/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountgriddoubleink/config.yaml": "89e7994f73",
@@ -133,7 +133,7 @@
   },
   {
     "configs": {
-      "arrowtype/recursive/$VIRTUAL/google/fonts/ofl/recursive/config.yaml": "071fc21f21"
+      "googlefonts/recursive/$VIRTUAL/google/fonts/ofl/recursive/config.yaml": "071fc21f21"
     },
     "reason": "the UFOs' features.fea includes ./features/*.fea, which the repo's mastering/build_files.py copies next to the UFOs before building; crater builds the committed UFOs, so both compilers fail on the missing includes",
     "link": "https://github.com/arrowtype/recursive/blob/071fc21f217781110d67e8d0bf5021f31cbdcb85/mastering/build_files.py#L64-L68"
