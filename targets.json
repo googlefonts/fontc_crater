@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "fonts_repo_sha": "06bfe0d62a98375cb09c942fa18e68bd32cff057",
+  "fonts_repo_sha": "3be84ecb1cb6f259e6766badc72d86fcb28f5232",
   "sources": [
     {
       "repo_url": "https://github.com/42dot/42dot-Sans",
@@ -1905,11 +1905,6 @@
       "rev": "0c1ce550d14a0a719ea49fcd6992cf5e1027dc6f",
       "config": "google/fonts/ofl/trirong/config.yaml",
       "config_is_external": true
-    },
-    {
-      "repo_url": "https://github.com/calcom/font",
-      "rev": "b833fb1129ba8c62c29b1d9f70861c77204affe2",
-      "config": "sources/config.yaml"
     },
     {
       "repo_url": "https://github.com/canonical/Ubuntu-Sans-Mono-fonts",
@@ -4031,7 +4026,7 @@
     },
     {
       "repo_url": "https://github.com/googlefonts/golos-text",
-      "rev": "cf2e27222937d97c2d858fff0499bcc667a64e9d",
+      "rev": "58e7cb1b36693c4d017c33c2c52dc60027449053",
       "config": "sources/config.yaml"
     },
     {
@@ -6209,11 +6204,6 @@
       "rev": "6176529d05acf654f31e024daad77966319e499d",
       "config": "google/fonts/ofl/chakrapetch/config.yaml",
       "config_is_external": true
-    },
-    {
-      "repo_url": "https://github.com/m4rc1e/Commissioner",
-      "rev": "7f7dc8e9ed7ffeb3f7a91261f2b9549436ab3d02",
-      "config": "sources/config.yml"
     },
     {
       "repo_url": "https://github.com/m4rc1e/Istok-Web",
@@ -8821,6 +8811,11 @@
       "repo_url": "https://github.com/googlefonts/googlesans-flex",
       "rev": "cedf1e9cef08ddf33d711dd259601ea3017b7cd4",
       "config": "sources/config.yaml"
+    },
+    {
+      "repo_url": "https://github.com/kosbarts/Commissioner",
+      "rev": "7fbf3f7d183e3b211a1a027ce8de44f41a87e8c1",
+      "config": "sources/config.yml"
     }
   ]
 }
