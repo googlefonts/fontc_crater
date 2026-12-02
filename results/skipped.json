@@ -89,7 +89,7 @@
       "jonpinhorn/shrikhand/$VIRTUAL/google/fonts/ofl/shrikhand/config.yaml": "c11c9b0720",
       "googlefonts/mogra/$VIRTUAL/google/fonts/ofl/mogra/config.yaml": "048039d237",
       "googlefonts/abhaya-libre-font/$VIRTUAL/google/fonts/ofl/abhayalibre/config.yaml": "ade314aa67",
-      "mooniak/yaldevi-font/$VIRTUAL/google/fonts/ofl/yaldevicolombo/config.yaml": "bd4f7c3222"
+      "googlefonts/yaldevi-font/$VIRTUAL/google/fonts/ofl/yaldevicolombo/config.yaml": "bd4f7c3222"
     },
     "reason": "built with ITF's hindkit, which runs AFDKO's makeotf on UFO masters exported from the .glyphs files, with the repo's GlyphOrderAndAliasDB and features/; Google Fonts ships those builds, so neither uses fontmake, gftools or fontc",
     "link": "https://github.com/itfoundry/hind-vadodara/blob/d1972e4ebebc3a65feef2f66823a83444469ece4/build.py"
@@ -116,7 +116,7 @@
       "googlefonts/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountpropdoubleink/config.yaml": "89e7994f73",
       "googlefonts/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountpropsingle/config.yaml": "af0818eaeb",
       "googlefonts/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountsingle/config.yaml": "af0818eaeb",
-      "rastikerdar/vazirmatn/$VIRTUAL/google/fonts/ofl/vazirmatn/config.yaml": "14f8686945",
+      "googlefonts/vazirmatn/$VIRTUAL/google/fonts/ofl/vazirmatn/config.yaml": "14f8686945",
       "stipub/stixfonts/$VIRTUAL/google/fonts/ofl/stixtwotext/config.yaml": "c4afdf3fa5"
     },
     "reason": "the config's sources are generated at build time (a Makefile, build.sh or a recipe exec step), so crater finds no source to build; left out until we decide how crater may run such steps",
@@ -126,7 +126,7 @@
     "configs": {
       "googlefonts/CactusSerif/$VIRTUAL/google/fonts/ofl/cactusclassicalserif/config.yaml": "a267f9f320",
       "googlefonts/ChocolateSans/$VIRTUAL/google/fonts/ofl/chocolateclassicalsans/config.yaml": "624ecb8064",
-      "MoonlitOwen/ThenKhung/$VIRTUAL/google/fonts/ofl/uoqmunthenkhung/config.yaml": "cdf0805fd0"
+      "googlefonts/ThenKhung/$VIRTUAL/google/fonts/ofl/uoqmunthenkhung/config.yaml": "cdf0805fd0"
     },
     "reason": "the config names the raw FontCreator .ufoz, which the repo's build.sh extracts and repairs with source/fcp_ufo_process.py before building; crater builds the raw export (Cactus Classical Serif and Uoq Mun Then Khung fail on defects that script fixes: public.openTypeMeta dlng/slng stored as strings, class names escaped as @\\MARK)",
     "link": "https://github.com/MoonlitOwen/CactusSerif/blob/a267f9f32087eb9e6a9203c734cb952a64bc05be/source/fcp_ufo_process.py"

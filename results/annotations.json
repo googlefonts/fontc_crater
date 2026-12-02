@@ -144,8 +144,8 @@
       "link": "https://github.com/googlefonts/fontc/issues/1958",
       "also": [
         "googlefonts/Amita/$VIRTUAL/google/fonts/ofl/amita/config.yaml sources/Amita.glyphs?bc05021c47 (default)",
-        "noponies/Turret-Road/$VIRTUAL/google/fonts/ofl/turretroad/config.yaml sources/turret-road.glyphs?c77a268e22 (default)",
-        "noponies/Turret-Road/$VIRTUAL/google/fonts/ofl/turretroad/config.yaml sources/turret-road.glyphs?c77a268e22 (gftools)"
+        "googlefonts/Turret-Road/$VIRTUAL/google/fonts/ofl/turretroad/config.yaml sources/turret-road.glyphs?c77a268e22 (default)",
+        "googlefonts/Turret-Road/$VIRTUAL/google/fonts/ofl/turretroad/config.yaml sources/turret-road.glyphs?c77a268e22 (gftools)"
       ]
     }
   ],
@@ -201,17 +201,17 @@
         "silnrsi/font-nuosu/$VIRTUAL/google/fonts/ofl/nuosusil/config.yaml source/NuosuSIL.designspace?1e9b50a3cb (default)",
         "googlefonts/biryani/$VIRTUAL/google/fonts/ofl/biryani/config.yaml Source Files/Biryani 20150307.glyphs?6f7831d27b (default)",
         "googlefonts/martel_sans/$VIRTUAL/google/fonts/ofl/martelsans/config.yaml Martel Sans Source Files/Martel_Sans_20150305.glyphs?7a536b7ce5 (default)",
-        "mooniak/yaldevi-font/$VIRTUAL/google/fonts/ofl/yaldevicolombo/config.yaml sources/glyphs/final/AyannaNarrow-all.glyphs?bd4f7c3222 (default)",
-        "mooniak/yaldevi-font/$VIRTUAL/google/fonts/ofl/yaldevicolombo/config.yaml sources/glyphs/final/AyannaNarrow-all.glyphs?bd4f7c3222 (gftools)",
+        "googlefonts/yaldevi-font/$VIRTUAL/google/fonts/ofl/yaldevicolombo/config.yaml sources/glyphs/final/AyannaNarrow-all.glyphs?bd4f7c3222 (default)",
+        "googlefonts/yaldevi-font/$VIRTUAL/google/fonts/ofl/yaldevicolombo/config.yaml sources/glyphs/final/AyannaNarrow-all.glyphs?bd4f7c3222 (gftools)",
         "googlefonts/martel/$VIRTUAL/google/fonts/ofl/martel/config.yaml Martel Source Files/Martel 20150306.glyphs?76c161e71b (default)"
       ]
     }
   ],
-  "noponies/Turret-Road/$VIRTUAL/google/fonts/ofl/turretroad/config.yaml sources/turret-road.glyphs?c77a268e22 (default)": [
+  "googlefonts/Turret-Road/$VIRTUAL/google/fonts/ofl/turretroad/config.yaml sources/turret-road.glyphs?c77a268e22 (default)": [
     {
       "text": "fontmake drops in-range instances whose Glyphs 2 width is unset, and wdth=5 gives usWidthClass 1 (glyphsLib/designspaceLib bug)",
       "also": [
-        "noponies/Turret-Road/$VIRTUAL/google/fonts/ofl/turretroad/config.yaml sources/turret-road.glyphs?c77a268e22 (gftools)",
+        "googlefonts/Turret-Road/$VIRTUAL/google/fonts/ofl/turretroad/config.yaml sources/turret-road.glyphs?c77a268e22 (gftools)",
         "googlefonts/martel_sans/$VIRTUAL/google/fonts/ofl/martelsans/config.yaml Martel Sans Source Files/Martel_Sans_20150305.glyphs?7a536b7ce5 (default)",
         "googlefonts/martel/$VIRTUAL/google/fonts/ofl/martel/config.yaml Martel Source Files/Martel 20150306.glyphs?76c161e71b (default)",
         "googlefonts/Amita/$VIRTUAL/google/fonts/ofl/amita/config.yaml sources/Amita.glyphs?bc05021c47 (default)"
@@ -534,7 +534,7 @@
       ]
     }
   ],
-  "nguyentype/vinasans/sources/config.yaml Vina Sans.glyphs?e99f043b35 (default)": [
+  "googlefonts/vinasans/sources/config.yaml Vina Sans.glyphs?e99f043b35 (default)": [
     {
       "text": "buildVariable: false source whose non-exported Black master isn't interpolation-compatible with Moi (19 glyphs); both compilers fail the variable build",
       "link": "https://github.com/googlefonts/fontc/issues/1288"
@@ -586,11 +586,11 @@
       "link": "https://github.com/googlefonts/fontc/issues/1288"
     }
   ],
-  "mooniak/yaldevi-font/$VIRTUAL/google/fonts/ofl/yaldevicolombo/config.yaml sources/glyphs/final/AyannaNarrow-all.glyphs?bd4f7c3222 (default)": [
+  "googlefonts/yaldevi-font/$VIRTUAL/google/fonts/ofl/yaldevicolombo/config.yaml sources/glyphs/final/AyannaNarrow-all.glyphs?bd4f7c3222 (default)": [
     {
       "text": "every instance is SemiCondensed, so fontmake's point wdth axis sits at 87.5 and gives usWidthClass 4; fontc drops the axis and falls back to 5",
       "also": [
-        "mooniak/yaldevi-font/$VIRTUAL/google/fonts/ofl/yaldevicolombo/config.yaml sources/glyphs/final/AyannaNarrow-all.glyphs?bd4f7c3222 (gftools)"
+        "googlefonts/yaldevi-font/$VIRTUAL/google/fonts/ofl/yaldevicolombo/config.yaml sources/glyphs/final/AyannaNarrow-all.glyphs?bd4f7c3222 (gftools)"
       ]
     }
   ],
@@ -670,8 +670,8 @@
         "stipub/stixfonts/$VIRTUAL/google/fonts/ofl/stixtwotext/config.yaml source/STIXTwoTextVF-Roman.designspace?c4afdf3fa5 (gftools)",
         "googlefonts/Anek/sources/AnekTamil/builder.yaml Masters/AnekTamil.designspace?34074c6b40 (default)",
         "googlefonts/Anek/sources/AnekTamil/builder.yaml Masters/AnekTamil.designspace?34074c6b40 (gftools)",
-        "rastikerdar/vazirmatn/$VIRTUAL/google/fonts/ofl/vazirmatn/config.yaml scripts/Vazirmatn.designspace?14f8686945 (default)",
-        "rastikerdar/vazirmatn/$VIRTUAL/google/fonts/ofl/vazirmatn/config.yaml scripts/Vazirmatn.designspace?14f8686945 (gftools)",
+        "googlefonts/vazirmatn/$VIRTUAL/google/fonts/ofl/vazirmatn/config.yaml scripts/Vazirmatn.designspace?14f8686945 (default)",
+        "googlefonts/vazirmatn/$VIRTUAL/google/fonts/ofl/vazirmatn/config.yaml scripts/Vazirmatn.designspace?14f8686945 (gftools)",
         "justvanrossum/nabla/$VIRTUAL/google/fonts/ofl/nabla/config.yaml sources/Nabla.glyphs?2a06e9f735 (gftools)",
         "googlefonts/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountgriddoubleink/config.yaml sources/Bitcount_Template.designspace?89e7994f73 (gftools)",
         "googlefonts/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountgridsingleink/config.yaml sources/Bitcount_Template.designspace?89e7994f73 (gftools)",
@@ -752,14 +752,14 @@
       ]
     }
   ],
-  "CatharsisFonts/Ysabeau/sources/config.yaml Ysabeau-Italic.glyphs?c21395fc7e (default)": [
+  "googlefonts/Ysabeau/sources/config.yaml Ysabeau-Italic.glyphs?c21395fc7e (default)": [
     {
       "text": "mturned's {48} brace layer hangs off Bold while every other glyph's {48} layer hangs off Light; glyphsLib makes one designspace source per (brace, master), so varLib sees two sources at wght=48 ('Locations must be unique'); fontc places brace layers per glyph",
       "link": "https://github.com/googlefonts/glyphsLib/issues/995",
       "also": [
-        "CatharsisFonts/Ysabeau/sources/config.yaml Ysabeau-Italic.glyphs?c21395fc7e (gftools)",
-        "CatharsisFonts/Ysabeau/sources/config.yaml Ysabeau.glyphs?c21395fc7e (default)",
-        "CatharsisFonts/Ysabeau/sources/config.yaml Ysabeau.glyphs?c21395fc7e (gftools)"
+        "googlefonts/Ysabeau/sources/config.yaml Ysabeau-Italic.glyphs?c21395fc7e (gftools)",
+        "googlefonts/Ysabeau/sources/config.yaml Ysabeau.glyphs?c21395fc7e (default)",
+        "googlefonts/Ysabeau/sources/config.yaml Ysabeau.glyphs?c21395fc7e (gftools)"
       ]
     }
   ],
@@ -1109,8 +1109,8 @@
       "link": "https://github.com/googlefonts/glyphsLib/issues/873",
       "also": [
         "googlefonts/Anek/sources/AnekOdia/builder.yaml Masters/AnekOdia.designspace?34074c6b40 (gftools)",
-        "Etcetera-Type-Co/Tourney/Sources/config.yaml Tourney-Italic.glyphs?643f1026ad (default)",
-        "Etcetera-Type-Co/Tourney/Sources/config.yaml Tourney-Italic.glyphs?643f1026ad (gftools)",
+        "googlefonts/Tourney/Sources/config.yaml Tourney-Italic.glyphs?643f1026ad (default)",
+        "googlefonts/Tourney/Sources/config.yaml Tourney-Italic.glyphs?643f1026ad (gftools)",
         "googlefonts/Alegreya/$VIRTUAL/google/fonts/ofl/alegreya/config.yaml sources/Alegreya_Italic.glyphs?1dd6b28b57 (default)",
         "googlefonts/Alegreya/$VIRTUAL/google/fonts/ofl/alegreyasc/config.yaml sources/Alegreya italic.glyphs?d6aedcbb5a (default)",
         "googlefonts/hahmlet/sources/config.yaml Hahmlet.glyphs?1065411449 (default)",
@@ -1382,11 +1382,11 @@
       "text": "google/fonts override builds the raw committed .ufoz and skips the repo's fcp_ufo_process.py repair step, so fontmake fails on FontCreator export defects: meta dlng as a comma-separated string (Cactus) and '@\\BASE' class names in features.fea (Then Khung)",
       "link": "https://github.com/google/fonts/pull/10579",
       "also": [
-        "MoonlitOwen/ThenKhung/$VIRTUAL/google/fonts/ofl/uoqmunthenkhung/config.yaml source/UoqMunThenKhung-Regular.ufoz?cdf0805fd0 (gftools)"
+        "googlefonts/ThenKhung/$VIRTUAL/google/fonts/ofl/uoqmunthenkhung/config.yaml source/UoqMunThenKhung-Regular.ufoz?cdf0805fd0 (gftools)"
       ]
     }
   ],
-  "MoonlitOwen/ThenKhung/$VIRTUAL/google/fonts/ofl/uoqmunthenkhung/config.yaml source/UoqMunThenKhung-Regular.ufoz?cdf0805fd0 (gftools)": [
+  "googlefonts/ThenKhung/$VIRTUAL/google/fonts/ofl/uoqmunthenkhung/config.yaml source/UoqMunThenKhung-Regular.ufoz?cdf0805fd0 (gftools)": [
     {
       "text": "gftools passes the config's extraFontmakeArgs ('--production-names') through to fontc, which rejects '--production-names' (it only has --no-production-names)"
     }
@@ -1495,7 +1495,7 @@
       "text": "the raw FontCreator .ufoz needs the repo's fcp_ufo_process.py, which the google/fonts override skips: Then Khung's FEA uses '@\\BASE'-style class names that feaLib and fea-rs reject, and Cactus's public.openTypeMeta dlng isn't a list of strings, which ufo2ft rejects",
       "link": "https://github.com/google/fonts/pull/10579",
       "also": [
-        "MoonlitOwen/ThenKhung/$VIRTUAL/google/fonts/ofl/uoqmunthenkhung/config.yaml source/UoqMunThenKhung-Regular.ufoz?cdf0805fd0 (default)"
+        "googlefonts/ThenKhung/$VIRTUAL/google/fonts/ofl/uoqmunthenkhung/config.yaml source/UoqMunThenKhung-Regular.ufoz?cdf0805fd0 (default)"
       ]
     }
   ],
@@ -2131,10 +2131,10 @@
         "mashavp/Solway/$VIRTUAL/google/fonts/ofl/solway/config.yaml sources/Solway.glyphs?41e054e457 (gftools: Solway ExtraBold)",
         "mashavp/Solway/$VIRTUAL/google/fonts/ofl/solway/config.yaml sources/Solway.glyphs?41e054e457 (gftools: Solway Medium)",
         "mashavp/Solway/$VIRTUAL/google/fonts/ofl/solway/config.yaml sources/Solway.glyphs?41e054e457 (gftools: Solway Regular)",
-        "mt-funa/Tsukimi-Rounded/$VIRTUAL/google/fonts/ofl/tsukimirounded/config.yaml sources/tsukimi_rounded.glyphs?7199ebaed5 (gftools: Tsukimi Rounded Bold)",
-        "mt-funa/Tsukimi-Rounded/$VIRTUAL/google/fonts/ofl/tsukimirounded/config.yaml sources/tsukimi_rounded.glyphs?7199ebaed5 (gftools: Tsukimi Rounded Medium)",
-        "mt-funa/Tsukimi-Rounded/$VIRTUAL/google/fonts/ofl/tsukimirounded/config.yaml sources/tsukimi_rounded.glyphs?7199ebaed5 (gftools: Tsukimi Rounded Regular)",
-        "mt-funa/Tsukimi-Rounded/$VIRTUAL/google/fonts/ofl/tsukimirounded/config.yaml sources/tsukimi_rounded.glyphs?7199ebaed5 (gftools: Tsukimi Rounded SemiBold)"
+        "googlefonts/Tsukimi-Rounded/$VIRTUAL/google/fonts/ofl/tsukimirounded/config.yaml sources/tsukimi_rounded.glyphs?7199ebaed5 (gftools: Tsukimi Rounded Bold)",
+        "googlefonts/Tsukimi-Rounded/$VIRTUAL/google/fonts/ofl/tsukimirounded/config.yaml sources/tsukimi_rounded.glyphs?7199ebaed5 (gftools: Tsukimi Rounded Medium)",
+        "googlefonts/Tsukimi-Rounded/$VIRTUAL/google/fonts/ofl/tsukimirounded/config.yaml sources/tsukimi_rounded.glyphs?7199ebaed5 (gftools: Tsukimi Rounded Regular)",
+        "googlefonts/Tsukimi-Rounded/$VIRTUAL/google/fonts/ofl/tsukimirounded/config.yaml sources/tsukimi_rounded.glyphs?7199ebaed5 (gftools: Tsukimi Rounded SemiBold)"
       ]
     }
   ],
