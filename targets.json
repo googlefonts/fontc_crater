@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "fonts_repo_sha": "54973e772b061cf85fc1c6944b5f9c58892193e1",
+  "fonts_repo_sha": "0eb16aec6a00290395ebf45207b9836bb42e8cdc",
   "sources": [
     {
       "repo_url": "https://github.com/42dot/42dot-Sans",
@@ -79,7 +79,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/BornaIz/markazitext",
+      "repo_url": "https://github.com/googlefonts/markazitext",
       "rev": "51bb67cce0bb3609f8318077ab0f74b93d365007",
       "config": "sources/config.yaml"
     },
@@ -137,7 +137,7 @@
       "config": "sources/config_display.yaml"
     },
     {
-      "repo_url": "https://github.com/DunwichType/Padyakke_Libre",
+      "repo_url": "https://github.com/googlefonts/Padyakke_Libre",
       "rev": "6b18f969591fb9d4767478137061cdd5b727a6b4",
       "config": "source/builder.yaml"
     },
@@ -186,7 +186,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/EbenSorkin/Merriweather4",
+      "repo_url": "https://github.com/googlefonts/Merriweather4",
       "rev": "e586023aa0fe1dba9a7d4ec80fa8b9e546cb7ecf",
       "config": "sources/config.yaml"
     },
@@ -483,12 +483,12 @@
       "config": "Sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/JAMO-TYPEFACE/Moirai",
+      "repo_url": "https://github.com/googlefonts/Moirai",
       "rev": "2da483959021f384eebc39feb6da1e8cbcdf452d",
       "config": "Sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/JAMO-TYPEFACE/Orbit",
+      "repo_url": "https://github.com/googlefonts/Orbit",
       "rev": "95122395c6d1fda07aebdf36f566a75678bc3bdd",
       "config": "Sources/config.yaml"
     },
@@ -567,7 +567,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/ManiackersDesign/monomaniac",
+      "repo_url": "https://github.com/googlefonts/monomaniac",
       "rev": "2318283d6dbf3cbe50e8eed3c75a17a425e6bd8c",
       "config": "google/fonts/ofl/monomaniacone/config.yaml",
       "config_is_external": true
@@ -925,12 +925,12 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/Manuale",
+      "repo_url": "https://github.com/googlefonts/Manuale",
       "rev": "20a5ab6a0da1c8cb56916d843e50db0ad6b6dfd3",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/MuseoModerno",
+      "repo_url": "https://github.com/googlefonts/MuseoModerno",
       "rev": "ad2f135bea4525cf6d1f14d488593c0fc6ef82db",
       "config": "sources/config.yaml"
     },
@@ -979,7 +979,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/Outfitio/Outfit-Fonts",
+      "repo_url": "https://github.com/googlefonts/Outfit-Fonts",
       "rev": "902773808eb372f70fb34e8946dd1ffe604efc79",
       "config": "sources/config.yaml"
     },
@@ -1009,7 +1009,7 @@
       "config": "source/Proportional/RedHatText/config.yaml"
     },
     {
-      "repo_url": "https://github.com/RingoSeeber/Petrona",
+      "repo_url": "https://github.com/googlefonts/Petrona",
       "rev": "03d4b6dd8af6ecf3a51d3b126bd64e491cb01d18",
       "config": "google/fonts/ofl/petrona/config.yaml",
       "config_is_external": true
@@ -1102,7 +1102,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SorkinType/Menbere",
+      "repo_url": "https://github.com/googlefonts/Menbere",
       "rev": "ab34feb55b02536fd40281b7651ddafbfcabc544",
       "config": "sources/config.yaml"
     },
@@ -1123,7 +1123,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SorkinType/Pinyon",
+      "repo_url": "https://github.com/googlefonts/Pinyon",
       "rev": "91d502f9b3a98c210c54916c356caa534cdc4d70",
       "config": "sources/config.yaml"
     },
@@ -1291,7 +1291,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/Tural/Moderustic",
+      "repo_url": "https://github.com/googlefonts/Moderustic",
       "rev": "6f0d4e1bbc8725b0e8b936a6ae94103f7104defa",
       "config": "sources/config.yaml"
     },
@@ -1302,42 +1302,42 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/TypeTogether/Playpen-Sans",
+      "repo_url": "https://github.com/googlefonts/Playpen-Sans",
       "rev": "12483714650a12591e1914cad7d123e2cadc45e9",
       "config": "sources/config-Hebrew.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/TypeTogether/Playpen-Sans",
+      "repo_url": "https://github.com/googlefonts/Playpen-Sans",
       "rev": "e9de3f5df6328821ed98775d347b8da652fc47fc",
       "config": "sources/config-LGC.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/TypeTogether/Playpen-Sans",
+      "repo_url": "https://github.com/googlefonts/Playpen-Sans",
       "rev": "7a0794f02170021c04930280b39ab405599f5fb2",
       "config": "sources/config-Deva.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/TypeTogether/Playpen-Sans",
+      "repo_url": "https://github.com/googlefonts/Playpen-Sans",
       "rev": "a4829cda744ea7e9ae73c14468a8a5672809f525",
       "config": "sources/config-Arabic.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/TypeTogether/Playpen-Sans",
+      "repo_url": "https://github.com/googlefonts/Playpen-Sans",
       "rev": "edaffec145577d12d6b5439ecb954b9f76a4a9a5",
       "config": "sources/config-Thai.yaml"
     },
     {
-      "repo_url": "https://github.com/TypeTogether/Playwrite",
+      "repo_url": "https://github.com/googlefonts/Playwrite",
       "rev": "02e4e15767f5b6c2109413429fc51879b9507ab4",
       "config": "sources/config.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/TypeTogether/Playwrite",
+      "repo_url": "https://github.com/googlefonts/Playwrite",
       "rev": "fbc8d9790feeba3a5d0c0b4ccdcf246d3c41526e",
       "config": "sources/config.yaml"
     },
@@ -1375,7 +1375,7 @@
       "config": "sources/config.yml"
     },
     {
-      "repo_url": "https://github.com/YADAMSS/Matemasie-Font",
+      "repo_url": "https://github.com/googlefonts/Matemasie-Font",
       "rev": "a6dbde5f9eb448066e8c751ee4c5b4146a7fbc99",
       "config": "sources/config.yaml"
     },
@@ -1469,7 +1469,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/alexeiva/philosopher",
+      "repo_url": "https://github.com/googlefonts/philosopher",
       "rev": "9983715d443b6be727d886cd16bce241cf9ad0b7",
       "config": "sources/config.yaml"
     },
@@ -1597,7 +1597,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/appajid/mallanna",
+      "repo_url": "https://github.com/googlefonts/mallanna",
       "rev": "52b5b8b53bd89d84ecc8a0da7b809ea241c8eb74",
       "config": "google/fonts/ofl/mallanna/config.yaml",
       "config_is_external": true
@@ -1714,7 +1714,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/barnard555/odibeesans",
+      "repo_url": "https://github.com/googlefonts/odibeesans",
       "rev": "c72b102fec681b3b74f025e70a673d2ef4ac664e",
       "config": "google/fonts/ofl/odibeesans/config.yaml",
       "config_is_external": true
@@ -1725,7 +1725,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/benhoepner/National-Park",
+      "repo_url": "https://github.com/googlefonts/National-Park",
       "rev": "ef0531a85a833b90713743639e3c5ffb8e345833",
       "config": "sources/config.yaml"
     },
@@ -1805,13 +1805,13 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cadsondemak/Mali",
+      "repo_url": "https://github.com/googlefonts/Mali",
       "rev": "4f4843c99ad83880f530b33a2ac1d69054c236bf",
       "config": "google/fonts/ofl/mali/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cadsondemak/Niramit",
+      "repo_url": "https://github.com/googlefonts/Niramit",
       "rev": "1b5fd503662d7fb259b0d09ba714d7dace5cefff",
       "config": "google/fonts/ofl/niramit/config.yaml",
       "config_is_external": true
@@ -1859,7 +1859,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cadsondemak/maitree",
+      "repo_url": "https://github.com/googlefonts/maitree",
       "rev": "e530c1fb68e167a5e990b8125e62231cbedfe4be",
       "config": "google/fonts/ofl/maitree/config.yaml",
       "config_is_external": true
@@ -1917,7 +1917,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/carolinashort/MyNerve",
+      "repo_url": "https://github.com/googlefonts/MyNerve",
       "rev": "4220ec76c588d97b43757c5332b0aa45ed9a52f3",
       "config": "sources/config.yaml"
     },
@@ -1927,7 +1927,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/carolinashort/mansalva",
+      "repo_url": "https://github.com/googlefonts/mansalva",
       "rev": "192d65ff2d1560ff6399abde05904d910965d483",
       "config": "sources/config.yaml"
     },
@@ -2080,13 +2080,13 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/cyrealtype/Marko-One",
+      "repo_url": "https://github.com/googlefonts/Marko-One",
       "rev": "d5cfae97a173fc09d182a391fb78dd3d8a727cd8",
       "config": "google/fonts/ofl/markoone/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cyrealtype/Marmelad-Cyrillic",
+      "repo_url": "https://github.com/googlefonts/Marmelad-Cyrillic",
       "rev": "9ddac1c0cbdc888e1c6adae6f34e7db08ec6c187",
       "config": "sources/config.yaml"
     },
@@ -2130,7 +2130,7 @@
       "config": "sources/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/d-sargent/platypi",
+      "repo_url": "https://github.com/googlefonts/platypi",
       "rev": "c204c7ba647cd05f55a68be6973340fa47aa67d1",
       "config": "sources/config.yaml"
     },
@@ -2201,7 +2201,7 @@
       "config": "Source/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/danhhong/Metal",
+      "repo_url": "https://github.com/googlefonts/Metal",
       "rev": "2d74e37de805a7bc4fb3f704897fbfd2f4e0ac7f",
       "config": "Source/builder.yaml"
     },
@@ -2212,17 +2212,17 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/danhhong/Moulpali",
+      "repo_url": "https://github.com/googlefonts/Moulpali",
       "rev": "fdfa5638779a2fe76414b2c1ff449435608df23c",
       "config": "Source/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/danhhong/Nokora",
+      "repo_url": "https://github.com/googlefonts/Nokora",
       "rev": "9c5f991b700b9be3519315a854a7b986e6877ace",
       "config": "Source/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/danhhong/OdorMeanChey",
+      "repo_url": "https://github.com/googlefonts/OdorMeanChey",
       "rev": "aef50fea8910e7982fde427d114d8cfd6ccbbb9e",
       "config": "Source/builder.yaml"
     },
@@ -2301,7 +2301,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/dnlzqn/nata-sans",
+      "repo_url": "https://github.com/googlefonts/nata-sans",
       "rev": "dd4741f58266ea26270ff1e487856b1ea73eb5b8",
       "config": "config.yaml"
     },
@@ -2352,7 +2352,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/duongtrtype/DTPhudu",
+      "repo_url": "https://github.com/googlefonts/DTPhudu",
       "rev": "338aed71470e70e6d00a919489ca7da21792e7e6",
       "config": "sources/config.yaml"
     },
@@ -2367,7 +2367,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/eifetx/Pixelify-Sans",
+      "repo_url": "https://github.com/googlefonts/Pixelify-Sans",
       "rev": "39df74aba80df8157546034b878e8be1eb565ced",
       "config": "sources/config.yaml"
     },
@@ -2444,7 +2444,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/Pathway-Variable-Font",
+      "repo_url": "https://github.com/googlefonts/Pathway-Variable-Font",
       "rev": "4fa691f3898690d1f485839743ace01c5e6410da",
       "config": "sources/config.yaml"
     },
@@ -2542,39 +2542,39 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/mate",
+      "repo_url": "https://github.com/googlefonts/mate",
       "rev": "2ea8febc952610379af663b1651411493d34beea",
       "config": "sources/mate.yaml"
     },
     {
-      "repo_url": "https://github.com/etunni/mate",
+      "repo_url": "https://github.com/googlefonts/mate",
       "rev": "2ea8febc952610379af663b1651411493d34beea",
       "config": "sources/matesc.yaml"
     },
     {
-      "repo_url": "https://github.com/etunni/merienda",
+      "repo_url": "https://github.com/googlefonts/merienda",
       "rev": "15f2f36d29595fa3dd6cf068323ef44bc0713b56",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/etunni/offside",
+      "repo_url": "https://github.com/googlefonts/offside",
       "rev": "025804545334bb6270119f43fb8fe7d05b31cd7d",
       "config": "google/fonts/ofl/offside/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/orienta",
+      "repo_url": "https://github.com/googlefonts/orienta",
       "rev": "18d3b4ce823c8a5b374023c559cf6d2b2bd505a2",
       "config": "google/fonts/ofl/orienta/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/paprika",
+      "repo_url": "https://github.com/googlefonts/paprika",
       "rev": "4297101a8717fd9ee5795b693f37f3c80bdd3d68",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/etunni/pathway-gothic",
+      "repo_url": "https://github.com/googlefonts/pathway-gothic",
       "rev": "cb77ed5f79d4572096191b7c7dfb157b65abf748",
       "config": "google/fonts/ofl/pathwaygothicone/config.yaml",
       "config_is_external": true
@@ -2604,7 +2604,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/evilmartians/mono",
+      "repo_url": "https://github.com/googlefonts/mono",
       "rev": "17865aac562a1a800888de6604f7251f135cf3b5",
       "config": "sources/config.yaml"
     },
@@ -2615,7 +2615,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/floriankarsten/montagu-slab",
+      "repo_url": "https://github.com/googlefonts/montagu-slab",
       "rev": "317bc2344f39f20620fae2424afc645aff7ab0ef",
       "config": "sources/glyphs-decomposed/config.yml"
     },
@@ -5779,7 +5779,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/huertatipografica/piazzolla",
+      "repo_url": "https://github.com/googlefonts/piazzolla",
       "rev": "fbd775f98a0a27570de0eaf20206860021c68b6b",
       "config": "google/fonts/ofl/piazzolla/config.yaml",
       "config_is_external": true
@@ -6028,7 +6028,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/jobosonchisa/ojuju",
+      "repo_url": "https://github.com/googlefonts/ojuju",
       "rev": "61052b2801035d3011c87708bd3367eeabd0bb82",
       "config": "sources/config.yaml"
     },
@@ -6095,7 +6095,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/kosbarts/Oi",
+      "repo_url": "https://github.com/googlefonts/Oi",
       "rev": "bd7ccfa844054ec4a0b2b17e56c33830646668ea",
       "config": "sources/config.yaml"
     },
@@ -6178,7 +6178,7 @@
       "config": "LINESeedJP/sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/lipiraval/Mogra",
+      "repo_url": "https://github.com/googlefonts/mogra",
       "rev": "048039d237a99cd102ce254615cba9818c75c711",
       "config": "google/fonts/ofl/mogra/config.yaml",
       "config_is_external": true
@@ -6369,7 +6369,7 @@
       "config": "sources/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/mooniak/maname-font",
+      "repo_url": "https://github.com/googlefonts/maname-font",
       "rev": "626ceee1311626c5240a68b0ef27722f44c374af",
       "config": "sources/config.yaml"
     },
@@ -6397,12 +6397,12 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/mozilla/mozilla-headline-type",
+      "repo_url": "https://github.com/googlefonts/mozilla-headline-type",
       "rev": "a6ff8ec6ceb014463fe16e6eaeb158ae0af60879",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/mozilla/mozilla-text-type",
+      "repo_url": "https://github.com/googlefonts/mozilla-text-type",
       "rev": "5ff275ec4906665df3126ad88c70ffd19d770335",
       "config": "sources/config.yaml"
     },
@@ -6425,7 +6425,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/nagamaki008/NewTegomin",
+      "repo_url": "https://github.com/googlefonts/NewTegomin",
       "rev": "955803d27527edbfb9a416f765b6144215c250df",
       "config": "google/fonts/ofl/newtegomin/config.yaml",
       "config_is_external": true
@@ -6442,12 +6442,12 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/namelatype/Marhey",
+      "repo_url": "https://github.com/googlefonts/Marhey",
       "rev": "535eeb5a3f4dee825fdaf13d84075b212d969f8d",
       "config": "source/config.yaml"
     },
     {
-      "repo_url": "https://github.com/nermink99/Nerko",
+      "repo_url": "https://github.com/googlefonts/Nerko",
       "rev": "62c2998197eaa09664ca1e0605fa4cfd273ac8bf",
       "config": "google/fonts/ofl/nerkoone/config.yaml",
       "config_is_external": true
@@ -7763,7 +7763,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/positype/Murecho-Project",
+      "repo_url": "https://github.com/googlefonts/Murecho-Project",
       "rev": "0efba44c1c504efe50edc3ae30da5840461e5d49",
       "config": "sources/config.yaml"
     },
@@ -7773,7 +7773,7 @@
       "config": "sources/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/productiontype/NewsReader",
+      "repo_url": "https://github.com/googlefonts/Newsreader",
       "rev": "1ece6a8bfe5db1a2b90c76cc1fe5d3b2eed5dcf3",
       "config": "google/fonts/ofl/newsreader/config.yaml",
       "config_is_external": true
@@ -7811,7 +7811,7 @@
       "config": "sources/sanscondensed.yaml"
     },
     {
-      "repo_url": "https://github.com/redstonedesign/parkinsans",
+      "repo_url": "https://github.com/googlefonts/parkinsans",
       "rev": "9b5ec433f1944dfc0453ef3ce15f67a0649c13b0",
       "config": "sources/config.yaml"
     },
@@ -7953,7 +7953,7 @@
       "config": "sources/config-jersey25.yaml"
     },
     {
-      "repo_url": "https://github.com/scfried/soft-type-micro",
+      "repo_url": "https://github.com/googlefonts/soft-type-micro",
       "rev": "a5a61b057a6804ea75840f2b9f31cfb339652e58",
       "config": "sources/config.yaml"
     },
@@ -7983,7 +7983,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/sevmeyer/oxanium",
+      "repo_url": "https://github.com/googlefonts/oxanium",
       "rev": "a8f39e0c71186190027a093e9001459410192d1e",
       "config": "google/fonts/ofl/oxanium/config.yaml",
       "config_is_external": true
@@ -7995,7 +7995,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/shibuyafont/Palette-mosaic-font-mono",
+      "repo_url": "https://github.com/googlefonts/Palette-mosaic-font-mono",
       "rev": "461da4c5f2ca2d38a590d27468252b9b4a54e31f",
       "config": "google/fonts/ofl/palettemosaic/config.yaml",
       "config_is_external": true
@@ -8122,7 +8122,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/silnrsi/font-mingzat",
+      "repo_url": "https://github.com/googlefonts/font-mingzat",
       "rev": "613ac08e03fe5cecd4a3cdb636775f4ce33225dd",
       "config": "google/fonts/ofl/mingzat/config.yaml",
       "config_is_external": true
@@ -8196,7 +8196,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/slavonic/Monomakh",
+      "repo_url": "https://github.com/googlefonts/Monomakh",
       "rev": "5131e23dcd584741d7481ecbd3e81a8cb3eea871",
       "config": "sources/config.yaml"
     },
@@ -8282,7 +8282,7 @@
       "config": "Sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/suman51284/Mina",
+      "repo_url": "https://github.com/googlefonts/Mina",
       "rev": "20350840b9a0b08d7855d22e2890c3ed93237edd",
       "config": "google/fonts/ofl/mina/config.yaml",
       "config_is_external": true
@@ -8341,7 +8341,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/thegraphicant/Matangi",
+      "repo_url": "https://github.com/googlefonts/Matangi",
       "rev": "a806f5ac9093cab670d0ce25a2cf5639bcc000ca",
       "config": "sources/config.yaml"
     },
@@ -8428,7 +8428,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/tokotype/Mohave-Typefaces",
+      "repo_url": "https://github.com/googlefonts/Mohave-Typefaces",
       "rev": "703dda9b4da22ec66dd2a09cc492f6228401147a",
       "config": "sources/config.yaml"
     },
@@ -8444,17 +8444,17 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/typeassociates/MomoSignature",
+      "repo_url": "https://github.com/googlefonts/MomoSignature",
       "rev": "c3ba208abfc2d6e661da920121653f0557bae611",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/typeassociates/MomoTrustDisplay",
+      "repo_url": "https://github.com/googlefonts/MomoTrustDisplay",
       "rev": "33a85fe93dfe2ee4ee1cc0fe853f08b6a12d1815",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/typeassociates/MomoTrustSans",
+      "repo_url": "https://github.com/googlefonts/MomoTrustSans",
       "rev": "35a9521152ca14fd2a4300902519a3c00706dd5b",
       "config": "sources/config.yaml"
     },
@@ -8476,13 +8476,13 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/typeoff/martel",
+      "repo_url": "https://github.com/googlefonts/martel",
       "rev": "76c161e71bc7c8c9304b4b6c468e9dd2ddc34661",
       "config": "google/fonts/ofl/martel/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/typeoff/martel_sans",
+      "repo_url": "https://github.com/googlefonts/martel_sans",
       "rev": "7a536b7ce5f6059665d45bfff7c24bee414c1fd1",
       "config": "google/fonts/ofl/martelsans/config.yaml",
       "config_is_external": true
@@ -8572,7 +8572,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/vladimirnikolic1/NewAmsterdam",
+      "repo_url": "https://github.com/googlefonts/NewAmsterdam",
       "rev": "7a82ccc566f424481f09cb1ee0b1f43e42cf59fa",
       "config": "sources/config.yaml"
     },
