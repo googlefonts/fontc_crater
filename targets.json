@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "fonts_repo_sha": "0eb16aec6a00290395ebf45207b9836bb42e8cdc",
+  "fonts_repo_sha": "d7397a67b475b17aeecdb65735337caf3f3be0f4",
   "sources": [
     {
       "repo_url": "https://github.com/42dot/42dot-Sans",
@@ -406,7 +406,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Gue3bara/Rakkas",
+      "repo_url": "https://github.com/googlefonts/Rakkas",
       "rev": "2c9d43f87fb569b61c468ad82d8688c6904ac840",
       "config": "google/fonts/ofl/rakkas/config.yaml",
       "config_is_external": true
@@ -1203,7 +1203,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/ThomasJockin/QuicksandFamily",
+      "repo_url": "https://github.com/googlefonts/QuicksandFamily",
       "rev": "02ead1c009102a433b9cd155f611df1e5f49bd9c",
       "config": "google/fonts/ofl/quicksand/config.yaml",
       "config_is_external": true
@@ -1474,7 +1474,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/alexeiva/poiretone",
+      "repo_url": "https://github.com/googlefonts/poiretone",
       "rev": "74eec8d29c9b5179cbd63b1c3d152233aa537123",
       "config": "google/fonts/ofl/poiretone/config.yaml",
       "config_is_external": true
@@ -1938,7 +1938,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cbcrc/radiocanadafonts",
+      "repo_url": "https://github.com/googlefonts/radiocanadafonts",
       "rev": "61a4efa847d6361be8e9cd3c656b3256b29d4ff4",
       "config": "sources/config.yaml"
     },
@@ -2091,12 +2091,12 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/cyrealtype/Podkova",
+      "repo_url": "https://github.com/googlefonts/Podkova",
       "rev": "e321080f4bfe74e7b14b4e928880c495f8b40675",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/cyrealtype/Prata",
+      "repo_url": "https://github.com/googlefonts/Prata",
       "rev": "db5f3799a47eb51bbfe0cb572986d26b37f8ec9e",
       "config": "google/fonts/ofl/prata/config.yaml",
       "config_is_external": true
@@ -2227,7 +2227,7 @@
       "config": "Source/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/danhhong/Preahvihear",
+      "repo_url": "https://github.com/googlefonts/Preahvihear",
       "rev": "86b9102c4580df7b52e3320d835ab2ded591dd15",
       "config": "Source/builder.yaml"
     },
@@ -2660,7 +2660,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/fontworks-fonts/Rampart",
+      "repo_url": "https://github.com/googlefonts/Rampart",
       "rev": "3f5fe9d544c290f6fc7c2176976ee7fe6ce14fbb",
       "config": "google/fonts/ofl/rampartone/config.yaml",
       "config_is_external": true
@@ -2716,7 +2716,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/go108go/Potta",
+      "repo_url": "https://github.com/googlefonts/Potta",
       "rev": "574738ac030a0551d675056dc56166fddbcad53c",
       "config": "google/fonts/ofl/pottaone/config.yaml",
       "config_is_external": true
@@ -5875,7 +5875,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/itfoundry/Poppins",
+      "repo_url": "https://github.com/googlefonts/Poppins",
       "rev": "738d9d691b66f1ad917123c58df104d16c74e1a7",
       "config": "google/fonts/ofl/poppins/config.yaml",
       "config_is_external": true
@@ -6110,7 +6110,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/kosmynkab/Poltawski-Nowy",
+      "repo_url": "https://github.com/googlefonts/Poltawski-Nowy",
       "rev": "4d541846c51c5267937a06fd5da9ab7837be166f",
       "config": "sources/config.yaml"
     },
@@ -7634,22 +7634,22 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/octaviopardo/Protest",
+      "repo_url": "https://github.com/googlefonts/Protest",
       "rev": "094e74050a0547c8decd760b4f926321a5e72c6e",
       "config": "sources/config-Guerrilla.yaml"
     },
     {
-      "repo_url": "https://github.com/octaviopardo/Protest",
+      "repo_url": "https://github.com/googlefonts/Protest",
       "rev": "094e74050a0547c8decd760b4f926321a5e72c6e",
       "config": "sources/config-Revolution.yaml"
     },
     {
-      "repo_url": "https://github.com/octaviopardo/Protest",
+      "repo_url": "https://github.com/googlefonts/Protest",
       "rev": "094e74050a0547c8decd760b4f926321a5e72c6e",
       "config": "sources/config-Riot.yaml"
     },
     {
-      "repo_url": "https://github.com/octaviopardo/Protest",
+      "repo_url": "https://github.com/googlefonts/Protest",
       "rev": "094e74050a0547c8decd760b4f926321a5e72c6e",
       "config": "sources/config-Strike.yaml"
     },
@@ -7837,7 +7837,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/rosettatype/yrsa-rasa",
+      "repo_url": "https://github.com/googlefonts/yrsa-rasa",
       "rev": "ec1d6aa68525da0859a43048228aef2c5bff3b40",
       "config": "google/fonts/ofl/yrsa/config.yaml",
       "config_is_external": true
@@ -8201,7 +8201,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/slavonic/Ponomar",
+      "repo_url": "https://github.com/googlefonts/Ponomar",
       "rev": "a3023c5d838ee65b5617f3f9179269160bd177e5",
       "config": "sources/config.yaml"
     },
@@ -8211,7 +8211,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/slavonic/pochaevsk",
+      "repo_url": "https://github.com/googlefonts/Pochaevsk",
       "rev": "2117e7362d9b465ff0ac1850b535860d43d05f1d",
       "config": "sources/config.yaml"
     },
@@ -8433,7 +8433,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/tokotype/PlusJakartaSans",
+      "repo_url": "https://github.com/googlefonts/PlusJakartaSans",
       "rev": "163c006ff169bbb932757276b98a26f36a1409d8",
       "config": "sources/config.yaml"
     },
@@ -8519,7 +8519,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/uswds/public-sans",
+      "repo_url": "https://github.com/googlefonts/public-sans",
       "rev": "c7923167a592d941646f99fb7b5fba17aa7d69e1",
       "config": "google/fonts/ofl/publicsans/config.yaml",
       "config_is_external": true

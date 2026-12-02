@@ -548,11 +548,11 @@
       ]
     }
   ],
-  "octaviopardo/Protest/sources/config-Revolution.yaml ProtestRevolution.glyphs?094e74050a (gftools)": [
+  "googlefonts/Protest/sources/config-Revolution.yaml ProtestRevolution.glyphs?094e74050a (gftools)": [
     {
       "text": "fontmake's post-compile subsetter (triggered by an instance 'Remove Glyphs' list of nonexistent glyphs) prunes an unreferenced lookup and latn LangSys records identical to the default",
       "also": [
-        "octaviopardo/Protest/sources/config-Revolution.yaml ProtestRevolution.glyphs?094e74050a (default)"
+        "googlefonts/Protest/sources/config-Revolution.yaml ProtestRevolution.glyphs?094e74050a (default)"
       ]
     }
   ],
@@ -935,8 +935,8 @@
         "huertatipografica/sarala/$VIRTUAL/google/fonts/ofl/sarala/config.yaml Sarala.glyphs?7779e0c9eb (default)",
         "huertatipografica/sura/$VIRTUAL/google/fonts/ofl/sura/config.yaml Sura.glyphs?d20d15fe0d (default)",
         "googlefonts/CabinSketch/$VIRTUAL/google/fonts/ofl/cabinsketch/config.yaml sources/CabinSketch.glyphs?f74674fd7b (default)",
-        "itfoundry/Poppins/$VIRTUAL/google/fonts/ofl/poppins/config.yaml masters/Poppins Devanagari.glyphs?738d9d691b (default)",
-        "itfoundry/Poppins/$VIRTUAL/google/fonts/ofl/poppins/config.yaml masters/Poppins.glyphs?738d9d691b (default)",
+        "googlefonts/Poppins/$VIRTUAL/google/fonts/ofl/poppins/config.yaml masters/Poppins Devanagari.glyphs?738d9d691b (default)",
+        "googlefonts/Poppins/$VIRTUAL/google/fonts/ofl/poppins/config.yaml masters/Poppins.glyphs?738d9d691b (default)",
         "googlefonts/kalam/$VIRTUAL/google/fonts/ofl/kalam/config.yaml masters/Kalam.glyphs?03a4d8a338 (default)",
         "googlefonts/Bellota-Font/$VIRTUAL/google/fonts/ofl/bellota/config.yaml src/Bellota.glyphs?db900d2710 (default)",
         "googlefonts/Chakra-Petch/$VIRTUAL/google/fonts/ofl/chakrapetch/config.yaml source/Chakra Petch.glyphs?6176529d05 (default)",
@@ -960,7 +960,7 @@
     {
       "text": "static-only family: Google Fonts ships statics, but the config lacks buildVariable: false, so gftools builds a variable font from masters that were never interpolation-compatible; both compilers fail",
       "also": [
-        "itfoundry/Poppins/$VIRTUAL/google/fonts/ofl/poppins/config.yaml masters/Poppins.glyphs?738d9d691b (gftools)",
+        "googlefonts/Poppins/$VIRTUAL/google/fonts/ofl/poppins/config.yaml masters/Poppins.glyphs?738d9d691b (gftools)",
         "itfoundry/kumar/$VIRTUAL/google/fonts/ofl/kumarone/config.yaml masters/Kumar One.glyphs?3192a79a79 (gftools)",
         "itfoundry/kumar/$VIRTUAL/google/fonts/ofl/kumaroneoutline/config.yaml masters/Kumar One.glyphs?3192a79a79 (gftools)",
         "m4rc1e/Istok-Web/$VIRTUAL/google/fonts/ofl/istokweb/config.yaml sources/IstokWeb-Italic.glyphs?f995ade617 (gftools)",
@@ -1339,7 +1339,7 @@
         "googlefonts/CrimsonPro/sources/config.yaml CrimsonPro.glyphs?24e8f7bf59 (gftools)",
         "googlefonts/El-Messiri/sources/config.yaml ElMessiri.glyphs?553b98d8e3 (gftools)",
         "googlefonts/Lemonada/sources/config.yaml Lemonada.glyphs?21a53a1760 (gftools)",
-        "cyrealtype/Podkova/sources/config.yaml Podkova.glyphs?e321080f4b (gftools)",
+        "googlefonts/Podkova/sources/config.yaml Podkova.glyphs?e321080f4b (gftools)",
         "googlefonts/changa-vf/sources/config.yaml Changa.glyphs?fb3207d4fe (gftools)"
       ]
     }
@@ -1513,7 +1513,7 @@
       ]
     }
   ],
-  "itfoundry/Poppins/$VIRTUAL/google/fonts/ofl/poppins/config.yaml masters/Poppins Devanagari.glyphs?738d9d691b (gftools)": [
+  "googlefonts/Poppins/$VIRTUAL/google/fonts/ofl/poppins/config.yaml masters/Poppins Devanagari.glyphs?738d9d691b (gftools)": [
     {
       "text": "static-only family (Google Fonts ships ITF's 18 statics), but the google/fonts config says buildVariable: true, so gftools builds a VF from Poppins Devanagari's upright and italic masters, which aren't interpolation-compatible; both compilers fail"
     }
@@ -2318,11 +2318,11 @@
       ]
     }
   ],
-  "Gue3bara/Rakkas/$VIRTUAL/google/fonts/ofl/rakkas/config.yaml Rakkas_SourceFiles/Rakkas.glyphs?2c9d43f87f (default)": [
+  "googlefonts/Rakkas/$VIRTUAL/google/fonts/ofl/rakkas/config.yaml Rakkas_SourceFiles/Rakkas.glyphs?2c9d43f87f (default)": [
     {
       "text": "numbered mark anchor _top_2 on wasla-ar, hamzaabove-ar and madda-ar: ufo2ft and fontc both reject it ('mark anchor cannot be numbered')",
       "also": [
-        "Gue3bara/Rakkas/$VIRTUAL/google/fonts/ofl/rakkas/config.yaml Rakkas_SourceFiles/Rakkas.glyphs?2c9d43f87f (gftools)"
+        "googlefonts/Rakkas/$VIRTUAL/google/fonts/ofl/rakkas/config.yaml Rakkas_SourceFiles/Rakkas.glyphs?2c9d43f87f (gftools)"
       ]
     }
   ],
