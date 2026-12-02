@@ -75,7 +75,7 @@
   },
   {
     "configs": {
-      "itfoundry/Poppins/$VIRTUAL/google/fonts/ofl/poppins/config.yaml": "738d9d691b",
+      "googlefonts/Poppins/$VIRTUAL/google/fonts/ofl/poppins/config.yaml": "738d9d691b",
       "itfoundry/hind-colombo/$VIRTUAL/google/fonts/ofl/hindcolombo/config.yaml": "3cf4e8b840",
       "googlefonts/hind-guntur/$VIRTUAL/google/fonts/ofl/hindguntur/config.yaml": "d1f95f8d9a",
       "itfoundry/hind-jalandhar/$VIRTUAL/google/fonts/ofl/hindjalandhar/config.yaml": "6d0af0d80b",
