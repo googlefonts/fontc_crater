@@ -223,8 +223,8 @@
       "text": "non-identical feature files across UFO sources that the feature merge can't reconcile (named/contextual lookups or GSUB differ between masters)",
       "link": "https://github.com/googlefonts/fontc/issues/1552",
       "also": [
-        "silnrsi/font-harmattan/$VIRTUAL/google/fonts/ofl/harmattan/config.yaml source/Harmattan.designspace?b8d089bdb2 (default)",
-        "silnrsi/font-harmattan/$VIRTUAL/google/fonts/ofl/harmattan/config.yaml source/Harmattan.designspace?b8d089bdb2 (gftools)",
+        "googlefonts/font-harmattan/$VIRTUAL/google/fonts/ofl/harmattan/config.yaml source/Harmattan.designspace?b8d089bdb2 (default)",
+        "googlefonts/font-harmattan/$VIRTUAL/google/fonts/ofl/harmattan/config.yaml source/Harmattan.designspace?b8d089bdb2 (gftools)",
         "silnrsi/font-padauk/$VIRTUAL/google/fonts/ofl/padauk/config.yaml source/Padauk.designspace?278b8efb03 (default)",
         "silnrsi/font-ruwudu/$VIRTUAL/google/fonts/ofl/ruwudu/config.yaml source/Ruwudu.designspace?b5aa4e6438 (default)",
         "silnrsi/font-ruwudu/$VIRTUAL/google/fonts/ofl/ruwudu/config.yaml source/Ruwudu.designspace?b5aa4e6438 (gftools)",
@@ -413,11 +413,11 @@
       ]
     }
   ],
-  "productiontype/Georama/sources/builder.yaml Georama-Italic.designspace?1b063b6256 (default)": [
+  "googlefonts/Georama/sources/builder.yaml Georama-Italic.designspace?1b063b6256 (default)": [
     {
       "text": "variable anchors: feaLib round-trips the user-space location to 0.5000000000000001 and flips an exact .5 tie (fontmake-side)",
       "also": [
-        "productiontype/Georama/sources/builder.yaml Georama-Italic.designspace?1b063b6256 (gftools)"
+        "googlefonts/Georama/sources/builder.yaml Georama-Italic.designspace?1b063b6256 (gftools)"
       ]
     }
   ],
@@ -475,11 +475,11 @@
       ]
     }
   ],
-  "rosettatype/handjet/$VIRTUAL/google/fonts/ofl/handjet/config.yaml sources/Handjet.glyphs?3918b7798e (default)": [
+  "googlefonts/handjet/$VIRTUAL/google/fonts/ofl/handjet/config.yaml sources/Handjet.glyphs?3918b7798e (default)": [
     {
       "text": "brace layers outside a point axis's range collapse onto one normalized location; fontc errors, fontmake ignores the out-of-range layers (fix on branch drop-out-of-range-brace-layers)",
       "also": [
-        "rosettatype/handjet/$VIRTUAL/google/fonts/ofl/handjet/config.yaml sources/Handjet.glyphs?3918b7798e (gftools)"
+        "googlefonts/handjet/$VIRTUAL/google/fonts/ofl/handjet/config.yaml sources/Handjet.glyphs?3918b7798e (gftools)"
       ]
     }
   ],
@@ -502,8 +502,8 @@
       "text": "overlapping kerning groups: norad refuses to load them, ufoLib/ufo2ft accept them (norad opt-in on an unreleased branch)",
       "also": [
         "googlefonts/Tilt-Fonts/$VIRTUAL/google/fonts/ofl/tiltneon/config.yaml sources/Tilt Neon/Rotated/TiltNeon[XROT,YROT].designspace?0773dc9f49 (gftools)",
-        "liamspradlin/Girassol-Display/$VIRTUAL/google/fonts/ofl/girassol/config.yaml sources/Girassol-Regular.ufo?cc8fa1b5a1 (default)",
-        "liamspradlin/Girassol-Display/$VIRTUAL/google/fonts/ofl/girassol/config.yaml sources/Girassol-Regular.ufo?cc8fa1b5a1 (gftools)"
+        "googlefonts/Girassol-Display/$VIRTUAL/google/fonts/ofl/girassol/config.yaml sources/Girassol-Regular.ufo?cc8fa1b5a1 (default)",
+        "googlefonts/Girassol-Display/$VIRTUAL/google/fonts/ofl/girassol/config.yaml sources/Girassol-Regular.ufo?cc8fa1b5a1 (gftools)"
       ]
     }
   ],
@@ -877,7 +877,7 @@
         "googlefonts/balsamiqsans/sources/config.yaml glyphs/BalsamiqSans-Roman.glyphs?b1dca64c3c (default)",
         "googlefonts/Bai-Jamjuree/$VIRTUAL/google/fonts/ofl/baijamjuree/config.yaml source/Baijam.glyphs?e35cafdf69 (default)",
         "googlefonts/Charm/$VIRTUAL/google/fonts/ofl/charm/config.yaml source/Charm.glyphs?873c551602 (default)",
-        "cadsondemak/Fah-Kwang/$VIRTUAL/google/fonts/ofl/fahkwang/config.yaml source/Fahkwang.glyphs?7b16186dad (default)",
+        "googlefonts/Fah-Kwang/$VIRTUAL/google/fonts/ofl/fahkwang/config.yaml source/Fahkwang.glyphs?7b16186dad (default)",
         "cadsondemak/K2D/$VIRTUAL/google/fonts/ofl/k2d/config.yaml source/K2D.glyphs?5df785dc3b (default)",
         "cadsondemak/Kodchasan/$VIRTUAL/google/fonts/ofl/kodchasan/config.yaml source/Kodchasan-Master.glyphs?d68c1268f9 (default)",
         "cadsondemak/Koho/$VIRTUAL/google/fonts/ofl/koho/config.yaml source/KoHo-Master.glyphs?066267ad87 (default)",
@@ -942,7 +942,7 @@
         "googlefonts/Chakra-Petch/$VIRTUAL/google/fonts/ofl/chakrapetch/config.yaml source/Chakra Petch.glyphs?6176529d05 (default)",
         "m4rc1e/Istok-Web/$VIRTUAL/google/fonts/ofl/istokweb/config.yaml sources/IstokWeb-Italic.glyphs?f995ade617 (default)",
         "m4rc1e/Istok-Web/$VIRTUAL/google/fonts/ofl/istokweb/config.yaml sources/IstokWeb.glyphs?f995ade617 (default)",
-        "meirsadan/david-libre/sources/config.yaml DavidLibre.glyphs?15496c1be7 (default)",
+        "googlefonts/david-libre/sources/config.yaml DavidLibre.glyphs?15496c1be7 (default)",
         "noponies/sulphur-point/$VIRTUAL/google/fonts/ofl/sulphurpoint/config.yaml sources/sulphur-point.glyphs?2c1a600846 (default)",
         "productiontype/Spectral/sources/config.yaml Spectral-Italic.designspace?dbc06862d7 (default)",
         "googlefonts/font-andika/$VIRTUAL/google/fonts/ofl/andika/config.yaml source/AndikaItalic.designspace?ca568520c6 (default)",
@@ -950,9 +950,9 @@
         "googlefonts/font-annapurna/$VIRTUAL/google/fonts/ofl/annapurnasil/config.yaml source/AnnapurnaSIL-RB.designspace?5bd915dff1 (default)",
         "googlefonts/font-charis/$VIRTUAL/google/fonts/ofl/charissil/config.yaml source/CharisSILItalic.designspace?258e532625 (default)",
         "googlefonts/font-charis/$VIRTUAL/google/fonts/ofl/charissil/config.yaml source/CharisSILRoman.designspace?258e532625 (default)",
-        "smc/Gayathri/$VIRTUAL/google/fonts/ofl/gayathri/config.yaml sources/Gayathri.designspace?5ad0cb435b (default)",
-        "weiweihuanghuang/fragment-mono/$VIRTUAL/google/fonts/ofl/fragmentmono/config.yaml sources/Fragment-Mono.glyphs?3ff027831f (default)",
-        "weiweihuanghuang/fragment-mono/$VIRTUAL/google/fonts/ofl/fragmentmonosc/config.yaml sources/Fragment-Mono.glyphs?766d607030 (default)"
+        "googlefonts/Gayathri/$VIRTUAL/google/fonts/ofl/gayathri/config.yaml sources/Gayathri.designspace?5ad0cb435b (default)",
+        "googlefonts/fragment-mono/$VIRTUAL/google/fonts/ofl/fragmentmono/config.yaml sources/Fragment-Mono.glyphs?3ff027831f (default)",
+        "googlefonts/fragment-mono/$VIRTUAL/google/fonts/ofl/fragmentmonosc/config.yaml sources/Fragment-Mono.glyphs?766d607030 (default)"
       ]
     }
   ],
@@ -965,7 +965,7 @@
         "itfoundry/kumar/$VIRTUAL/google/fonts/ofl/kumaroneoutline/config.yaml masters/Kumar One.glyphs?3192a79a79 (gftools)",
         "m4rc1e/Istok-Web/$VIRTUAL/google/fonts/ofl/istokweb/config.yaml sources/IstokWeb-Italic.glyphs?f995ade617 (gftools)",
         "m4rc1e/Istok-Web/$VIRTUAL/google/fonts/ofl/istokweb/config.yaml sources/IstokWeb.glyphs?f995ade617 (gftools)",
-        "smc/Gayathri/$VIRTUAL/google/fonts/ofl/gayathri/config.yaml sources/Gayathri.designspace?5ad0cb435b (gftools)"
+        "googlefonts/Gayathri/$VIRTUAL/google/fonts/ofl/gayathri/config.yaml sources/Gayathri.designspace?5ad0cb435b (gftools)"
       ]
     }
   ],
@@ -1113,8 +1113,8 @@
         "Etcetera-Type-Co/Tourney/Sources/config.yaml Tourney-Italic.glyphs?643f1026ad (gftools)",
         "googlefonts/Alegreya/$VIRTUAL/google/fonts/ofl/alegreya/config.yaml sources/Alegreya_Italic.glyphs?1dd6b28b57 (default)",
         "googlefonts/Alegreya/$VIRTUAL/google/fonts/ofl/alegreyasc/config.yaml sources/Alegreya italic.glyphs?d6aedcbb5a (default)",
-        "hyper-type/hahmlet/sources/config.yaml Hahmlet.glyphs?1065411449 (default)",
-        "hyper-type/hahmlet/sources/config.yaml Hahmlet.glyphs?1065411449 (gftools)",
+        "googlefonts/hahmlet/sources/config.yaml Hahmlet.glyphs?1065411449 (default)",
+        "googlefonts/hahmlet/sources/config.yaml Hahmlet.glyphs?1065411449 (gftools)",
         "itfoundry/hind-colombo/$VIRTUAL/google/fonts/ofl/hindcolombo/config.yaml masters/HindColombo.glyphs?3cf4e8b840 (default)",
         "itfoundry/hind-colombo/$VIRTUAL/google/fonts/ofl/hindcolombo/config.yaml masters/HindColombo.glyphs?3cf4e8b840 (gftools)",
         "googlefonts/Brygada-1918/sources/config.yaml Brygada1918-Italic.glyphs?8325dc36ca (default)",
@@ -1234,12 +1234,12 @@
       ]
     }
   ],
-  "syakuzen/DelaGothic/$VIRTUAL/google/fonts/ofl/delagothicone/config.yaml Sources/DelaGothic.glyphs?da8b03e57a (default)": [
+  "googlefonts/DelaGothic/$VIRTUAL/google/fonts/ofl/delagothicone/config.yaml Sources/DelaGothic.glyphs?da8b03e57a (default)": [
     {
       "text": "uni8679 sets smart part _part.mushi_hen to Width = -2147483648 (axis 0-100); glyphsLib extrapolates it to x = 4e9 and cu2qu fails, while Glyphs.app keeps the part at its minimum. fontc fails first, rejecting _part.higashi_tsukuri's incompatible smart layers though they get zero weight"
     }
   ],
-  "syakuzen/DelaGothic/$VIRTUAL/google/fonts/ofl/delagothicone/config.yaml Sources/DelaGothic.glyphs?da8b03e57a (gftools)": [
+  "googlefonts/DelaGothic/$VIRTUAL/google/fonts/ofl/delagothicone/config.yaml Sources/DelaGothic.glyphs?da8b03e57a (gftools)": [
     {
       "text": "uni8679 sets smart part _part.mushi_hen to Width = -2147483648 (axis 0-100); glyphsLib extrapolates it to x = 4e9 in the instance UFO, so cu2qu fails in fontmake and fontc panics converting it to quadratic, while Glyphs.app keeps the part at its minimum"
     }
@@ -1249,12 +1249,12 @@
       "text": "the google/fonts override config points at coda/in-progress/Heavy/src/Coda-Heavy-IN.ufo, an unfinished UFO: Gcommaaccent etc. use a missing commaaccentcomb (gftools' flattenComponents raises) and U+021A is mapped twice (fontc cmap error)"
     }
   ],
-  "silnrsi/font-daibannasil/$VIRTUAL/google/fonts/ofl/daibannasil/config.yaml source/DaiBannaSILItalic.designspace?dcf3e10a5a (default)": [
+  "googlefonts/font-daibannasil/$VIRTUAL/google/fonts/ofl/daibannasil/config.yaml source/DaiBannaSILItalic.designspace?dcf3e10a5a (default)": [
     {
       "text": "static-only family: the config names SIL's instance designspace, whose wght default (400, mapped to 450) has no master (only Light 300 and Bold 900); crater's default mode still builds a variable font from it, so both compilers fail with no default master",
       "link": "https://github.com/googlefonts/fontc/issues/1073",
       "also": [
-        "silnrsi/font-daibannasil/$VIRTUAL/google/fonts/ofl/daibannasil/config.yaml source/DaiBannaSILUpright.designspace?dcf3e10a5a (default)"
+        "googlefonts/font-daibannasil/$VIRTUAL/google/fonts/ofl/daibannasil/config.yaml source/DaiBannaSILUpright.designspace?dcf3e10a5a (default)"
       ]
     }
   ],
@@ -1332,12 +1332,12 @@
       ]
     }
   ],
-  "Fonthausen/CrimsonPro/sources/config.yaml CrimsonPro-Italic.glyphs?24e8f7bf59 (gftools)": [
+  "googlefonts/CrimsonPro/sources/config.yaml CrimsonPro-Italic.glyphs?24e8f7bf59 (gftools)": [
     {
       "text": "Glyphs 2 source without an 'Axes' parameter: gftools names the VF from the default [wght, wdth] axes (X[wdth,wght].ttf) though fvar only has wght, so the config's stat entry for X[wght].ttf doesn't match and gftools-gen-stat fails on both sides",
       "also": [
-        "Fonthausen/CrimsonPro/sources/config.yaml CrimsonPro.glyphs?24e8f7bf59 (gftools)",
-        "Gue3bara/El-Messiri/sources/config.yaml ElMessiri.glyphs?553b98d8e3 (gftools)",
+        "googlefonts/CrimsonPro/sources/config.yaml CrimsonPro.glyphs?24e8f7bf59 (gftools)",
+        "googlefonts/El-Messiri/sources/config.yaml ElMessiri.glyphs?553b98d8e3 (gftools)",
         "Gue3bara/Lemonada/sources/config.yaml Lemonada.glyphs?21a53a1760 (gftools)",
         "cyrealtype/Podkova/sources/config.yaml Podkova.glyphs?e321080f4b (gftools)",
         "googlefonts/changa-vf/sources/config.yaml Changa.glyphs?fb3207d4fe (gftools)"
@@ -1348,7 +1348,7 @@
     {
       "text": "gftools' crater mode (--experimental-simple-output) forces splitItalic: false, so the VF is built as X[ital,wght].ttf, but the config's per-file stat only lists the split roman and italic names, so gftools-gen-stat fails on both sides",
       "also": [
-        "mara-aa/elms-sans/sources/config.yaml ElmsSans.glyphs?bc5a52f349 (gftools)",
+        "googlefonts/elms-sans/sources/config.yaml ElmsSans.glyphs?bc5a52f349 (gftools)",
         "supernotes/sn-pro/sources/config.yaml SNPro.glyphspackage?e025ac4755 (gftools)"
       ]
     }
@@ -1431,14 +1431,14 @@
       ]
     }
   ],
-  "Lafontype/Gantari/sources/config.yaml Gantari-Italic.glyphs?363a3dd563 (default)": [
+  "googlefonts/Gantari/sources/config.yaml Gantari-Italic.glyphs?363a3dd563 (default)": [
     {
       "text": "two exported glyphs claim one codepoint (e.g. dotlessi and idotless, U+0131); fontc and fontmake (ufo2ft >= 2.32) both reject it. The shipped font was built from this source by an older ufo2ft, which silently kept the first glyph; needs a source fix",
       "link": "https://github.com/googlefonts/ufo2ft/pull/739",
       "also": [
-        "Lafontype/Gantari/sources/config.yaml Gantari-Italic.glyphs?363a3dd563 (gftools)",
-        "Lafontype/Gantari/sources/config.yaml Gantari.glyphs?363a3dd563 (default)",
-        "Lafontype/Gantari/sources/config.yaml Gantari.glyphs?363a3dd563 (gftools)",
+        "googlefonts/Gantari/sources/config.yaml Gantari-Italic.glyphs?363a3dd563 (gftools)",
+        "googlefonts/Gantari/sources/config.yaml Gantari.glyphs?363a3dd563 (default)",
+        "googlefonts/Gantari/sources/config.yaml Gantari.glyphs?363a3dd563 (gftools)",
         "googlefonts/Chivo/sources/config.yaml Chivo.glyphs?d98623c960 (default)",
         "googlefonts/Chivo/sources/config.yaml Chivo.glyphs?d98623c960 (gftools)",
         "googlefonts/BhuTuka-Extended-One/sources/builder.yaml BhuTukaExpandedOne-Regular.glyphs?ac2ad17bcd (default)",
@@ -1459,12 +1459,12 @@
       ]
     }
   ],
-  "appajid/gurajada/$VIRTUAL/google/fonts/ofl/gurajada/config.yaml Gurajada.ufo?47d49279bf (default)": [
+  "googlefonts/gurajada/$VIRTUAL/google/fonts/ofl/gurajada/config.yaml Gurajada.ufo?47d49279bf (default)": [
     {
       "text": "the UFO is an export of a FontForge-built font that double-encodes a codepoint (Telugu Lla/LLa U+0C33, Coda uni021A/Tcommaaccent); FontForge silently kept one, but fontc and fontmake (ufo2ft >= 2.32) both reject it",
       "link": "https://github.com/googlefonts/ufo2ft/pull/739",
       "also": [
-        "appajid/gurajada/$VIRTUAL/google/fonts/ofl/gurajada/config.yaml Gurajada.ufo?47d49279bf (gftools)",
+        "googlefonts/gurajada/$VIRTUAL/google/fonts/ofl/gurajada/config.yaml Gurajada.ufo?47d49279bf (gftools)",
         "appajid/nats/$VIRTUAL/google/fonts/ofl/nats/config.yaml NATS.ufo?7e1486a729 (default)",
         "appajid/nats/$VIRTUAL/google/fonts/ofl/nats/config.yaml NATS.ufo?7e1486a729 (gftools)",
         "appajid/ntr/$VIRTUAL/google/fonts/ofl/ntr/config.yaml NTR.ufo?1268910cd8 (default)",
@@ -1527,11 +1527,11 @@
       ]
     }
   ],
-  "silnrsi/font-daibannasil/$VIRTUAL/google/fonts/ofl/daibannasil/config.yaml source/DaiBannaSILItalic.designspace?dcf3e10a5a (gftools)": [
+  "googlefonts/font-daibannasil/$VIRTUAL/google/fonts/ofl/daibannasil/config.yaml source/DaiBannaSILItalic.designspace?dcf3e10a5a (gftools)": [
     {
       "text": "the designspace has only Light (300) and Bold (900) masters while the axis default maps to 450, so fontmake can't instantiate the statics ('no default master source') in the gftools step both compilers share; SIL builds them with its own smith pipeline",
       "also": [
-        "silnrsi/font-daibannasil/$VIRTUAL/google/fonts/ofl/daibannasil/config.yaml source/DaiBannaSILUpright.designspace?dcf3e10a5a (gftools)"
+        "googlefonts/font-daibannasil/$VIRTUAL/google/fonts/ofl/daibannasil/config.yaml source/DaiBannaSILUpright.designspace?dcf3e10a5a (gftools)"
       ]
     }
   ],
@@ -1857,12 +1857,12 @@
         "RingoSeeber/Petrona/$VIRTUAL/google/fonts/ofl/petrona/config.yaml Sources/Petrona-ROMAN-MASTER.glyphs?03d4b6dd8a (gftools: Petrona Light)",
         "RingoSeeber/Petrona/$VIRTUAL/google/fonts/ofl/petrona/config.yaml Sources/Petrona-ROMAN-MASTER.glyphs?03d4b6dd8a (gftools: Petrona Medium)",
         "RingoSeeber/Petrona/$VIRTUAL/google/fonts/ofl/petrona/config.yaml Sources/Petrona-ROMAN-MASTER.glyphs?03d4b6dd8a (gftools: Petrona SemiBold)",
-        "cadsondemak/Fah-Kwang/$VIRTUAL/google/fonts/ofl/fahkwang/config.yaml source/Fahkwang.glyphs?7b16186dad (gftools: Fahkwang Light)",
-        "cadsondemak/Fah-Kwang/$VIRTUAL/google/fonts/ofl/fahkwang/config.yaml source/Fahkwang.glyphs?7b16186dad (gftools: Fahkwang Light Italic)",
-        "cadsondemak/Fah-Kwang/$VIRTUAL/google/fonts/ofl/fahkwang/config.yaml source/Fahkwang.glyphs?7b16186dad (gftools: Fahkwang Medium)",
-        "cadsondemak/Fah-Kwang/$VIRTUAL/google/fonts/ofl/fahkwang/config.yaml source/Fahkwang.glyphs?7b16186dad (gftools: Fahkwang Medium Italic)",
-        "cadsondemak/Fah-Kwang/$VIRTUAL/google/fonts/ofl/fahkwang/config.yaml source/Fahkwang.glyphs?7b16186dad (gftools: Fahkwang SemiBold)",
-        "cadsondemak/Fah-Kwang/$VIRTUAL/google/fonts/ofl/fahkwang/config.yaml source/Fahkwang.glyphs?7b16186dad (gftools: Fahkwang SemiBold Italic)",
+        "googlefonts/Fah-Kwang/$VIRTUAL/google/fonts/ofl/fahkwang/config.yaml source/Fahkwang.glyphs?7b16186dad (gftools: Fahkwang Light)",
+        "googlefonts/Fah-Kwang/$VIRTUAL/google/fonts/ofl/fahkwang/config.yaml source/Fahkwang.glyphs?7b16186dad (gftools: Fahkwang Light Italic)",
+        "googlefonts/Fah-Kwang/$VIRTUAL/google/fonts/ofl/fahkwang/config.yaml source/Fahkwang.glyphs?7b16186dad (gftools: Fahkwang Medium)",
+        "googlefonts/Fah-Kwang/$VIRTUAL/google/fonts/ofl/fahkwang/config.yaml source/Fahkwang.glyphs?7b16186dad (gftools: Fahkwang Medium Italic)",
+        "googlefonts/Fah-Kwang/$VIRTUAL/google/fonts/ofl/fahkwang/config.yaml source/Fahkwang.glyphs?7b16186dad (gftools: Fahkwang SemiBold)",
+        "googlefonts/Fah-Kwang/$VIRTUAL/google/fonts/ofl/fahkwang/config.yaml source/Fahkwang.glyphs?7b16186dad (gftools: Fahkwang SemiBold Italic)",
         "cadsondemak/K2D/$VIRTUAL/google/fonts/ofl/k2d/config.yaml source/K2D.glyphs?5df785dc3b (gftools: K2D Bold)",
         "cadsondemak/K2D/$VIRTUAL/google/fonts/ofl/k2d/config.yaml source/K2D.glyphs?5df785dc3b (gftools: K2D Bold Italic)",
         "cadsondemak/K2D/$VIRTUAL/google/fonts/ofl/k2d/config.yaml source/K2D.glyphs?5df785dc3b (gftools: K2D ExtraLight)",
@@ -1910,8 +1910,8 @@
         "etunni/sintony/$VIRTUAL/google/fonts/ofl/sintony/config.yaml sources/Sintony-GF-plus.glyphs?be9cf7be56 (gftools: Sintony Light)",
         "etunni/sintony/$VIRTUAL/google/fonts/ofl/sintony/config.yaml sources/Sintony-GF-plus.glyphs?be9cf7be56 (gftools: Sintony Medium)",
         "etunni/sintony/$VIRTUAL/google/fonts/ofl/sintony/config.yaml sources/Sintony-GF-plus.glyphs?be9cf7be56 (gftools: Sintony Regular)",
-        "grayscaleltd/farro/$VIRTUAL/google/fonts/ofl/farro/config.yaml sources/farro.glyphs?fa80aadd0c (gftools: Farro Medium)",
-        "grayscaleltd/farro/$VIRTUAL/google/fonts/ofl/farro/config.yaml sources/farro.glyphs?fa80aadd0c (gftools: Farro Regular)",
+        "googlefonts/farro/$VIRTUAL/google/fonts/ofl/farro/config.yaml sources/farro.glyphs?fa80aadd0c (gftools: Farro Medium)",
+        "googlefonts/farro/$VIRTUAL/google/fonts/ofl/farro/config.yaml sources/farro.glyphs?fa80aadd0c (gftools: Farro Regular)",
         "googlefonts/Alegreya/$VIRTUAL/google/fonts/ofl/alegreya/config.yaml sources/Alegreya.glyphs?1dd6b28b57 (gftools: Alegreya Bold)",
         "googlefonts/Alegreya/$VIRTUAL/google/fonts/ofl/alegreya/config.yaml sources/Alegreya.glyphs?1dd6b28b57 (gftools: Alegreya ExtraBold)",
         "googlefonts/Alegreya/$VIRTUAL/google/fonts/ofl/alegreya/config.yaml sources/Alegreya.glyphs?1dd6b28b57 (gftools: Alegreya Medium)",
@@ -1997,8 +1997,8 @@
         "noponies/Kulim-Park/$VIRTUAL/google/fonts/ofl/kulimpark/config.yaml sources/kulim-park-master.glyphs?e080ee92d3 (gftools: Kulim Park Light)",
         "noponies/Kulim-Park/$VIRTUAL/google/fonts/ofl/kulimpark/config.yaml sources/kulim-park-master.glyphs?e080ee92d3 (gftools: Kulim Park Regular)",
         "noponies/Kulim-Park/$VIRTUAL/google/fonts/ofl/kulimpark/config.yaml sources/kulim-park-master.glyphs?e080ee92d3 (gftools: Kulim Park SemiBold)",
-        "octaviopardo/GUPTER/$VIRTUAL/google/fonts/ofl/gupter/config.yaml SOURCES/Gupter-Family.glyphs?959e1580e0 (gftools: Gupter Medium)",
-        "octaviopardo/GUPTER/$VIRTUAL/google/fonts/ofl/gupter/config.yaml SOURCES/Gupter-Family.glyphs?959e1580e0 (gftools: Gupter Regular)",
+        "googlefonts/GUPTER/$VIRTUAL/google/fonts/ofl/gupter/config.yaml SOURCES/Gupter-Family.glyphs?959e1580e0 (gftools: Gupter Medium)",
+        "googlefonts/GUPTER/$VIRTUAL/google/fonts/ofl/gupter/config.yaml SOURCES/Gupter-Family.glyphs?959e1580e0 (gftools: Gupter Regular)",
         "productiontype/Spectral/sources/config.yaml Spectral-Italic.designspace?dbc06862d7 (gftools: instance_Bold_Italic)",
         "productiontype/Spectral/sources/config.yaml Spectral-Italic.designspace?dbc06862d7 (gftools: instance_Light_Italic)",
         "productiontype/Spectral/sources/config.yaml Spectral-Italic.designspace?dbc06862d7 (gftools: instance_Medium_Italic)",
@@ -2181,14 +2181,14 @@
       ]
     }
   ],
-  "weiweihuanghuang/fragment-mono/$VIRTUAL/google/fonts/ofl/fragmentmono/config.yaml sources/Fragment-Mono.glyphs?3ff027831f (gftools: Fragment Mono Italic)": [
+  "googlefonts/fragment-mono/$VIRTUAL/google/fonts/ofl/fragmentmono/config.yaml sources/Fragment-Mono.glyphs?3ff027831f (gftools: Fragment Mono Italic)": [
     {
       "text": "the source sets isFixedPitch only in its masters' custom parameters: glyphsLib applies it to the master UFOs and ufo2ft's instantiator copies it from the default master, while fontc reads isFixedPitch only at font and instance level, so post.isFixedPitch is 0 vs 1",
       "link": "https://github.com/googlefonts/fontc/issues/1856",
       "also": [
-        "weiweihuanghuang/fragment-mono/$VIRTUAL/google/fonts/ofl/fragmentmono/config.yaml sources/Fragment-Mono.glyphs?3ff027831f (gftools: Fragment Mono Regular)",
-        "weiweihuanghuang/fragment-mono/$VIRTUAL/google/fonts/ofl/fragmentmonosc/config.yaml sources/Fragment-Mono.glyphs?766d607030 (gftools: Fragment Mono Italic)",
-        "weiweihuanghuang/fragment-mono/$VIRTUAL/google/fonts/ofl/fragmentmonosc/config.yaml sources/Fragment-Mono.glyphs?766d607030 (gftools: Fragment Mono Regular)"
+        "googlefonts/fragment-mono/$VIRTUAL/google/fonts/ofl/fragmentmono/config.yaml sources/Fragment-Mono.glyphs?3ff027831f (gftools: Fragment Mono Regular)",
+        "googlefonts/fragment-mono/$VIRTUAL/google/fonts/ofl/fragmentmonosc/config.yaml sources/Fragment-Mono.glyphs?766d607030 (gftools: Fragment Mono Italic)",
+        "googlefonts/fragment-mono/$VIRTUAL/google/fonts/ofl/fragmentmonosc/config.yaml sources/Fragment-Mono.glyphs?766d607030 (gftools: Fragment Mono Regular)"
       ]
     }
   ],

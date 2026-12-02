@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "fonts_repo_sha": "8684da3d61212bcd1c65ade5ead93800f1b9882f",
+  "fonts_repo_sha": "bf6504d8c98bfd510cd0c460fbcd1f16db73d928",
   "sources": [
     {
       "repo_url": "https://github.com/42dot/42dot-Sans",
@@ -13,7 +13,7 @@
       "config": "sources/config_variable.yaml"
     },
     {
-      "repo_url": "https://github.com/Afrotype/danfo",
+      "repo_url": "https://github.com/googlefonts/danfo",
       "rev": "a66fc9ded8f42ad2d39b91c9cd8a1960737ad02a",
       "config": "sources/config.yaml"
     },
@@ -23,7 +23,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/AlefAlefAlef/gveret-levin",
+      "repo_url": "https://github.com/googlefonts/gveret-levin",
       "rev": "b383a9c00863837b1b88b4d0365f43a304007dae",
       "config": "sources/config.yaml"
     },
@@ -55,7 +55,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/BlackFoundryCom/Galada",
+      "repo_url": "https://github.com/googlefonts/Galada",
       "rev": "ee2fe5b461b2af0ade8952a7d4150958689433b4",
       "config": "google/fonts/ofl/galada/config.yaml",
       "config_is_external": true
@@ -127,12 +127,12 @@
       "config": "sources/config_flux.yaml"
     },
     {
-      "repo_url": "https://github.com/Dicotype/Funnel",
+      "repo_url": "https://github.com/googlefonts/Funnel",
       "rev": "f9509ce0df3c344ddc454600baf77df54b83c379",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Dicotype/Funnel",
+      "repo_url": "https://github.com/googlefonts/Funnel",
       "rev": "f9509ce0df3c344ddc454600baf77df54b83c379",
       "config": "sources/config_display.yaml"
     },
@@ -148,7 +148,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/DylanYoungKoto/FacultyGlyphic",
+      "repo_url": "https://github.com/googlefonts/FacultyGlyphic",
       "rev": "0f609bebfae8490a140feebfd3faacf3dfa87d62",
       "config": "sources/config.yaml"
     },
@@ -175,7 +175,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/EbenSorkin/Dekko",
+      "repo_url": "https://github.com/googlefonts/Dekko",
       "rev": "4887c14997f1158a2a122d4351343e8745a8d504",
       "config": "sources/config.yaml"
     },
@@ -271,17 +271,17 @@
       "config": "Sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Etcetera-Type-Co/Epilogue",
+      "repo_url": "https://github.com/googlefonts/Epilogue",
       "rev": "7a46afad13fd6e996e387559478fe8b4c7bb1807",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Etcetera-Type-Co/Gluten",
+      "repo_url": "https://github.com/googlefonts/Gluten",
       "rev": "c8525e6a8d31dde1795485cc66f622beed3e5e80",
       "config": "Sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Etcetera-Type-Co/Grandstander",
+      "repo_url": "https://github.com/googlefonts/Grandstander",
       "rev": "33c288495d8ac7bc0b29a9f35801de1df7e6d010",
       "config": "google/fonts/ofl/grandstander/config.yaml",
       "config_is_external": true
@@ -310,7 +310,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/Familjen-Sthlm/Familjen-Grotesk",
+      "repo_url": "https://github.com/googlefonts/Familjen-Grotesk",
       "rev": "de7dfe09f6014e43bfad3724ac4a07b95972763c",
       "config": "sources/config.yaml"
     },
@@ -339,7 +339,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/Fonthausen/CrimsonPro",
+      "repo_url": "https://github.com/googlefonts/CrimsonPro",
       "rev": "24e8f7bf59ec45d77c67879ad80d97e5f94c787b",
       "config": "sources/config.yaml"
     },
@@ -396,7 +396,7 @@
       "config": "sources/cairoplay.yaml"
     },
     {
-      "repo_url": "https://github.com/Gue3bara/El-Messiri",
+      "repo_url": "https://github.com/googlefonts/El-Messiri",
       "rev": "553b98d8e374318694b50862849af666268fd278",
       "config": "sources/config.yaml"
     },
@@ -418,17 +418,17 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/HYPD/flow-typeface",
+      "repo_url": "https://github.com/googlefonts/flow-typeface",
       "rev": "44f3478408936f5240cbc4fb3f7b4ed19d22822e",
       "config": "Block/sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/HYPD/flow-typeface",
+      "repo_url": "https://github.com/googlefonts/flow-typeface",
       "rev": "44f3478408936f5240cbc4fb3f7b4ed19d22822e",
       "config": "Circular/sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/HYPD/flow-typeface",
+      "repo_url": "https://github.com/googlefonts/flow-typeface",
       "rev": "44f3478408936f5240cbc4fb3f7b4ed19d22822e",
       "config": "Rounded/sources/config.yaml"
     },
@@ -468,17 +468,17 @@
       "config": "Sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/JAMO-TYPEFACE/Diphylleia",
+      "repo_url": "https://github.com/googlefonts/Diphylleia",
       "rev": "6a20531aa22286238d89f3bc1d8c29694acaec53",
       "config": "Sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/JAMO-TYPEFACE/Gasoek",
+      "repo_url": "https://github.com/googlefonts/Gasoek",
       "rev": "f6b875c95ad933c5f937c2494ae2337f5aef2694",
       "config": "Sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/JAMO-TYPEFACE/Grandiflora",
+      "repo_url": "https://github.com/googlefonts/Grandiflora",
       "rev": "5e5d39d3d49c5de0815020ba3996e9725d717e3f",
       "config": "Sources/config.yaml"
     },
@@ -529,7 +529,7 @@
       "config": "sources/Serif.yaml"
     },
     {
-      "repo_url": "https://github.com/Kief-Type-Foundry/Fustat",
+      "repo_url": "https://github.com/googlefonts/Fustat",
       "rev": "642499b606f79bc6c25e63a4f8335a40afd96a13",
       "config": "sources/config.yaml"
     },
@@ -546,7 +546,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/Lafontype/Gantari",
+      "repo_url": "https://github.com/googlefonts/Gantari",
       "rev": "363a3dd5634bfec7e9f7db11ca3e1f4739a182ab",
       "config": "sources/config.yaml"
     },
@@ -561,7 +561,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/ManiackersDesign/darumadrop",
+      "repo_url": "https://github.com/googlefonts/darumadrop",
       "rev": "ddbe82834bdab1ecc24adad09cc122d6e8678a81",
       "config": "google/fonts/ofl/darumadropone/config.yaml",
       "config_is_external": true
@@ -589,28 +589,28 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/MezMerrit/AU-School-Handwriting-Fonts",
+      "repo_url": "https://github.com/googlefonts/AU-School-Handwriting-Fonts",
       "rev": "055799b858017157b6138e59833ab5b1a8947bbd",
       "config": "SA-School-Fonts/sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/MezMerrit/AU-School-Handwriting-Fonts",
+      "repo_url": "https://github.com/googlefonts/AU-School-Handwriting-Fonts",
       "rev": "055799b858017157b6138e59833ab5b1a8947bbd",
       "config": "TAS-School-Fonts/sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/MezMerrit/AU-School-Handwriting-Fonts",
+      "repo_url": "https://github.com/googlefonts/AU-School-Handwriting-Fonts",
       "rev": "055799b858017157b6138e59833ab5b1a8947bbd",
       "config": "VIC-WA-NT-School-fonts/sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/MezMerrit/AU-School-Handwriting-Fonts",
+      "repo_url": "https://github.com/googlefonts/AU-School-Handwriting-Fonts",
       "rev": "0dbdee65c92d10e24e5d634719054f4f96b69133",
       "config": "VIC-WA-NT-School-fonts/sources/config.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/MezMerrit/AU-School-Handwriting-Fonts",
+      "repo_url": "https://github.com/googlefonts/AU-School-Handwriting-Fonts",
       "rev": "1dd726bde8004743529cbeaab84ce993caf98f78",
       "config": "QLD-School-Fonts/sources/config.yaml",
       "has_rev_conflict": true
@@ -899,17 +899,17 @@
       "config": "sources/configmono.yaml"
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/Faustina",
+      "repo_url": "https://github.com/googlefonts/Faustina",
       "rev": "eaed5823e55b6256571a2bb379b5203083cab452",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/Grenze",
+      "repo_url": "https://github.com/googlefonts/Grenze",
       "rev": "e1be2f305f7b9490dcfd12e799e2dbc2c0cda6eb",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/Grenze-Gotisch",
+      "repo_url": "https://github.com/googlefonts/Grenze-Gotisch",
       "rev": "7b5eac166bc3b2a519f98b5c124cb7a11670cc7b",
       "config": "sources/config.yaml"
     },
@@ -1076,28 +1076,28 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SorkinType/Denk-One",
+      "repo_url": "https://github.com/googlefonts/Denk-One",
       "rev": "95da30b8aa7bd5fb3045afb2fe054bf1b2e4e029",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SorkinType/FjallaOne",
+      "repo_url": "https://github.com/googlefonts/FjallaOne",
       "rev": "e5fcc44bb44b8a84debd0cc070bad1360cc91761",
       "config": "google/fonts/ofl/fjallaone/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/SorkinType/Fruktur",
+      "repo_url": "https://github.com/googlefonts/Fruktur",
       "rev": "0f8b79b91438420d4c158890cb28bcb1eef407a0",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SorkinType/GaMaamli",
+      "repo_url": "https://github.com/googlefonts/GaMaamli",
       "rev": "aed1210a08dacfa86e419caf81fdb42940ee4e2a",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SorkinType/Gelasio",
+      "repo_url": "https://github.com/googlefonts/Gelasio",
       "rev": "9228e69b160d79f33950e026293f6e13ba9780d0",
       "config": "sources/config.yaml"
     },
@@ -1149,7 +1149,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/SorkinType/VICWANTSchoolhandAustralia",
+      "repo_url": "https://github.com/googlefonts/VICWANTSchoolhandAustralia",
       "rev": "6529c525fceb9ec15e51dfa6d87244ef053c2d8a",
       "config": "sources/config.yaml"
     },
@@ -1193,7 +1193,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/ThanosPoulakidas/Geom",
+      "repo_url": "https://github.com/googlefonts/Geom",
       "rev": "c20a14c68c717e28fdb6e1cc7cc6b453fef5fef7",
       "config": "sources/config.yaml"
     },
@@ -1463,7 +1463,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/alexeiva/cuprum",
+      "repo_url": "https://github.com/googlefonts/cuprum",
       "rev": "98adc59dc00ca00dbde9eb42a23ace5f924b4f90",
       "config": "google/fonts/ofl/cuprum/config.yaml",
       "config_is_external": true
@@ -1536,7 +1536,7 @@
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/alphArtype/Delicious-Handrawn",
+      "repo_url": "https://github.com/googlefonts/Delicious-Handrawn",
       "rev": "454896185708d68530577800804c032756040370",
       "config": "sources/config.yaml"
     },
@@ -1552,7 +1552,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/anexasajoop/farsan",
+      "repo_url": "https://github.com/googlefonts/farsan",
       "rev": "c9b4cee129f5844cfedc850d3d68cf2b518f3a6d",
       "config": "google/fonts/ofl/farsan/config.yaml",
       "config_is_external": true
@@ -1579,13 +1579,13 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/appajid/dhurjati",
+      "repo_url": "https://github.com/googlefonts/dhurjati",
       "rev": "a318ca871e126878f22e1e235ea9c3563b2344fc",
       "config": "google/fonts/ofl/dhurjati/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/appajid/gurajada",
+      "repo_url": "https://github.com/googlefonts/gurajada",
       "rev": "47d49279bffcb4cebab2dca10f8d7b20ff5230a2",
       "config": "google/fonts/ofl/gurajada/config.yaml",
       "config_is_external": true
@@ -1735,7 +1735,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/bettergui/DarkerGrotesque",
+      "repo_url": "https://github.com/googlefonts/DarkerGrotesque",
       "rev": "a5c3584b44ab3a7d272565662139ee07bb72e8e8",
       "config": "sources/config.yaml"
     },
@@ -1775,7 +1775,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cadsondemak/Fah-Kwang",
+      "repo_url": "https://github.com/googlefonts/Fah-Kwang",
       "rev": "7b16186dadf959e79ded967a7620bfb05600fcaf",
       "config": "google/fonts/ofl/fahkwang/config.yaml",
       "config_is_external": true
@@ -2171,22 +2171,22 @@
       "config": "Source/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/danhhong/Dangrek",
+      "repo_url": "https://github.com/googlefonts/Dangrek",
       "rev": "a8da8cf02ec7e96f45716b0052a027007bb042c2",
       "config": "Source/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/danhhong/Fasthand",
+      "repo_url": "https://github.com/googlefonts/Fasthand",
       "rev": "048b6cfd785212af6470687da43969cc9bf462d9",
       "config": "Source/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/danhhong/Freehand",
+      "repo_url": "https://github.com/googlefonts/Freehand",
       "rev": "43c90b514cfa24587b118a4819d975459e1d7d6d",
       "config": "Source/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/danhhong/Hanuman",
+      "repo_url": "https://github.com/googlefonts/Hanuman",
       "rev": "7188b3c0e5722ad0126f045d4eeb895176e12c14",
       "config": "Source/builder.yaml"
     },
@@ -2347,7 +2347,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/duartp/gloock",
+      "repo_url": "https://github.com/googlefonts/gloock",
       "rev": "de92978ce821ae0cba86954b4c46abc70486981d",
       "config": "sources/config.yaml"
     },
@@ -2389,7 +2389,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/erikdkennedy/figtree",
+      "repo_url": "https://github.com/googlefonts/figtree",
       "rev": "032dfa7fe219ef3a02890d6d3add84eacc9aebfe",
       "config": "sources/config.yaml"
     },
@@ -2433,7 +2433,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/Gabriela",
+      "repo_url": "https://github.com/googlefonts/Gabriela",
       "rev": "961e4fb89c38cbe8ddcc3c9268c42d94c834d5da",
       "config": "sources/config.yaml"
     },
@@ -2479,35 +2479,35 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/diplomata",
+      "repo_url": "https://github.com/googlefonts/diplomata",
       "rev": "32dc35e6b420631acc10808e1f92f74e3048e81d",
       "config": "sources/diplomata.yaml"
     },
     {
-      "repo_url": "https://github.com/etunni/diplomata",
+      "repo_url": "https://github.com/googlefonts/diplomata",
       "rev": "32dc35e6b420631acc10808e1f92f74e3048e81d",
       "config": "sources/diplomatasc.yaml"
     },
     {
-      "repo_url": "https://github.com/etunni/faster",
+      "repo_url": "https://github.com/googlefonts/faster",
       "rev": "c1eb445af08bcc5ce66380f65e56d9d3135cca3c",
       "config": "google/fonts/ofl/fasterone/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/fauna-one",
+      "repo_url": "https://github.com/googlefonts/fauna-one",
       "rev": "ed89976413a322f9d84aae5d97c17cfe5cf0d95d",
       "config": "google/fonts/ofl/faunaone/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/gilda-display",
+      "repo_url": "https://github.com/googlefonts/gilda-display",
       "rev": "640bdfd3d2ee3b533d1f88687a9e4541136254e0",
       "config": "google/fonts/ofl/gildadisplay/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/graduate",
+      "repo_url": "https://github.com/googlefonts/graduate",
       "rev": "d6031c4ce60208e8e68f5e4dee771420d22c3815",
       "config": "sources/config.yaml"
     },
@@ -2643,12 +2643,12 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/fontef/frankruhllibre",
+      "repo_url": "https://github.com/googlefonts/frankruhllibre",
       "rev": "2372d1998e51dc011f86554c0d23f1ccf44afddf",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/fontworks-fonts/DotGothic16",
+      "repo_url": "https://github.com/googlefonts/DotGothic16",
       "rev": "e44ca7bb46e7f353302c1431bf752af007c4fdfe",
       "config": "google/fonts/ofl/dotgothic16/config.yaml",
       "config_is_external": true
@@ -5722,13 +5722,13 @@
       "config": "sources/config.yml"
     },
     {
-      "repo_url": "https://github.com/grayscaleltd/farro",
+      "repo_url": "https://github.com/googlefonts/farro",
       "rev": "fa80aadd0c61b6e76d95870579d0650f9d91df76",
       "config": "google/fonts/ofl/farro/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/hafontia-zz/Fredoka-One",
+      "repo_url": "https://github.com/googlefonts/Fredoka-One",
       "rev": "35c584ff23450c9bcdf8819706e12fcdeefe1712",
       "config": "sources/config.yml"
     },
@@ -5803,7 +5803,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/hyper-type/hahmlet",
+      "repo_url": "https://github.com/googlefonts/hahmlet",
       "rev": "106541144954a9b7037b8d3837097ba660312655",
       "config": "sources/config.yaml"
     },
@@ -6161,7 +6161,7 @@
       "config": "sources/Semi-Condensed/sofia-semi-cond.yml"
     },
     {
-      "repo_url": "https://github.com/liamspradlin/Girassol-Display",
+      "repo_url": "https://github.com/googlefonts/Girassol-Display",
       "rev": "cc8fa1b5a1afc28520fdc0ccc36256db243d9dfa",
       "config": "google/fonts/ofl/girassol/config.yaml",
       "config_is_external": true
@@ -6251,7 +6251,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/magictype/goldman",
+      "repo_url": "https://github.com/googlefonts/goldman",
       "rev": "3fdf428a931f7a39b3f2f1681c16bfa664ca89dd",
       "config": "google/fonts/ofl/goldman/config.yaml",
       "config_is_external": true
@@ -6269,7 +6269,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/mara-aa/elms-sans",
+      "repo_url": "https://github.com/googlefonts/elms-sans",
       "rev": "bc5a52f3499f1a9858e56430da9e955c15366b3e",
       "config": "sources/config.yaml"
     },
@@ -6304,7 +6304,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/marcologous/hanken-grotesk",
+      "repo_url": "https://github.com/googlefonts/hanken-grotesk",
       "rev": "1ab416e82130b2d3ddb7710abf7ceabf07156a13",
       "config": "sources/config.yml"
     },
@@ -6331,7 +6331,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/meirsadan/david-libre",
+      "repo_url": "https://github.com/googlefonts/david-libre",
       "rev": "15496c1be77e35f3fa3d0df14a2c2c6f9adfd297",
       "config": "sources/config.yaml"
     },
@@ -6364,7 +6364,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/mooniak/gemunu-libre-font",
+      "repo_url": "https://github.com/googlefonts/gemunu-libre-font",
       "rev": "8a8867dd893adb9e82baef9d85ccbc3764a55b0c",
       "config": "sources/builder.yaml"
     },
@@ -6437,7 +6437,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/naipefoundry/gabarito",
+      "repo_url": "https://github.com/googlefonts/gabarito",
       "rev": "1f3fb39d6449eefa880543f109f33ede0cd4064f",
       "config": "sources/config.yaml"
     },
@@ -7628,7 +7628,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/octaviopardo/GUPTER",
+      "repo_url": "https://github.com/googlefonts/GUPTER",
       "rev": "959e1580e02c8213898597aa076c33eafd0d6db6",
       "config": "google/fonts/ofl/gupter/config.yaml",
       "config_is_external": true
@@ -7659,7 +7659,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/oliverlalan/Doto",
+      "repo_url": "https://github.com/googlefonts/Doto",
       "rev": "1c587f2eed62cb257055540ac2a15f356070414f",
       "config": "sources/config.yaml"
     },
@@ -7670,7 +7670,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/ossobuffo/didact-gothic",
+      "repo_url": "https://github.com/googlefonts/didact-gothic",
       "rev": "adc3106364c1c79dca374283822289a83cf41a77",
       "config": "google/fonts/ofl/didactgothic/config.yaml",
       "config_is_external": true
@@ -7768,7 +7768,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/productiontype/Georama",
+      "repo_url": "https://github.com/googlefonts/Georama",
       "rev": "1b063b6256c228a56d13b8b2f8f1d807f41467f8",
       "config": "sources/builder.yaml"
     },
@@ -7784,7 +7784,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/quoteunquoteapps/CourierPrime",
+      "repo_url": "https://github.com/googlefonts/CourierPrime",
       "rev": "7fd585a2dd4c1612c79b3308e300923d1c13df93",
       "config": "google/fonts/ofl/courierprime/config.yaml",
       "config_is_external": true
@@ -7816,7 +7816,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/rfuenzalida/Freeman",
+      "repo_url": "https://github.com/googlefonts/Freeman",
       "rev": "5ced8a95f5b0e0c3dcea3b033398ba93a56fb687",
       "config": "sources/config.yaml"
     },
@@ -7826,12 +7826,12 @@
       "config": "Sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/rosettatype/eczar",
+      "repo_url": "https://github.com/googlefonts/eczar",
       "rev": "f248ec9c0c5e3a9442d22824cc1cba6c713725d5",
       "config": "sources/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/rosettatype/handjet",
+      "repo_url": "https://github.com/googlefonts/handjet",
       "rev": "3918b7798e06c81da6bc558e88dfddd5a6b49807",
       "config": "google/fonts/ofl/handjet/config.yaml",
       "config_is_external": true
@@ -7843,7 +7843,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/rozgatype/Exile",
+      "repo_url": "https://github.com/googlefonts/Exile",
       "rev": "b5c737683dcc95f1e749e2189fc242c4a2b31e97",
       "config": "Source/config.yaml"
     },
@@ -8062,7 +8062,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/silnrsi/font-daibannasil",
+      "repo_url": "https://github.com/googlefonts/font-daibannasil",
       "rev": "dcf3e10a5a42e65b191e4d14628f2f263f41b2bc",
       "config": "google/fonts/ofl/daibannasil/config.yaml",
       "config_is_external": true
@@ -8080,7 +8080,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/silnrsi/font-harmattan",
+      "repo_url": "https://github.com/googlefonts/font-harmattan",
       "rev": "b8d089bdb2cf97351cff63beaa9d68a6273dcc42",
       "config": "google/fonts/ofl/harmattan/config.yaml",
       "config_is_external": true
@@ -8227,7 +8227,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/smc/Gayathri",
+      "repo_url": "https://github.com/googlefonts/Gayathri",
       "rev": "5ad0cb435bd61227de1e95dc54ee85bfca671c53",
       "config": "google/fonts/ofl/gayathri/config.yaml",
       "config_is_external": true
@@ -8319,7 +8319,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/syakuzen/DelaGothic",
+      "repo_url": "https://github.com/googlefonts/DelaGothic",
       "rev": "da8b03e57a8977132b3d0358c48c8463374c74ab",
       "config": "google/fonts/ofl/delagothicone/config.yaml",
       "config_is_external": true
@@ -8346,13 +8346,13 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/theleagueof/fanwood",
+      "repo_url": "https://github.com/googlefonts/fanwood",
       "rev": "cbaaed9704e7d37d3dcdbdf0b472e9efd0e39432",
       "config": "google/fonts/ofl/fanwoodtext/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/theleagueof/goudy-bookletter-1911",
+      "repo_url": "https://github.com/googlefonts/goudy-bookletter-1911",
       "rev": "85ff5b834b4f63feb36fd2053949c19660580e48",
       "config": "google/fonts/ofl/goudybookletter1911/config.yaml",
       "config_is_external": true
@@ -8438,7 +8438,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/tonsky/FiraCode",
+      "repo_url": "https://github.com/googlefonts/FiraCode",
       "rev": "8da49d55f8b5978c5f888dd85452b79aad16cca2",
       "config": "google/fonts/ofl/firacode/config.yaml",
       "config_is_external": true
@@ -8488,12 +8488,12 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/typofactur/epundasans",
+      "repo_url": "https://github.com/googlefonts/epundasans",
       "rev": "4a75d7da519ebed2c580e024a3e447a6bde69377",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/typofactur/epundaslab",
+      "repo_url": "https://github.com/googlefonts/epundaslab",
       "rev": "b7f3ef7ccf9e7f1c0d8ef23bd5c6017a8c77a268",
       "config": "sources/config.yaml"
     },
@@ -8537,25 +8537,25 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/vercel/geist-font",
+      "repo_url": "https://github.com/googlefonts/geist-font",
       "rev": "10dc7658f13c38a474cde201bb09a4617267545b",
       "config": "sources/config-GeistPixel.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/vercel/geist-font",
+      "repo_url": "https://github.com/googlefonts/geist-font",
       "rev": "77f0563c03009d6c15c6342183fa53b352255b22",
       "config": "sources/config-GeistMono.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/vercel/geist-font",
+      "repo_url": "https://github.com/googlefonts/geist-font",
       "rev": "a2026e99b3f1b36ffb6c0473fdf383e97d3f9d5a",
       "config": "sources/config-GeistSerif.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/vercel/geist-font",
+      "repo_url": "https://github.com/googlefonts/geist-font",
       "rev": "a6d260e6cbc07eafdfad438f33601fe3c38b1e6f",
       "config": "sources/config-Geist.yaml"
     },
@@ -8588,14 +8588,14 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/weiweihuanghuang/fragment-mono",
+      "repo_url": "https://github.com/googlefonts/fragment-mono",
       "rev": "3ff027831f9a8b5820b35e251e5914d5a3f5fac4",
       "config": "google/fonts/ofl/fragmentmono/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/weiweihuanghuang/fragment-mono",
+      "repo_url": "https://github.com/googlefonts/fragment-mono",
       "rev": "766d60703081ca3581e17764b36e8487c7ba6225",
       "config": "google/fonts/ofl/fragmentmonosc/config.yaml",
       "config_is_external": true
@@ -8616,7 +8616,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/xconsau/GajrajOne",
+      "repo_url": "https://github.com/googlefonts/GajrajOne",
       "rev": "5768aa3d4522b402ead302e5bb8697e965da694f",
       "config": "sources/config.yaml"
     },
@@ -8722,7 +8722,7 @@
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/yangheeryu/Gowun-Dodum",
+      "repo_url": "https://github.com/googlefonts/Gowun-Dodum",
       "rev": "6d9ef10fc745cf3b0a4aba02dad1c740f94d029b",
       "config": "google/fonts/ofl/gowundodum/config.yaml",
       "config_is_external": true
