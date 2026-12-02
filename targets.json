@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "fonts_repo_sha": "1fff81abd4a2f26588c403bac6a2c0c12de95a1a",
+  "fonts_repo_sha": "8684da3d61212bcd1c65ade5ead93800f1b9882f",
   "sources": [
     {
       "repo_url": "https://github.com/42dot/42dot-Sans",
@@ -89,24 +89,24 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/CatharsisFonts/Cormorant",
+      "repo_url": "https://github.com/googlefonts/Cormorant",
       "rev": "6d210fd3550b7358ca62d6ba3e354ec1ec940813",
       "config": "sources/config-garamond.yaml"
     },
     {
-      "repo_url": "https://github.com/CatharsisFonts/Cormorant",
+      "repo_url": "https://github.com/googlefonts/Cormorant",
       "rev": "6d210fd3550b7358ca62d6ba3e354ec1ec940813",
       "config": "sources/config-infant.yaml"
     },
     {
-      "repo_url": "https://github.com/CatharsisFonts/Cormorant",
+      "repo_url": "https://github.com/googlefonts/Cormorant",
       "rev": "b1a0a7781e3a59d3c2a96f953650463469a2e841",
       "config": "google/fonts/ofl/cormorantupright/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/CatharsisFonts/Cormorant",
+      "repo_url": "https://github.com/googlefonts/Cormorant",
       "rev": "cc1bfb51ce6568cb3abf9199ab718d543f6fa189",
       "config": "sources/build.yaml",
       "has_rev_conflict": true
@@ -371,27 +371,27 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Gue3bara/Blaka",
+      "repo_url": "https://github.com/googlefonts/Blaka",
       "rev": "7f264eee862d3e94c2cb6a728c6429c2f3b9adc3",
       "config": "sources/blakahollow.yaml"
     },
     {
-      "repo_url": "https://github.com/Gue3bara/Blaka",
+      "repo_url": "https://github.com/googlefonts/Blaka",
       "rev": "7f264eee862d3e94c2cb6a728c6429c2f3b9adc3",
       "config": "sources/blakaink.yaml"
     },
     {
-      "repo_url": "https://github.com/Gue3bara/Blaka",
+      "repo_url": "https://github.com/googlefonts/Blaka",
       "rev": "7f264eee862d3e94c2cb6a728c6429c2f3b9adc3",
       "config": "sources/blakaregular.yaml"
     },
     {
-      "repo_url": "https://github.com/Gue3bara/Cairo",
+      "repo_url": "https://github.com/googlefonts/Cairo",
       "rev": "73d16933c6a0f341c27a69e401da83dcb0d53114",
       "config": "sources/cairo.yaml"
     },
     {
-      "repo_url": "https://github.com/Gue3bara/Cairo",
+      "repo_url": "https://github.com/googlefonts/Cairo",
       "rev": "73d16933c6a0f341c27a69e401da83dcb0d53114",
       "config": "sources/cairoplay.yaml"
     },
@@ -628,13 +628,13 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/MoonlitOwen/CactusSerif",
+      "repo_url": "https://github.com/googlefonts/CactusSerif",
       "rev": "a267f9f32087eb9e6a9203c734cb952a64bc05be",
       "config": "google/fonts/ofl/cactusclassicalserif/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/MoonlitOwen/ChocolateSans",
+      "repo_url": "https://github.com/googlefonts/ChocolateSans",
       "rev": "624ecb8064d34258383bcbb08521f9fa2af00124",
       "config": "google/fonts/ofl/chocolateclassicalsans/config.yaml",
       "config_is_external": true
@@ -651,14 +651,14 @@
       "config": "sources/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/NDISCOVER/Cinzel",
+      "repo_url": "https://github.com/googlefonts/Cinzel",
       "rev": "1c62abfb8d5e27ea0a09169d621b32d24fdb8691",
       "config": "google/fonts/ofl/cinzeldecorative/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NDISCOVER/Cinzel",
+      "repo_url": "https://github.com/googlefonts/Cinzel",
       "rev": "8271e162a7c6064ff1e539ba86011b16b6a6184f",
       "config": "google/fonts/ofl/cinzel/config.yaml",
       "config_is_external": true
@@ -888,13 +888,13 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/Chivo",
+      "repo_url": "https://github.com/googlefonts/Chivo",
       "rev": "d98623c96068cd02fbe9f22982d4b0504be8b851",
       "config": "sources/config.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/Chivo",
+      "repo_url": "https://github.com/googlefonts/Chivo",
       "rev": "dc61c468d79781eb5183426e88e844af16cdc3e5",
       "config": "sources/configmono.yaml"
     },
@@ -1015,7 +1015,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/RosaWagner/Borel",
+      "repo_url": "https://github.com/googlefonts/Borel",
       "rev": "68b8266ec6b70c4753b46753c8b103d2ee50b7c8",
       "config": "Borel/sources/config.yaml"
     },
@@ -1055,7 +1055,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SorkinType/Black-Ops",
+      "repo_url": "https://github.com/googlefonts/Black-Ops",
       "rev": "c955bed3517ad3d8606a8b0105d27538309fb70d",
       "config": "google/fonts/ofl/blackopsone/config.yaml",
       "config_is_external": true
@@ -1066,12 +1066,12 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SorkinType/Calistoga",
+      "repo_url": "https://github.com/googlefonts/Calistoga",
       "rev": "61662683b93028d797e7ddb327fd33ff7e2838d4",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SorkinType/Capriola-VF",
+      "repo_url": "https://github.com/googlefonts/Capriola-VF",
       "rev": "048a515c14cebe8ffe4a821c3c9c075450a80b97",
       "config": "sources/config.yaml"
     },
@@ -1546,7 +1546,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/anexasajoop/cambay",
+      "repo_url": "https://github.com/googlefonts/cambay",
       "rev": "538b69cc50d692cb0864372cab691a9da757c498",
       "config": "google/fonts/ofl/cambay/config.yaml",
       "config_is_external": true
@@ -1569,7 +1569,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/aoifemooney/makingbiorhyme",
+      "repo_url": "https://github.com/googlefonts/makingbiorhyme",
       "rev": "b3c0488559ad7c42e11b71e65d255344faff63b9",
       "config": "sources/config.yaml"
     },
@@ -1693,13 +1693,13 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/artandtype/Braah",
+      "repo_url": "https://github.com/googlefonts/Braah",
       "rev": "2b7ba2ea006af5a55313158531b6f0b71eca5ff8",
       "config": "google/fonts/ofl/braahone/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/ateliertriay/bricolage",
+      "repo_url": "https://github.com/googlefonts/bricolage",
       "rev": "84745e5b96261ae5f8c6c856e262fe78d1d6efdd",
       "config": "sources/config.yaml"
     },
@@ -1709,7 +1709,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/balt-dev/bytesized-gf",
+      "repo_url": "https://github.com/googlefonts/bytesized-gf",
       "rev": "11abbf2db0602d93f35ec9d493a074e384f0cdb3",
       "config": "sources/config.yaml"
     },
@@ -1730,7 +1730,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/bettergui/BeVietnamPro",
+      "repo_url": "https://github.com/googlefonts/BeVietnamPro",
       "rev": "804e62d81abbbcdcce5686069c69b41b8c245192",
       "config": "sources/config.yaml"
     },
@@ -1763,13 +1763,13 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cadsondemak/Charm",
+      "repo_url": "https://github.com/googlefonts/Charm",
       "rev": "873c5516023ae978e5a9de9e67b654d9ed92fc30",
       "config": "google/fonts/ofl/charm/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cadsondemak/Charmonman",
+      "repo_url": "https://github.com/googlefonts/Charmonman",
       "rev": "8590fc4aaefe8ccf9ec0abeff7f66b6bc1a83503",
       "config": "google/fonts/ofl/charmonman/config.yaml",
       "config_is_external": true
@@ -1841,7 +1841,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cadsondemak/chonburi",
+      "repo_url": "https://github.com/googlefonts/chonburi",
       "rev": "1c6599a6ae44a2d30ff3ee44d015ffab2c0cb014",
       "config": "google/fonts/ofl/chonburi/config.yaml",
       "config_is_external": true
@@ -1948,12 +1948,12 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/chiron-fonts/chiron-go-round-tc",
+      "repo_url": "https://github.com/googlefonts/chiron-go-round-tc",
       "rev": "803fb2f0423d5ce9683859cdaa19942896abaf74",
       "config": "scripts/config.yaml"
     },
     {
-      "repo_url": "https://github.com/chiron-fonts/chiron-hei-hk",
+      "repo_url": "https://github.com/googlefonts/chiron-hei-hk",
       "rev": "5d80c2cecb7d0d702c23b4caa71e524b030d99d5",
       "config": "scripts/config.yaml"
     },
@@ -1997,7 +1997,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/crozynski/comicneue",
+      "repo_url": "https://github.com/googlefonts/comicneue",
       "rev": "c5ee07b5eebc4cc6347badfad56cb0c705a2e41e",
       "config": "google/fonts/ofl/comicneue/config.yaml",
       "config_is_external": true
@@ -2040,7 +2040,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cyrealtype/Brawler",
+      "repo_url": "https://github.com/googlefonts/Brawler",
       "rev": "a8e1fc6a4c43dedc38394c4f4086f526b72e852d",
       "config": "sources/config.yaml"
     },
@@ -2146,7 +2146,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/dancoull/ClimateCrisis",
+      "repo_url": "https://github.com/googlefonts/ClimateCrisis",
       "rev": "8e3882135dddeb43f582ae88f337589dbba625f4",
       "config": "sources/config.yaml"
     },
@@ -2166,7 +2166,7 @@
       "config": "Source/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/danhhong/Bokor",
+      "repo_url": "https://github.com/googlefonts/Bokor",
       "rev": "b5d5f6e07e365610ad5a39d42f87505e85702432",
       "config": "Source/builder.yaml"
     },
@@ -2258,44 +2258,44 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/djrrb/Bungee",
+      "repo_url": "https://github.com/googlefonts/Bungee",
       "rev": "bb29250eb071b59c4e48f44cf146943e2aafae61",
       "config": "google/fonts/ofl/bungeecolor/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/djrrb/Bungee",
+      "repo_url": "https://github.com/googlefonts/Bungee",
       "rev": "eb03cf69adab5094f6b84e95357789cdf3bfeb99",
       "config": "google/fonts/ofl/bungee/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/djrrb/Bungee",
+      "repo_url": "https://github.com/googlefonts/Bungee",
       "rev": "eb03cf69adab5094f6b84e95357789cdf3bfeb99",
       "config": "google/fonts/ofl/bungeehairline/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/djrrb/Bungee",
+      "repo_url": "https://github.com/googlefonts/Bungee",
       "rev": "eb03cf69adab5094f6b84e95357789cdf3bfeb99",
       "config": "google/fonts/ofl/bungeeinline/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/djrrb/Bungee",
+      "repo_url": "https://github.com/googlefonts/Bungee",
       "rev": "eb03cf69adab5094f6b84e95357789cdf3bfeb99",
       "config": "google/fonts/ofl/bungeeoutline/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/djrrb/Bungee",
+      "repo_url": "https://github.com/googlefonts/Bungee",
       "rev": "eb03cf69adab5094f6b84e95357789cdf3bfeb99",
       "config": "google/fonts/ofl/bungeeshade/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/djrrb/Bungee",
+      "repo_url": "https://github.com/googlefonts/Bungee",
       "rev": "eb03cf69adab5094f6b84e95357789cdf3bfeb99",
       "config": "google/fonts/ofl/bungeespice/config.yaml",
       "config_is_external": true
@@ -2321,7 +2321,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/docrepair-fonts/caprasimo-fonts",
+      "repo_url": "https://github.com/googlefonts/caprasimo-fonts",
       "rev": "9f11e8fd4e8a4bdf069612a275a40103c5337ccf",
       "config": "sources/config.yaml"
     },
@@ -2394,7 +2394,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/erinmclaughlin/BhuTuka-Extended-One",
+      "repo_url": "https://github.com/googlefonts/BhuTuka-Extended-One",
       "rev": "ac2ad17bcd23da70b2c63a4ed794cbb7a7ebaac6",
       "config": "sources/builder.yaml"
     },
@@ -2473,7 +2473,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/changa-one",
+      "repo_url": "https://github.com/googlefonts/changa-one",
       "rev": "e8d7a3159a17875eb09b35b06e78ae706d8affe9",
       "config": "google/fonts/ofl/changaone/config.yaml",
       "config_is_external": true
@@ -2710,7 +2710,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/go108go/Chokokutai",
+      "repo_url": "https://github.com/googlefonts/Chokokutai",
       "rev": "55016eef4cfaf7d9001eeaa64ad5a0a0f20a67c7",
       "config": "google/fonts/ofl/chokokutai/config.yaml",
       "config_is_external": true
@@ -5774,7 +5774,7 @@
       "config": "sources/build.yaml"
     },
     {
-      "repo_url": "https://github.com/huertatipografica/betania-patmos",
+      "repo_url": "https://github.com/googlefonts/betania-patmos",
       "rev": "08c83ac9540b0b2bf86ddf6b632651142f31a93c",
       "config": "sources/config.yaml"
     },
@@ -5824,20 +5824,20 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/impallari/Cabin",
+      "repo_url": "https://github.com/googlefonts/Cabin",
       "rev": "70efa8c3179359cc50b01ca184fec8a694156140",
       "config": "google/fonts/ofl/cabin/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/impallari/Cabin",
+      "repo_url": "https://github.com/googlefonts/Cabin",
       "rev": "9476ee6f5459ee37cf8462452f3e4640c3a48519",
       "config": "google/fonts/ofl/cabincondensed/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/impallari/CabinSketch",
+      "repo_url": "https://github.com/googlefonts/CabinSketch",
       "rev": "f74674fd7ba37fdfcdad88b58d8d3983a320a68d",
       "config": "google/fonts/ofl/cabinsketch/config.yaml",
       "config_is_external": true
@@ -5854,12 +5854,12 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/indestructible-type/Besley",
+      "repo_url": "https://github.com/googlefonts/Besley",
       "rev": "eb8b1b7f62f9f328e4be345d3e5928fefba3c38e",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/indestructible-type/Bodoni",
+      "repo_url": "https://github.com/googlefonts/Bodoni",
       "rev": "30ce6cdc354ef179a3b72ba0f0e71826e599348c",
       "config": "sources/config.yaml"
     },
@@ -6100,12 +6100,12 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/kosmynkab/Bona-Nova",
+      "repo_url": "https://github.com/googlefonts/Bona-Nova",
       "rev": "a5cbdfb8741af20ea5bfe252f0128beed6c8beed",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/kosmynkab/Brygada-1918",
+      "repo_url": "https://github.com/googlefonts/Brygada-1918",
       "rev": "8325dc36ca87b8c7b8909c3e048fe90fd7e46c4b",
       "config": "sources/config.yaml"
     },
@@ -6200,7 +6200,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/m4rc1e/Chakra-Petch",
+      "repo_url": "https://github.com/googlefonts/Chakra-Petch",
       "rev": "6176529d05acf654f31e024daad77966319e499d",
       "config": "google/fonts/ofl/chakrapetch/config.yaml",
       "config_is_external": true
@@ -7681,59 +7681,59 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/petrvanblokland/TYPETR-Bitcount",
+      "repo_url": "https://github.com/googlefonts/TYPETR-Bitcount",
       "rev": "89e7994f73b7f5ced80e7cf493d40be9e66ff82f",
       "config": "google/fonts/ofl/bitcountgriddoubleink/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/petrvanblokland/TYPETR-Bitcount",
+      "repo_url": "https://github.com/googlefonts/TYPETR-Bitcount",
       "rev": "89e7994f73b7f5ced80e7cf493d40be9e66ff82f",
       "config": "google/fonts/ofl/bitcountgridsingleink/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/petrvanblokland/TYPETR-Bitcount",
+      "repo_url": "https://github.com/googlefonts/TYPETR-Bitcount",
       "rev": "89e7994f73b7f5ced80e7cf493d40be9e66ff82f",
       "config": "google/fonts/ofl/bitcountink/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/petrvanblokland/TYPETR-Bitcount",
+      "repo_url": "https://github.com/googlefonts/TYPETR-Bitcount",
       "rev": "89e7994f73b7f5ced80e7cf493d40be9e66ff82f",
       "config": "google/fonts/ofl/bitcountpropdoubleink/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/petrvanblokland/TYPETR-Bitcount",
+      "repo_url": "https://github.com/googlefonts/TYPETR-Bitcount",
       "rev": "af0818eaeb3b0839806ea19134fc18f317cdcf5a",
       "config": "google/fonts/ofl/bitcountgriddouble/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/petrvanblokland/TYPETR-Bitcount",
+      "repo_url": "https://github.com/googlefonts/TYPETR-Bitcount",
       "rev": "af0818eaeb3b0839806ea19134fc18f317cdcf5a",
       "config": "google/fonts/ofl/bitcountgridsingle/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/petrvanblokland/TYPETR-Bitcount",
+      "repo_url": "https://github.com/googlefonts/TYPETR-Bitcount",
       "rev": "af0818eaeb3b0839806ea19134fc18f317cdcf5a",
       "config": "google/fonts/ofl/bitcountpropdouble/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/petrvanblokland/TYPETR-Bitcount",
+      "repo_url": "https://github.com/googlefonts/TYPETR-Bitcount",
       "rev": "af0818eaeb3b0839806ea19134fc18f317cdcf5a",
       "config": "google/fonts/ofl/bitcountpropsingle/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/petrvanblokland/TYPETR-Bitcount",
+      "repo_url": "https://github.com/googlefonts/TYPETR-Bitcount",
       "rev": "af0818eaeb3b0839806ea19134fc18f317cdcf5a",
       "config": "google/fonts/ofl/bitcountsingle/config.yaml",
       "config_is_external": true
@@ -7864,7 +7864,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/satsuyako/CherryBomb",
+      "repo_url": "https://github.com/googlefonts/CherryBomb",
       "rev": "9171b63b087c39b1d769287287f38582a57911eb",
       "config": "google/fonts/ofl/cherrybombone/config.yaml",
       "config_is_external": true
@@ -8056,7 +8056,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/silnrsi/font-charis",
+      "repo_url": "https://github.com/googlefonts/font-charis",
       "rev": "f99e75143ab2295806f547f4b5bc7dfc4d7dde94",
       "config": "google/fonts/ofl/charissil/config.yaml",
       "config_is_external": true
@@ -8221,7 +8221,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/smc/Chilanka",
+      "repo_url": "https://github.com/googlefonts/Chilanka",
       "rev": "4688e5c6fcfb5ccf8fc9f28dedaa15b2eacbe8e9",
       "config": "google/fonts/ofl/chilanka/config.yaml",
       "config_is_external": true
@@ -8233,7 +8233,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/solmatas/BitterPro",
+      "repo_url": "https://github.com/googlefonts/BitterPro",
       "rev": "3238d7ae2cb0b564b81225d68b3c893a40b1d3ce",
       "config": "sources/config.yaml"
     },
@@ -8298,7 +8298,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/supertype-de/Blinker",
+      "repo_url": "https://github.com/googlefonts/Blinker",
       "rev": "35cee57f389012c6a213acab504efb82f81c3b8f",
       "config": "google/fonts/ofl/blinker/config.yaml",
       "config_is_external": true
@@ -8330,7 +8330,7 @@
       "config": "sources/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/tanukifont/Coral-Pixels",
+      "repo_url": "https://github.com/googlefonts/Coral-Pixels",
       "rev": "2817da74e36af89291ed233f6e2d799554eff991",
       "config": "sources/config.yaml"
     },
@@ -8470,7 +8470,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/typeoff/biryani",
+      "repo_url": "https://github.com/googlefonts/biryani",
       "rev": "6f7831d27b7458109cd88aceba28efeda057dadb",
       "config": "google/fonts/ofl/biryani/config.yaml",
       "config_is_external": true
@@ -8560,7 +8560,7 @@
       "config": "sources/config-Geist.yaml"
     },
     {
-      "repo_url": "https://github.com/vernnobile/CodaFont",
+      "repo_url": "https://github.com/googlefonts/codaFont",
       "rev": "41ce6c5246c919290b49dc97cc233815428636f2",
       "config": "google/fonts/ofl/coda/config.yaml",
       "config_is_external": true
@@ -8611,7 +8611,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/xconsau/Cause",
+      "repo_url": "https://github.com/googlefonts/Cause",
       "rev": "d7259fb3079c4d310c89a731c647829fba251495",
       "config": "sources/config.yaml"
     },
@@ -8626,97 +8626,97 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/xotypeco/big_shoulders",
+      "repo_url": "https://github.com/googlefonts/big_shoulders",
       "rev": "0b3d09a86862b19efae28eae0cd868f17c476b20",
       "config": "google/fonts/ofl/bigshouldersdisplaysc/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/xotypeco/big_shoulders",
+      "repo_url": "https://github.com/googlefonts/big_shoulders",
       "rev": "0b3d09a86862b19efae28eae0cd868f17c476b20",
       "config": "google/fonts/ofl/bigshouldersinlinedisplaysc/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/xotypeco/big_shoulders",
+      "repo_url": "https://github.com/googlefonts/big_shoulders",
       "rev": "0b3d09a86862b19efae28eae0cd868f17c476b20",
       "config": "google/fonts/ofl/bigshouldersinlinetextsc/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/xotypeco/big_shoulders",
+      "repo_url": "https://github.com/googlefonts/big_shoulders",
       "rev": "0b3d09a86862b19efae28eae0cd868f17c476b20",
       "config": "google/fonts/ofl/bigshouldersstencildisplaysc/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/xotypeco/big_shoulders",
+      "repo_url": "https://github.com/googlefonts/big_shoulders",
       "rev": "0b3d09a86862b19efae28eae0cd868f17c476b20",
       "config": "google/fonts/ofl/bigshouldersstenciltextsc/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/xotypeco/big_shoulders",
+      "repo_url": "https://github.com/googlefonts/big_shoulders",
       "rev": "0b3d09a86862b19efae28eae0cd868f17c476b20",
       "config": "google/fonts/ofl/bigshoulderstextsc/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/xotypeco/big_shoulders",
+      "repo_url": "https://github.com/googlefonts/big_shoulders",
       "rev": "41153e6fe01d218e933919a1d08c8e45065bc8fe",
       "config": "google/fonts/ofl/bigshouldersdisplay/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/xotypeco/big_shoulders",
+      "repo_url": "https://github.com/googlefonts/big_shoulders",
       "rev": "41153e6fe01d218e933919a1d08c8e45065bc8fe",
       "config": "google/fonts/ofl/bigshouldersinlinedisplay/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/xotypeco/big_shoulders",
+      "repo_url": "https://github.com/googlefonts/big_shoulders",
       "rev": "41153e6fe01d218e933919a1d08c8e45065bc8fe",
       "config": "google/fonts/ofl/bigshouldersinlinetext/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/xotypeco/big_shoulders",
+      "repo_url": "https://github.com/googlefonts/big_shoulders",
       "rev": "41153e6fe01d218e933919a1d08c8e45065bc8fe",
       "config": "google/fonts/ofl/bigshouldersstencildisplay/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/xotypeco/big_shoulders",
+      "repo_url": "https://github.com/googlefonts/big_shoulders",
       "rev": "41153e6fe01d218e933919a1d08c8e45065bc8fe",
       "config": "google/fonts/ofl/bigshouldersstenciltext/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/xotypeco/big_shoulders",
+      "repo_url": "https://github.com/googlefonts/big_shoulders",
       "rev": "41153e6fe01d218e933919a1d08c8e45065bc8fe",
       "config": "google/fonts/ofl/bigshoulderstext/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/xotypeco/big_shoulders",
+      "repo_url": "https://github.com/googlefonts/big_shoulders",
       "rev": "8ba99c9e347396d828b263b8b818269cb99eb27c",
       "config": "Big-Shoulders/sources/config.yml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/xotypeco/big_shoulders",
+      "repo_url": "https://github.com/googlefonts/big_shoulders",
       "rev": "8ba99c9e347396d828b263b8b818269cb99eb27c",
       "config": "Big-Shoulders-Inline/sources/config.yml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/xotypeco/big_shoulders",
+      "repo_url": "https://github.com/googlefonts/big_shoulders",
       "rev": "8ba99c9e347396d828b263b8b818269cb99eb27c",
       "config": "Big-Shoulders-Stencil/sources/config.yml",
       "has_rev_conflict": true
@@ -8813,7 +8813,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/kosbarts/Commissioner",
+      "repo_url": "https://github.com/googlefonts/Commissioner",
       "rev": "7fbf3f7d183e3b211a1a027ce8de44f41a87e8c1",
       "config": "sources/config.yml"
     }

@@ -1,8 +1,8 @@
 [
   {
     "configs": {
-      "chiron-fonts/chiron-go-round-tc/scripts/config.yaml": "803fb2f042",
-      "chiron-fonts/chiron-hei-hk/scripts/config.yaml": "5d80c2cecb",
+      "googlefonts/chiron-go-round-tc/scripts/config.yaml": "803fb2f042",
+      "googlefonts/chiron-hei-hk/scripts/config.yaml": "5d80c2cecb",
       "chiron-fonts/chiron-sung-hk/scripts/config.yaml": "65b752caf7"
     },
     "reason": "the repos are too large to build (moved from crater's hard-coded denylist)",
@@ -28,7 +28,7 @@
       "googlefonts/font-andika/$VIRTUAL/google/fonts/ofl/andika/config.yaml": "ca568520c6",
       "googlefonts/font-annapurna/$VIRTUAL/google/fonts/ofl/annapurnasil/config.yaml": "5bd915dff1",
       "silnrsi/font-bjcree/$VIRTUAL/google/fonts/ofl/bjcree/config.yaml": "5f901e4186",
-      "silnrsi/font-charis/$VIRTUAL/google/fonts/ofl/charissil/config.yaml": "f99e75143a",
+      "googlefonts/font-charis/$VIRTUAL/google/fonts/ofl/charissil/config.yaml": "f99e75143a",
       "silnrsi/font-daibannasil/$VIRTUAL/google/fonts/ofl/daibannasil/config.yaml": "dcf3e10a5a",
       "silnrsi/font-gentium/$VIRTUAL/google/fonts/ofl/gentiumbookplus/config.yaml": "7ac5e5ca61",
       "silnrsi/font-gentium/$VIRTUAL/google/fonts/ofl/gentiumplus/config.yaml": "7ac5e5ca61",
@@ -99,23 +99,23 @@
       "42dot/42dot-Sans/sources/config_variable.yaml": "d23e87fe44",
       "googlefonts/Asta-Sans/sources/config_variable.yaml": "62b8301ac4",
       "Gissio/font_tiny5/sources/config.yaml": "cd350d5028",
-      "Gue3bara/Cairo/sources/cairo.yaml": "73d16933c6",
-      "Gue3bara/Cairo/sources/cairoplay.yaml": "73d16933c6",
+      "googlefonts/Cairo/sources/cairo.yaml": "73d16933c6",
+      "googlefonts/Cairo/sources/cairoplay.yaml": "73d16933c6",
       "RedHatOfficial/Overpass/sources/config.yaml": "c580d28bfa",
       "TikTok/TikTokSans/sources/config.yaml": "1cfe2b707a",
       "aaronbell/LxgwWenkaiTC/sources/project.yaml": "a5cf76f5bd",
       "aaronbell/signika/sources/config.yaml": "bd066259b5",
       "arrowtype/shantell-sans/$VIRTUAL/google/fonts/ofl/shantellsans/config.yaml": "68f5eca149",
       "googlefonts/sawarabi-mincho/sources/config.yaml": "8bd1525717",
-      "petrvanblokland/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountgriddouble/config.yaml": "af0818eaeb",
-      "petrvanblokland/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountgriddoubleink/config.yaml": "89e7994f73",
-      "petrvanblokland/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountgridsingle/config.yaml": "af0818eaeb",
-      "petrvanblokland/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountgridsingleink/config.yaml": "89e7994f73",
-      "petrvanblokland/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountink/config.yaml": "89e7994f73",
-      "petrvanblokland/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountpropdouble/config.yaml": "af0818eaeb",
-      "petrvanblokland/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountpropdoubleink/config.yaml": "89e7994f73",
-      "petrvanblokland/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountpropsingle/config.yaml": "af0818eaeb",
-      "petrvanblokland/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountsingle/config.yaml": "af0818eaeb",
+      "googlefonts/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountgriddouble/config.yaml": "af0818eaeb",
+      "googlefonts/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountgriddoubleink/config.yaml": "89e7994f73",
+      "googlefonts/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountgridsingle/config.yaml": "af0818eaeb",
+      "googlefonts/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountgridsingleink/config.yaml": "89e7994f73",
+      "googlefonts/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountink/config.yaml": "89e7994f73",
+      "googlefonts/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountpropdouble/config.yaml": "af0818eaeb",
+      "googlefonts/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountpropdoubleink/config.yaml": "89e7994f73",
+      "googlefonts/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountpropsingle/config.yaml": "af0818eaeb",
+      "googlefonts/TYPETR-Bitcount/$VIRTUAL/google/fonts/ofl/bitcountsingle/config.yaml": "af0818eaeb",
       "rastikerdar/vazirmatn/$VIRTUAL/google/fonts/ofl/vazirmatn/config.yaml": "14f8686945",
       "stipub/stixfonts/$VIRTUAL/google/fonts/ofl/stixtwotext/config.yaml": "c4afdf3fa5"
     },
@@ -124,8 +124,8 @@
   },
   {
     "configs": {
-      "MoonlitOwen/CactusSerif/$VIRTUAL/google/fonts/ofl/cactusclassicalserif/config.yaml": "a267f9f320",
-      "MoonlitOwen/ChocolateSans/$VIRTUAL/google/fonts/ofl/chocolateclassicalsans/config.yaml": "624ecb8064",
+      "googlefonts/CactusSerif/$VIRTUAL/google/fonts/ofl/cactusclassicalserif/config.yaml": "a267f9f320",
+      "googlefonts/ChocolateSans/$VIRTUAL/google/fonts/ofl/chocolateclassicalsans/config.yaml": "624ecb8064",
       "MoonlitOwen/ThenKhung/$VIRTUAL/google/fonts/ofl/uoqmunthenkhung/config.yaml": "cdf0805fd0"
     },
     "reason": "the config names the raw FontCreator .ufoz, which the repo's build.sh extracts and repairs with source/fcp_ufo_process.py before building; crater builds the raw export (Cactus Classical Serif and Uoq Mun Then Khung fail on defects that script fixes: public.openTypeMeta dlng/slng stored as strings, class names escaped as @\\MARK)",
@@ -190,13 +190,13 @@
   },
   {
     "configs": {
-      "djrrb/Bungee/$VIRTUAL/google/fonts/ofl/bungee/config.yaml": "eb03cf69ad",
-      "djrrb/Bungee/$VIRTUAL/google/fonts/ofl/bungeecolor/config.yaml": "bb29250eb0",
-      "djrrb/Bungee/$VIRTUAL/google/fonts/ofl/bungeehairline/config.yaml": "eb03cf69ad",
-      "djrrb/Bungee/$VIRTUAL/google/fonts/ofl/bungeeinline/config.yaml": "eb03cf69ad",
-      "djrrb/Bungee/$VIRTUAL/google/fonts/ofl/bungeeoutline/config.yaml": "eb03cf69ad",
-      "djrrb/Bungee/$VIRTUAL/google/fonts/ofl/bungeeshade/config.yaml": "eb03cf69ad",
-      "djrrb/Bungee/$VIRTUAL/google/fonts/ofl/bungeespice/config.yaml": "eb03cf69ad"
+      "googlefonts/Bungee/$VIRTUAL/google/fonts/ofl/bungee/config.yaml": "eb03cf69ad",
+      "googlefonts/Bungee/$VIRTUAL/google/fonts/ofl/bungeecolor/config.yaml": "bb29250eb0",
+      "googlefonts/Bungee/$VIRTUAL/google/fonts/ofl/bungeehairline/config.yaml": "eb03cf69ad",
+      "googlefonts/Bungee/$VIRTUAL/google/fonts/ofl/bungeeinline/config.yaml": "eb03cf69ad",
+      "googlefonts/Bungee/$VIRTUAL/google/fonts/ofl/bungeeoutline/config.yaml": "eb03cf69ad",
+      "googlefonts/Bungee/$VIRTUAL/google/fonts/ofl/bungeeshade/config.yaml": "eb03cf69ad",
+      "googlefonts/Bungee/$VIRTUAL/google/fonts/ofl/bungeespice/config.yaml": "eb03cf69ad"
     },
     "reason": "the repo's build.sh assembles each Bungee family from the layers of the drawing UFO (scripts/assembleSources.py and friends) and compiles the result; these configs name the drawing UFO itself or a committed copy of an assembled UFO under sources/2-build (at bb29250e, the output of the older colorFont_* scripts), not what the build compiles",
     "link": "https://github.com/djrrb/Bungee/blob/eb03cf69adab5094f6b84e95357789cdf3bfeb99/build.sh#L7-L9"
