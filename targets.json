@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "fonts_repo_sha": "dd7137463f65b214676ecbc34ae6a12564700a4f",
+  "fonts_repo_sha": "38f49ace70adb7c6cfa5953562eba3fd59a01cb7",
   "sources": [
     {
       "repo_url": "https://github.com/42dot/42dot-Sans",
@@ -112,7 +112,7 @@
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/CatharsisFonts/Ysabeau",
+      "repo_url": "https://github.com/googlefonts/Ysabeau",
       "rev": "c21395fc7e596c66e8e03daa09babf245005ce01",
       "config": "sources/config.yaml"
     },
@@ -293,7 +293,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/Etcetera-Type-Co/Tourney",
+      "repo_url": "https://github.com/googlefonts/Tourney",
       "rev": "643f1026ad6d41b4527f42cd93c776414fdd6503",
       "config": "Sources/config.yaml"
     },
@@ -304,7 +304,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/FAlthausen/Vollkorn-Typeface",
+      "repo_url": "https://github.com/googlefonts/Vollkorn-Typeface",
       "rev": "38ab7a896bd6b163ac7f834ec696d6c68e5dedd6",
       "config": "google/fonts/ofl/vollkorn/config.yaml",
       "config_is_external": true
@@ -622,7 +622,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/MonicaRizzolli/Tomorrow",
+      "repo_url": "https://github.com/googlefonts/Tomorrow",
       "rev": "5be77729a028a17876819eb262d22ba5977b5d7c",
       "config": "google/fonts/ofl/tomorrow/config.yaml",
       "config_is_external": true
@@ -640,7 +640,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/MoonlitOwen/ThenKhung",
+      "repo_url": "https://github.com/googlefonts/ThenKhung",
       "rev": "cdf0805fd0db0aba5c7789f60033060e1566d4cc",
       "config": "google/fonts/ofl/uoqmunthenkhung/config.yaml",
       "config_is_external": true
@@ -1160,13 +1160,13 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/SorkinType/Varta",
+      "repo_url": "https://github.com/googlefonts/Varta",
       "rev": "38d842bff4d906c7f8859d898b1ac946a549c092",
       "config": "google/fonts/ofl/varta/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/SorkinType/Voltaire",
+      "repo_url": "https://github.com/googlefonts/Voltaire",
       "rev": "3587d918a1a19e01a9b8f9dbcb504ffc12d04dbe",
       "config": "sources/config.yaml"
     },
@@ -1230,50 +1230,50 @@
       "config": "googlefonts/sources/config-castoro-titling.yaml"
     },
     {
-      "repo_url": "https://github.com/TiroTypeworks/Indigo",
+      "repo_url": "https://github.com/googlefonts/Indigo",
       "rev": "24f67ca20ca4720eb4302592f2e0f6ec21042a5d",
       "config": "google/fonts/ofl/tirotelugu/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/TiroTypeworks/Indigo",
+      "repo_url": "https://github.com/googlefonts/Indigo",
       "rev": "98b5d3a01c534b7029af04a59d31e0d7d90be15a",
       "config": "google/fonts/ofl/tirobangla/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/TiroTypeworks/Indigo",
+      "repo_url": "https://github.com/googlefonts/Indigo",
       "rev": "98b5d3a01c534b7029af04a59d31e0d7d90be15a",
       "config": "google/fonts/ofl/tirodevanagarihindi/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/TiroTypeworks/Indigo",
+      "repo_url": "https://github.com/googlefonts/Indigo",
       "rev": "98b5d3a01c534b7029af04a59d31e0d7d90be15a",
       "config": "google/fonts/ofl/tirodevanagarimarathi/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/TiroTypeworks/Indigo",
+      "repo_url": "https://github.com/googlefonts/Indigo",
       "rev": "98b5d3a01c534b7029af04a59d31e0d7d90be15a",
       "config": "google/fonts/ofl/tirodevanagarisanskrit/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/TiroTypeworks/Indigo",
+      "repo_url": "https://github.com/googlefonts/Indigo",
       "rev": "98b5d3a01c534b7029af04a59d31e0d7d90be15a",
       "config": "google/fonts/ofl/tirogurmukhi/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/TiroTypeworks/Indigo",
+      "repo_url": "https://github.com/googlefonts/Indigo",
       "rev": "98b5d3a01c534b7029af04a59d31e0d7d90be15a",
       "config": "google/fonts/ofl/tirokannada/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/TiroTypeworks/Indigo",
+      "repo_url": "https://github.com/googlefonts/Indigo",
       "rev": "98b5d3a01c534b7029af04a59d31e0d7d90be15a",
       "config": "google/fonts/ofl/tirotamil/config.yaml",
       "config_is_external": true
@@ -1740,13 +1740,13 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/bettergui/ViaodaLibre",
+      "repo_url": "https://github.com/googlefonts/ViaodaLibre",
       "rev": "a0d8da9d47c56c3ee53f9ca954b025734975a657",
       "config": "google/fonts/ofl/viaodalibre/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/bluemix/vibes-typeface",
+      "repo_url": "https://github.com/googlefonts/vibes-typeface",
       "rev": "4cfe8e24413fc3711d3bba4c278e17429f93fc13",
       "config": "google/fonts/ofl/vibes/config.yaml",
       "config_is_external": true
@@ -1907,7 +1907,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/canonical/Ubuntu-Sans-Mono-fonts",
+      "repo_url": "https://github.com/googlefonts/Ubuntu-Sans-Mono-fonts",
       "rev": "5f47c8f963e2863468e49d2bb5bb6e6c4eb18ef7",
       "config": "sources/config.yaml"
     },
@@ -1986,7 +1986,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/coreyhu/Urbanist",
+      "repo_url": "https://github.com/googlefonts/Urbanist",
       "rev": "549716453f76335ccc5a9e537cbe0da03d6fed34",
       "config": "sources/config.yaml"
     },
@@ -2125,7 +2125,7 @@
       "config": "source/config.yaml"
     },
     {
-      "repo_url": "https://github.com/cyrealtype/Wire-One",
+      "repo_url": "https://github.com/googlefonts/Wire-One",
       "rev": "16db96d77889d4a8de2015ca5f3fc965446437d4",
       "config": "sources/builder.yaml"
     },
@@ -2586,19 +2586,19 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/unica",
+      "repo_url": "https://github.com/googlefonts/unica",
       "rev": "e92da87539ff465aab50b7767512080bf71e39f1",
       "config": "google/fonts/ofl/unicaone/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/unlock",
+      "repo_url": "https://github.com/googlefonts/unlock",
       "rev": "cf3defaec0849f2d59a9db60eb810ffa32d07eee",
       "config": "google/fonts/ofl/unlock/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/warnes",
+      "repo_url": "https://github.com/googlefonts/warnes",
       "rev": "ec72daae3a0a1542706f636b9165f70874599cc5",
       "config": "google/fonts/ofl/warnes/config.yaml",
       "config_is_external": true
@@ -2684,7 +2684,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/fontworks-fonts/Train",
+      "repo_url": "https://github.com/googlefonts/Train",
       "rev": "2972a9857a8332c2af86b221799558c177ba9012",
       "config": "google/fonts/ofl/trainone/config.yaml",
       "config_is_external": true
@@ -6057,7 +6057,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/jrgdrs/Wittgenstein",
+      "repo_url": "https://github.com/googlefonts/Wittgenstein",
       "rev": "56c1cf1b4a9f5127d4621f1e167f6415b0a284e9",
       "config": "sources/config.yaml"
     },
@@ -6115,7 +6115,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/ktkm/Vend-Sans",
+      "repo_url": "https://github.com/googlefonts/Vend-Sans",
       "rev": "2663f1c7da5f71a0dd073b6dd6e42645b678d661",
       "config": "sources/config.yaml"
     },
@@ -6218,13 +6218,13 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/m4rc1e/Trocchi",
+      "repo_url": "https://github.com/googlefonts/Trocchi",
       "rev": "543ac4fee3173ed80706c4caf5398b8bb3439ae1",
       "config": "google/fonts/ofl/trocchi/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/m4rc1e/Varela-Round-Hebrew",
+      "repo_url": "https://github.com/googlefonts/Varela-Round-Hebrew",
       "rev": "9bb2c89690095dd41f0f74d4954d3196eeaed68e",
       "config": "sources/config.yaml"
     },
@@ -6379,13 +6379,13 @@
       "config": "sources/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/mooniak/yaldevi-font",
+      "repo_url": "https://github.com/googlefonts/yaldevi-font",
       "rev": "187eddeb8dae00acd11f2b96e0c74ea3d70ed302",
       "config": "sources/builder.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/mooniak/yaldevi-font",
+      "repo_url": "https://github.com/googlefonts/yaldevi-font",
       "rev": "bd4f7c3222d4508c61bdcdc33467f5a865470370",
       "config": "google/fonts/ofl/yaldevicolombo/config.yaml",
       "config_is_external": true
@@ -6419,7 +6419,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/mt-funa/Tsukimi-Rounded",
+      "repo_url": "https://github.com/googlefonts/Tsukimi-Rounded",
       "rev": "7199ebaed5a78b14f7824cc3ea44f5694e790807",
       "config": "google/fonts/ofl/tsukimirounded/config.yaml",
       "config_is_external": true
@@ -6453,7 +6453,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/nguyentype/vinasans",
+      "repo_url": "https://github.com/googlefonts/vinasans",
       "rev": "e99f043b3542ccaf24a21f04601942ca8bc28d53",
       "config": "sources/config.yaml"
     },
@@ -6463,7 +6463,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/noirblancrouge/YoungSerif",
+      "repo_url": "https://github.com/googlefonts/YoungSerif",
       "rev": "d307c79320df6b8ccc656b5ab83719519ddffc28",
       "config": "sources/config.yaml"
     },
@@ -6474,7 +6474,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/noponies/Turret-Road",
+      "repo_url": "https://github.com/googlefonts/Turret-Road",
       "rev": "c77a268e22034f5427de1bbed2d13fdf7b91b1d8",
       "config": "google/fonts/ofl/turretroad/config.yaml",
       "config_is_external": true
@@ -7790,7 +7790,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/rastikerdar/vazirmatn",
+      "repo_url": "https://github.com/googlefonts/vazirmatn",
       "rev": "14f8686945b97ac535bdb144a7c3794431d894d2",
       "config": "google/fonts/ofl/vazirmatn/config.yaml",
       "config_is_external": true
@@ -7859,7 +7859,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/rubjo/victor-mono-font",
+      "repo_url": "https://github.com/googlefonts/victor-mono-font",
       "rev": "8c00076e5afe53f3707db3ec0865b93f6d464b04",
       "config": "sources/config.yaml"
     },
@@ -7958,22 +7958,22 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/scfried/soft-type-yarndings",
+      "repo_url": "https://github.com/googlefonts/soft-type-yarndings",
       "rev": "31a5afb1007733ed93b7ade5b1eccc164fc75bca",
       "config": "sources/config-yarndings12.yaml"
     },
     {
-      "repo_url": "https://github.com/scfried/soft-type-yarndings",
+      "repo_url": "https://github.com/googlefonts/soft-type-yarndings",
       "rev": "31a5afb1007733ed93b7ade5b1eccc164fc75bca",
       "config": "sources/config-yarndings12charted.yaml"
     },
     {
-      "repo_url": "https://github.com/scfried/soft-type-yarndings",
+      "repo_url": "https://github.com/googlefonts/soft-type-yarndings",
       "rev": "31a5afb1007733ed93b7ade5b1eccc164fc75bca",
       "config": "sources/config-yarndings20.yaml"
     },
     {
-      "repo_url": "https://github.com/scfried/soft-type-yarndings",
+      "repo_url": "https://github.com/googlefonts/soft-type-yarndings",
       "rev": "31a5afb1007733ed93b7ade5b1eccc164fc75bca",
       "config": "sources/config-yarndings20charted.yaml"
     },
@@ -8206,7 +8206,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/slavonic/Triodion",
+      "repo_url": "https://github.com/googlefonts/Triodion",
       "rev": "3274de97310bf4660d6fb2a1ea49f771071be4b0",
       "config": "sources/config.yaml"
     },
@@ -8335,7 +8335,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/tanukifont/YuseiMagic",
+      "repo_url": "https://github.com/googlefonts/YuseiMagic",
       "rev": "d622b0ea84059a411a1344bd2f948d9e0df92a1b",
       "config": "google/fonts/ofl/yuseimagic/config.yaml",
       "config_is_external": true
@@ -8498,12 +8498,12 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/typofactur/winkyrough",
+      "repo_url": "https://github.com/googlefonts/winkyrough",
       "rev": "505f77bdee3b09d4290a9a6813d1eded2dea81b5",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/typofactur/winkysans",
+      "repo_url": "https://github.com/googlefonts/winkysans",
       "rev": "0c6c255d031c0328fcfcfbee5fbb87289ff18bc2",
       "config": "sources/config.yaml"
     },
@@ -8606,7 +8606,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/wix/wixmadefor",
+      "repo_url": "https://github.com/googlefonts/wixmadefor",
       "rev": "85646f130c8d3edffe66c4d8755c3f9f7abfa877",
       "config": "sources/config.yaml"
     },
@@ -8776,7 +8776,7 @@
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/yanone/kaffeesatz",
+      "repo_url": "https://github.com/googlefonts/kaffeesatz",
       "rev": "104c0ced99e8390bf5b138c5ca6065c0f5fcc333",
       "config": "sources/config.yaml"
     },
@@ -8786,7 +8786,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/yellow-type-foundry/xanhmono",
+      "repo_url": "https://github.com/googlefonts/xanhmono",
       "rev": "5c0ceb816ffc1e8f79be71c82a43201395f3eca5",
       "config": "google/fonts/ofl/xanhmono/config.yaml",
       "config_is_external": true
