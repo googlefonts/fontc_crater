@@ -29,10 +29,10 @@
       "googlefonts/font-annapurna/$VIRTUAL/google/fonts/ofl/annapurnasil/config.yaml": "5bd915dff1",
       "silnrsi/font-bjcree/$VIRTUAL/google/fonts/ofl/bjcree/config.yaml": "5f901e4186",
       "googlefonts/font-charis/$VIRTUAL/google/fonts/ofl/charissil/config.yaml": "f99e75143a",
-      "silnrsi/font-daibannasil/$VIRTUAL/google/fonts/ofl/daibannasil/config.yaml": "dcf3e10a5a",
+      "googlefonts/font-daibannasil/$VIRTUAL/google/fonts/ofl/daibannasil/config.yaml": "dcf3e10a5a",
       "silnrsi/font-gentium/$VIRTUAL/google/fonts/ofl/gentiumbookplus/config.yaml": "7ac5e5ca61",
       "silnrsi/font-gentium/$VIRTUAL/google/fonts/ofl/gentiumplus/config.yaml": "7ac5e5ca61",
-      "silnrsi/font-harmattan/$VIRTUAL/google/fonts/ofl/harmattan/config.yaml": "b8d089bdb2",
+      "googlefonts/font-harmattan/$VIRTUAL/google/fonts/ofl/harmattan/config.yaml": "b8d089bdb2",
       "silnrsi/font-idiqlat/$VIRTUAL/google/fonts/ofl/idiqlat/config.yaml": "ed19e4c206",
       "silnrsi/font-kanchenjunga/$VIRTUAL/google/fonts/ofl/kanchenjunga/config.yaml": "19a3efac0c",
       "silnrsi/font-kayphodu/$VIRTUAL/google/fonts/ofl/kayphodu/config.yaml": "4c49d8ac7a",
@@ -183,7 +183,7 @@
   },
   {
     "configs": {
-      "vercel/geist-font/sources/config-GeistSerif.yaml": "a2026e99b3"
+      "googlefonts/geist-font/sources/config-GeistSerif.yaml": "a2026e99b3"
     },
     "reason": "the config documents a family built by scripts/build-geist-serif.py, not gftools: it expands the Glyphs corner components and stroked paths in a copy of the source before running fontmake; crater builds the source as committed",
     "link": "https://github.com/vercel/geist-font/blob/a2026e99b3f1b36ffb6c0473fdf383e97d3f9d5a/sources/config-GeistSerif.yaml#L1-L2"
