@@ -39,7 +39,7 @@
       "silnrsi/font-kedebideri/$VIRTUAL/google/fonts/ofl/kedebideri/config.yaml": "4973b2e025",
       "googlefonts/font-lateef/$VIRTUAL/google/fonts/ofl/lateef/config.yaml": "d682ea7cc0",
       "googlefonts/font-lisu-bosa/$VIRTUAL/google/fonts/ofl/lisubosa/config.yaml": "95b4da9504",
-      "silnrsi/font-mingzat/$VIRTUAL/google/fonts/ofl/mingzat/config.yaml": "613ac08e03",
+      "googlefonts/font-mingzat/$VIRTUAL/google/fonts/ofl/mingzat/config.yaml": "613ac08e03",
       "silnrsi/font-namdhinggo/$VIRTUAL/google/fonts/ofl/namdhinggo/config.yaml": "0523659e89",
       "silnrsi/font-narnoor/$VIRTUAL/google/fonts/ofl/narnoor/config.yaml": "53fa5d8f5c",
       "silnrsi/font-nuosu/$VIRTUAL/google/fonts/ofl/nuosusil/config.yaml": "1e9b50a3cb",
@@ -87,7 +87,7 @@
       "itfoundry/kumar/$VIRTUAL/google/fonts/ofl/kumarone/config.yaml": "551e277f8f",
       "itfoundry/kumar/$VIRTUAL/google/fonts/ofl/kumaroneoutline/config.yaml": "551e277f8f",
       "jonpinhorn/shrikhand/$VIRTUAL/google/fonts/ofl/shrikhand/config.yaml": "c11c9b0720",
-      "lipiraval/Mogra/$VIRTUAL/google/fonts/ofl/mogra/config.yaml": "048039d237",
+      "googlefonts/mogra/$VIRTUAL/google/fonts/ofl/mogra/config.yaml": "048039d237",
       "googlefonts/abhaya-libre-font/$VIRTUAL/google/fonts/ofl/abhayalibre/config.yaml": "ade314aa67",
       "mooniak/yaldevi-font/$VIRTUAL/google/fonts/ofl/yaldevicolombo/config.yaml": "bd4f7c3222"
     },
@@ -167,7 +167,7 @@
   {
     "configs": {
       "Etcetera-Type-Co/Trispace/$VIRTUAL/google/fonts/ofl/trispace/config.yaml": "8f332ade4a",
-      "huertatipografica/piazzolla/$VIRTUAL/google/fonts/ofl/piazzolla/config.yaml": "fbd775f98a",
+      "googlefonts/piazzolla/$VIRTUAL/google/fonts/ofl/piazzolla/config.yaml": "fbd775f98a",
       "googlefonts/Jost/$VIRTUAL/google/fonts/ofl/jost/config.yaml": "35f141c970"
     },
     "reason": "the repo's build script rewrites the design space before compiling: Piazzolla's tools/processDesignSpace.py remaps wght and generates the opsz masters from re-spaced, scaled copies; Jost's scripts/build-GF.sh compiles a sed-rewritten copy of sources/ with regenerated italic masters and instances; Trispace's build-vf.sh compiles a hand-written designspace that puts the masters at wght 800 and wdth 125 where the .glyphs says 900 and 200; crater builds the committed sources",
