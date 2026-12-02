@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "fonts_repo_sha": "d7397a67b475b17aeecdb65735337caf3f3be0f4",
+  "fonts_repo_sha": "dd7137463f65b214676ecbc34ae6a12564700a4f",
   "sources": [
     {
       "repo_url": "https://github.com/42dot/42dot-Sans",
@@ -18,7 +18,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Afrotype/tac",
+      "repo_url": "https://github.com/googlefonts/tac",
       "rev": "85b9001fb4c9f6801808de5ee2f5e257ad062856",
       "config": "sources/config.yaml"
     },
@@ -33,18 +33,18 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/AlistairMcCready/Special-Gothic",
+      "repo_url": "https://github.com/googlefonts/Special-Gothic",
       "rev": "17774cf97eec75a115aebc7ed66a57ce67b88177",
       "config": "sources/config.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/AlistairMcCready/Special-Gothic",
+      "repo_url": "https://github.com/googlefonts/Special-Gothic",
       "rev": "805adb65b7262a7abf1c37877ff657111bfcf864",
       "config": "sources/config-condensed.yaml"
     },
     {
-      "repo_url": "https://github.com/AlistairMcCready/Special-Gothic",
+      "repo_url": "https://github.com/googlefonts/Special-Gothic",
       "rev": "805adb65b7262a7abf1c37877ff657111bfcf864",
       "config": "sources/config-expanded.yaml"
     },
@@ -153,17 +153,17 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/DylanYoungKoto/Stack-Sans",
+      "repo_url": "https://github.com/googlefonts/Stack-Sans",
       "rev": "4b62a2ddf8c2ff3bb1c31bfe97c8fa3aab26a0cd",
       "config": "sources/config-headline.yaml"
     },
     {
-      "repo_url": "https://github.com/DylanYoungKoto/Stack-Sans",
+      "repo_url": "https://github.com/googlefonts/Stack-Sans",
       "rev": "4b62a2ddf8c2ff3bb1c31bfe97c8fa3aab26a0cd",
       "config": "sources/config-text.yaml"
     },
     {
-      "repo_url": "https://github.com/DylanYoungKoto/Stack-Sans",
+      "repo_url": "https://github.com/googlefonts/Stack-Sans",
       "rev": "b9f1dbd88aa25563ed2ea60aa14ec4436e0c8015",
       "config": "sources/config-notch.yaml",
       "has_rev_conflict": true
@@ -573,7 +573,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/ManiackersDesign/slackside",
+      "repo_url": "https://github.com/googlefonts/slackside",
       "rev": "e5a03bb81c7a6c6eb9f901b993c2164213f143d4",
       "config": "google/fonts/ofl/slacksideone/config.yaml",
       "config_is_external": true
@@ -669,152 +669,152 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "0c9d20f75e69991e2f3b075d978d9e23844027b6",
       "config": "pixels/sources/pixels.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "112698043433bee2d652b8fa1943ea2c19854550",
       "config": "glitchpop/sources/config.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "3a1ee9007cf7a5a4d2991fb4e6404ca97b141925",
       "config": "gemstones/sources/gemstones.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "3a1ee9007cf7a5a4d2991fb4e6404ca97b141925",
       "config": "spraypaint/sources/spraypaint.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "409369746e32796524d9b0b6c9c5aa6445c83bcd",
       "config": "doodleshadow/sources/config.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "409369746e32796524d9b0b6c9c5aa6445c83bcd",
       "config": "doodletriangles/sources/config.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "4d7ed915105cea35a8aba9399480ad020bb74d08",
       "config": "moonrocks/sources/moonrocks.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "4d7ed915105cea35a8aba9399480ad020bb74d08",
       "config": "wetpaint/sources/wetpaint.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "6555502a8b48b1aa3b8c773d34a871a9fb84a2b8",
       "config": "maps/sources/config.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "70c5affdb044fecf4eb4988c320b8bfa8e8005c6",
       "config": "beastly/sources/beastly.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "70c5affdb044fecf4eb4988c320b8bfa8e8005c6",
       "config": "bubbles/sources/bubbles.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "70c5affdb044fecf4eb4988c320b8bfa8e8005c6",
       "config": "glitch/sources/glitch.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "70c5affdb044fecf4eb4988c320b8bfa8e8005c6",
       "config": "microbe/sources/microbe.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "70c5affdb044fecf4eb4988c320b8bfa8e8005c6",
       "config": "puddles/sources/puddles.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "8064988f06c4126e1cf1596baab46f9aeb626056",
       "config": "80sfade/sources/80sfade.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "bc320bc8232696b7a88109217eee5ca1194aabbb",
       "config": "storm/sources/storm.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "c70421b2f209e0aa88a84210d94da557602a5e56",
       "config": "lines/sources/config.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "c70421b2f209e0aa88a84210d94da557602a5e56",
       "config": "scribble/sources/config.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "ce04d776b395e0f8dc68984778a1a467680f4c7e",
       "config": "vinyl/sources/vinyl.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "df817f272b98fb24d9c3b10323ac08ab74c08227",
       "config": "brokenfax/sources/config.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "f61d39563df1f583122af0866fc827666c2b385b",
       "config": "burned/sources/burned.yaml"
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "f61d39563df1f583122af0866fc827666c2b385b",
       "config": "dirt/sources/dirt.yaml"
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "f61d39563df1f583122af0866fc827666c2b385b",
       "config": "distressed/sources/distressed.yaml"
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "f61d39563df1f583122af0866fc827666c2b385b",
       "config": "iso/sources/iso.yaml"
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "f61d39563df1f583122af0866fc827666c2b385b",
       "config": "markerhatch/sources/markerhatch.yaml"
     },
     {
-      "repo_url": "https://github.com/NaN-xyz/Rubik-Filtered",
+      "repo_url": "https://github.com/googlefonts/Rubik-Filtered",
       "rev": "f61d39563df1f583122af0866fc827666c2b385b",
       "config": "maze/sources/maze.yaml"
     },
@@ -941,12 +941,12 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/Rosario",
+      "repo_url": "https://github.com/googlefonts/Rosario",
       "rev": "d8bf83600979c82357d8023243d3d01a386fc7fe",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/Saira",
+      "repo_url": "https://github.com/googlefonts/Saira",
       "rev": "1916f2a575479b626238d9842126e63aa208eebf",
       "config": "Saira/sources/config.yaml"
     },
@@ -956,13 +956,13 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/Sansita-Swashed",
+      "repo_url": "https://github.com/googlefonts/Sansita-Swashed",
       "rev": "4b18bac65511ce185c1dc687472a8c77bdc6cc4d",
       "config": "google/fonts/ofl/sansitaswashed/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/Texturina",
+      "repo_url": "https://github.com/googlefonts/Texturina",
       "rev": "5f38963152042ab3bcb1722c1bdcc950f8605345",
       "config": "sources/config.yaml"
     },
@@ -994,17 +994,17 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/RedHatOfficial/RedHatFont",
+      "repo_url": "https://github.com/googlefonts/RedHatFont",
       "rev": "32287097803f6c58136b60bc7a4a594a7fcbd689",
       "config": "source/Mono/config.yaml"
     },
     {
-      "repo_url": "https://github.com/RedHatOfficial/RedHatFont",
+      "repo_url": "https://github.com/googlefonts/RedHatFont",
       "rev": "32287097803f6c58136b60bc7a4a594a7fcbd689",
       "config": "source/Proportional/RedHatDisplay/config.yaml"
     },
     {
-      "repo_url": "https://github.com/RedHatOfficial/RedHatFont",
+      "repo_url": "https://github.com/googlefonts/RedHatFont",
       "rev": "32287097803f6c58136b60bc7a4a594a7fcbd689",
       "config": "source/Proportional/RedHatText/config.yaml"
     },
@@ -1020,7 +1020,7 @@
       "config": "Borel/sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SUSE/suse-font",
+      "repo_url": "https://github.com/googlefonts/suse-font",
       "rev": "7159afb2555b06d3a5c2f90e4d324e59e69c277d",
       "config": "sources/config.yaml"
     },
@@ -1133,12 +1133,12 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SorkinType/SplineSans",
+      "repo_url": "https://github.com/googlefonts/SplineSans",
       "rev": "5196436e0714c188c70f30a93b4759e8ed8afb69",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SorkinType/SplineSansMono",
+      "repo_url": "https://github.com/googlefonts/SplineSansMono",
       "rev": "b167db03b7d7ae754bf7071c13415e7aeee7d073",
       "config": "sources/config.yaml"
     },
@@ -1209,12 +1209,12 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/ThomasJockin/readexpro",
+      "repo_url": "https://github.com/googlefonts/readexpro",
       "rev": "563dfbb36ae45e52ec50829b016ce724ac2fca70",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/TikTok/TikTokSans",
+      "repo_url": "https://github.com/googlefonts/TikTokSans",
       "rev": "1cfe2b707a0348b18fecf94532a5c7636d0acc43",
       "config": "sources/config.yaml"
     },
@@ -1517,19 +1517,19 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/aliftype/reem-kufi",
+      "repo_url": "https://github.com/googlefonts/reem-kufi",
       "rev": "359f25e571c7d56d6ef48c844c2f641a7a124a4d",
       "config": "google/fonts/ofl/reemkufifun/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/aliftype/reem-kufi",
+      "repo_url": "https://github.com/googlefonts/reem-kufi",
       "rev": "359f25e571c7d56d6ef48c844c2f641a7a124a4d",
       "config": "google/fonts/ofl/reemkufiink/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/aliftype/reem-kufi",
+      "repo_url": "https://github.com/googlefonts/reem-kufi",
       "rev": "d304c9a381a4b005d9527312c8d51508e57ed0ed",
       "config": "google/fonts/ofl/reemkufi/config.yaml",
       "config_is_external": true,
@@ -1574,7 +1574,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/appajid/Sirivennela",
+      "repo_url": "https://github.com/googlefonts/Sirivennela",
       "rev": "1e9e8dbbc7a3fd9e4c352aeb865a7328dae07eed",
       "config": "sources/config.yaml"
     },
@@ -1681,13 +1681,13 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/arrowtype/recursive",
+      "repo_url": "https://github.com/googlefonts/recursive",
       "rev": "071fc21f217781110d67e8d0bf5021f31cbdcb85",
       "config": "google/fonts/ofl/recursive/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/arrowtype/shantell-sans",
+      "repo_url": "https://github.com/googlefonts/shantell-sans",
       "rev": "68f5eca1490a58973b2a814d3a7d0f61291fd0c9",
       "config": "google/fonts/ofl/shantellsans/config.yaml",
       "config_is_external": true
@@ -1720,7 +1720,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/batsimadz/Sankofa-Display",
+      "repo_url": "https://github.com/googlefonts/Sankofa-Display",
       "rev": "078848b9058a9e51b36ac4602c7c7424d34bef21",
       "config": "sources/config.yaml"
     },
@@ -1817,19 +1817,19 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cadsondemak/Sarabun",
+      "repo_url": "https://github.com/googlefonts/Sarabun",
       "rev": "854cdbc6afa002ff8c2ce6aa7b86f99c7f71c9eb",
       "config": "google/fonts/ofl/sarabun/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cadsondemak/Srisakdi",
+      "repo_url": "https://github.com/googlefonts/Srisakdi",
       "rev": "db08a3a88093caf28fddb5ec3e90825114c9ea8d",
       "config": "google/fonts/ofl/srisakdi/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cadsondemak/Thasadith",
+      "repo_url": "https://github.com/googlefonts/Thasadith",
       "rev": "033efaea8de73e59dc6bace69d2ffb69d4598b03",
       "config": "google/fonts/ofl/thasadith/config.yaml",
       "config_is_external": true
@@ -1889,7 +1889,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cadsondemak/sriracha",
+      "repo_url": "https://github.com/googlefonts/sriracha",
       "rev": "6c6cf92ed8b0b45caca566d999d2dadc7e35f2fd",
       "config": "google/fonts/ofl/sriracha/config.yaml",
       "config_is_external": true
@@ -1943,7 +1943,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/chankfonts/Teachers-fonts",
+      "repo_url": "https://github.com/googlefonts/Teachers-fonts",
       "rev": "71a4377cf26d6d016527557d2c8bd18894d0c7ad",
       "config": "sources/config.yaml"
     },
@@ -1963,13 +1963,13 @@
       "config": "scripts/config.yaml"
     },
     {
-      "repo_url": "https://github.com/christiannaths/redacted-font",
+      "repo_url": "https://github.com/googlefonts/redacted-font",
       "rev": "c86d607ca8531631aeff4d3aacb44de05a2ed523",
       "config": "Redacted/sources/config.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/christiannaths/redacted-font",
+      "repo_url": "https://github.com/googlefonts/redacted-font",
       "rev": "dae1afaa7d96c89825c5e0193f07b4b16ccef4d7",
       "config": "RedactedScript/sources/config.yaml"
     },
@@ -2237,7 +2237,7 @@
       "config": "Source/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/danhhong/Taprom",
+      "repo_url": "https://github.com/googlefonts/Taprom",
       "rev": "9dac96ed769128b07cf9f0b8d03ed6932f640d7e",
       "config": "Source/builder.yaml"
     },
@@ -2372,7 +2372,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/eifetx/Sour-Gummy-Fonts",
+      "repo_url": "https://github.com/googlefonts/Sour-Gummy-Fonts",
       "rev": "36ed784f767ea3c7a56d8141ab187e49d3e9bb8d",
       "config": "sources/config.yaml"
     },
@@ -2449,7 +2449,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/etunni/Strait",
+      "repo_url": "https://github.com/googlefonts/strait",
       "rev": "527c8d122601563758492117058d6727aa58cd32",
       "config": "google/fonts/ofl/strait/config.yaml",
       "config_is_external": true
@@ -2631,13 +2631,13 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/fontdasu/ShipporiAntique",
+      "repo_url": "https://github.com/googlefonts/ShipporiAntique",
       "rev": "5653d23ee96e457921b2dbec7692e8e5d243e5fe",
       "config": "google/fonts/ofl/shipporiantique/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/fontdasu/ShipporiAntique",
+      "repo_url": "https://github.com/googlefonts/ShipporiAntique",
       "rev": "5653d23ee96e457921b2dbec7692e8e5d243e5fe",
       "config": "google/fonts/ofl/shipporiantiqueb1/config.yaml",
       "config_is_external": true
@@ -2666,19 +2666,19 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/fontworks-fonts/Reggae",
+      "repo_url": "https://github.com/googlefonts/Reggae",
       "rev": "fe9be09d02ad8ba5e71d5ce24efc5249fe77dcfc",
       "config": "google/fonts/ofl/reggaeone/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/fontworks-fonts/RocknRoll",
+      "repo_url": "https://github.com/googlefonts/RocknRoll",
       "rev": "29a2aa8bb7ab10702dee769ee681a9baeeb52ec1",
       "config": "google/fonts/ofl/rocknrollone/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/fontworks-fonts/Stick",
+      "repo_url": "https://github.com/googlefonts/Stick",
       "rev": "069a1101e3fd51e60205710157f8b6a996ffea61",
       "config": "google/fonts/ofl/stick/config.yaml",
       "config_is_external": true
@@ -5738,7 +5738,7 @@
       "config": "source/config.yaml"
     },
     {
-      "repo_url": "https://github.com/hans-thiessen/Rethink-Sans",
+      "repo_url": "https://github.com/googlefonts/Rethink-Sans",
       "rev": "20d5980cd14ce827e82d7fc58d758f7cc5086c91",
       "config": "sources/config.yaml"
     },
@@ -5808,7 +5808,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/hyvyys/Tektur",
+      "repo_url": "https://github.com/googlefonts/Tektur",
       "rev": "0313e9612ed814c7a480fa54c7b295452b966954",
       "config": "sources/config.yaml"
     },
@@ -5995,17 +5995,17 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/jenskutilek/homecomputer-fonts",
+      "repo_url": "https://github.com/googlefonts/homecomputer-fonts",
       "rev": "09b2f79d686453d3bc160d04a687488e66962c43",
       "config": "Sixtyfour/sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/jenskutilek/homecomputer-fonts",
+      "repo_url": "https://github.com/googlefonts/homecomputer-fonts",
       "rev": "09b2f79d686453d3bc160d04a687488e66962c43",
       "config": "Workbench/sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/jenskutilek/homecomputer-fonts",
+      "repo_url": "https://github.com/googlefonts/homecomputer-fonts",
       "rev": "3e0b1194c1d2cc6bc66178908470a428f34349cd",
       "config": "Sixtyfour/sources/config.yaml",
       "has_rev_conflict": true
@@ -6085,7 +6085,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/kevinnseptian/SEKUYA",
+      "repo_url": "https://github.com/googlefonts/SEKUYA",
       "rev": "74983eccdc3ee4233b3729132398e78eac409d04",
       "config": "sources/config.yaml"
     },
@@ -6120,7 +6120,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/ladinoprojects/solitreo",
+      "repo_url": "https://github.com/googlefonts/solitreo",
       "rev": "9b03239708d7d37e86cb2594cf9360121be0740e",
       "config": "sources/config.yaml"
     },
@@ -6141,22 +6141,22 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/lettersoup/Sofia-Sans",
+      "repo_url": "https://github.com/googlefonts/Sofia-Sans",
       "rev": "185877d082cebb40facd65143326147431863688",
       "config": "sources/Condensed/sofia-cond.yml"
     },
     {
-      "repo_url": "https://github.com/lettersoup/Sofia-Sans",
+      "repo_url": "https://github.com/googlefonts/Sofia-Sans",
       "rev": "185877d082cebb40facd65143326147431863688",
       "config": "sources/Extra-Condensed/sofia-ext-cond.yml"
     },
     {
-      "repo_url": "https://github.com/lettersoup/Sofia-Sans",
+      "repo_url": "https://github.com/googlefonts/Sofia-Sans",
       "rev": "185877d082cebb40facd65143326147431863688",
       "config": "sources/Normal/sofia-normal.yml"
     },
     {
-      "repo_url": "https://github.com/lettersoup/Sofia-Sans",
+      "repo_url": "https://github.com/googlefonts/Sofia-Sans",
       "rev": "185877d082cebb40facd65143326147431863688",
       "config": "sources/Semi-Condensed/sofia-semi-cond.yml"
     },
@@ -6184,18 +6184,18 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/localremotetw/TASA-Typeface-Collection",
+      "repo_url": "https://github.com/googlefonts/TASA-Typeface-Collection",
       "rev": "4c5acaf21a4cd84f9c49c9907d83a25d2350f635",
       "config": "sources/config-TASAExplorer.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/localremotetw/TASA-Typeface-Collection",
+      "repo_url": "https://github.com/googlefonts/TASA-Typeface-Collection",
       "rev": "659e7c4a05cfa1e22b4317303fcd40d5ff3587a2",
       "config": "sources/config-TASAOrbiter.yaml"
     },
     {
-      "repo_url": "https://github.com/lroulh/story-script",
+      "repo_url": "https://github.com/googlefonts/story-script",
       "rev": "464caab609d0c56a028a6db52e411b7e4f86a1cf",
       "config": "sources/config.yaml"
     },
@@ -6257,13 +6257,13 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/magictype/redrose",
+      "repo_url": "https://github.com/googlefonts/redrose",
       "rev": "d173625490893538463fa9746477f35c975ab0e9",
       "config": "google/fonts/ofl/redrose/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/magictype/rowdies",
+      "repo_url": "https://github.com/googlefonts/rowdies",
       "rev": "4703538d6102c2b5eb8fdcb126a6eaaa509f0d06",
       "config": "google/fonts/ofl/rowdies/config.yaml",
       "config_is_external": true
@@ -6321,7 +6321,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/maxesnee/savate",
+      "repo_url": "https://github.com/googlefonts/savate",
       "rev": "ca21a81c2b28507638e9290e9d2c26ff863dd32d",
       "config": "sources/config.yaml"
     },
@@ -6374,7 +6374,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/mooniak/stick-no-bills-font",
+      "repo_url": "https://github.com/googlefonts/stick-no-bills-font",
       "rev": "b7d7f0ce678b7785a3271586d9e59f26dc0f6e7e",
       "config": "sources/builder.yaml"
     },
@@ -7654,7 +7654,7 @@
       "config": "sources/config-Strike.yaml"
     },
     {
-      "repo_url": "https://github.com/octaviopardo/REM",
+      "repo_url": "https://github.com/googlefonts/REM",
       "rev": "b26d584ebdb3d8084355205d22c87e4e99658d56",
       "config": "sources/config.yaml"
     },
@@ -7739,7 +7739,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/philatype/Sen",
+      "repo_url": "https://github.com/googlefonts/Sen",
       "rev": "8a0a0d7648fb466ebbab3a00b0e07046b0814727",
       "config": "google/fonts/ofl/sen/config.yaml",
       "config_is_external": true
@@ -7978,7 +7978,7 @@
       "config": "sources/config-yarndings20charted.yaml"
     },
     {
-      "repo_url": "https://github.com/schibsted/schibsted-grotesk",
+      "repo_url": "https://github.com/googlefonts/schibsted-grotesk",
       "rev": "d485f61f105e1b3935f4d21dfb4d371359798603",
       "config": "sources/config.yaml"
     },
@@ -7989,7 +7989,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/shibuyafont/3d-rock-font",
+      "repo_url": "https://github.com/googlefonts/3d-rock-font",
       "rev": "04e20f0b2387a7619f8e9e8b06cb9b5337f6a2fe",
       "config": "google/fonts/ofl/rock3d/config.yaml",
       "config_is_external": true
@@ -8001,7 +8001,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/shibuyafont/shizuru-font",
+      "repo_url": "https://github.com/googlefonts/shizuru-font",
       "rev": "d81cbacf44553b9a2fd2dda3613263930c8a77c1",
       "config": "google/fonts/ofl/shizuru/config.yaml",
       "config_is_external": true
@@ -8158,7 +8158,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/silnrsi/font-ruwudu",
+      "repo_url": "https://github.com/googlefonts/font-ruwudu",
       "rev": "b5aa4e64386fa7fe286634b10b7c874a42b9d1cf",
       "config": "google/fonts/ofl/ruwudu/config.yaml",
       "config_is_external": true
@@ -8216,7 +8216,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/slavonic/shafarik",
+      "repo_url": "https://github.com/googlefonts/Shafarik",
       "rev": "e4045d59b275755b2b8532b201402786055466d8",
       "config": "sources/config.yaml"
     },
@@ -8293,7 +8293,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/supernotes/sn-pro",
+      "repo_url": "https://github.com/googlefonts/sn-pro",
       "rev": "e025ac4755352167a4b160bfb77c72068b04b55c",
       "config": "sources/config.yaml"
     },
@@ -8314,7 +8314,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/sursly/sono",
+      "repo_url": "https://github.com/googlefonts/sono",
       "rev": "7dc859025b464e8530d90116782b5407b7b6376d",
       "config": "sources/config.yaml"
     },
@@ -8781,7 +8781,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/yanone/tagesschrift",
+      "repo_url": "https://github.com/googlefonts/tagesschrift",
       "rev": "3c08faf1630c3e56d5c893f013f421ed33a62d0e",
       "config": "sources/config.yaml"
     },

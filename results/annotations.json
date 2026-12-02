@@ -18,12 +18,12 @@
       ]
     }
   ],
-  "ladinoprojects/solitreo/sources/config.yaml Solitreo.glyphs?9b03239708 (default)": [
+  "googlefonts/solitreo/sources/config.yaml Solitreo.glyphs?9b03239708 (default)": [
     {
       "text": "originalKerningGroups interactions with kerningRTL",
       "link": "https://github.com/googlefonts/fontc/issues/1728",
       "also": [
-        "ladinoprojects/solitreo/sources/config.yaml Solitreo.glyphs?9b03239708 (gftools)"
+        "googlefonts/solitreo/sources/config.yaml Solitreo.glyphs?9b03239708 (gftools)"
       ]
     }
   ],
@@ -149,18 +149,18 @@
       ]
     }
   ],
-  "NaN-xyz/Rubik-Filtered/glitchpop/sources/config.yaml RubikGlitchPop.glyphs?1126980434 (default)": [
+  "googlefonts/Rubik-Filtered/glitchpop/sources/config.yaml RubikGlitchPop.glyphs?1126980434 (default)": [
     {
       "text": "cu2qu difference in degenerate cases",
       "link": "https://github.com/googlefonts/fontc/issues/1981",
       "also": [
-        "NaN-xyz/Rubik-Filtered/glitchpop/sources/config.yaml RubikGlitchPop.glyphs?1126980434 (gftools)",
-        "NaN-xyz/Rubik-Filtered/doodleshadow/sources/config.yaml RubikDoodleShadow.glyphs?409369746e (default)",
-        "NaN-xyz/Rubik-Filtered/doodleshadow/sources/config.yaml RubikDoodleShadow.glyphs?409369746e (gftools)",
-        "NaN-xyz/Rubik-Filtered/doodletriangles/sources/config.yaml RubikDoodleTriangles.glyphs?409369746e (default)",
-        "NaN-xyz/Rubik-Filtered/doodletriangles/sources/config.yaml RubikDoodleTriangles.glyphs?409369746e (gftools)",
-        "NaN-xyz/Rubik-Filtered/scribble/sources/config.yaml RubikScribble.glyphs?c70421b2f2 (default)",
-        "NaN-xyz/Rubik-Filtered/scribble/sources/config.yaml RubikScribble.glyphs?c70421b2f2 (gftools)"
+        "googlefonts/Rubik-Filtered/glitchpop/sources/config.yaml RubikGlitchPop.glyphs?1126980434 (gftools)",
+        "googlefonts/Rubik-Filtered/doodleshadow/sources/config.yaml RubikDoodleShadow.glyphs?409369746e (default)",
+        "googlefonts/Rubik-Filtered/doodleshadow/sources/config.yaml RubikDoodleShadow.glyphs?409369746e (gftools)",
+        "googlefonts/Rubik-Filtered/doodletriangles/sources/config.yaml RubikDoodleTriangles.glyphs?409369746e (default)",
+        "googlefonts/Rubik-Filtered/doodletriangles/sources/config.yaml RubikDoodleTriangles.glyphs?409369746e (gftools)",
+        "googlefonts/Rubik-Filtered/scribble/sources/config.yaml RubikScribble.glyphs?c70421b2f2 (default)",
+        "googlefonts/Rubik-Filtered/scribble/sources/config.yaml RubikScribble.glyphs?c70421b2f2 (gftools)"
       ]
     }
   ],
@@ -226,8 +226,8 @@
         "googlefonts/font-harmattan/$VIRTUAL/google/fonts/ofl/harmattan/config.yaml source/Harmattan.designspace?b8d089bdb2 (default)",
         "googlefonts/font-harmattan/$VIRTUAL/google/fonts/ofl/harmattan/config.yaml source/Harmattan.designspace?b8d089bdb2 (gftools)",
         "silnrsi/font-padauk/$VIRTUAL/google/fonts/ofl/padauk/config.yaml source/Padauk.designspace?278b8efb03 (default)",
-        "silnrsi/font-ruwudu/$VIRTUAL/google/fonts/ofl/ruwudu/config.yaml source/Ruwudu.designspace?b5aa4e6438 (default)",
-        "silnrsi/font-ruwudu/$VIRTUAL/google/fonts/ofl/ruwudu/config.yaml source/Ruwudu.designspace?b5aa4e6438 (gftools)",
+        "googlefonts/font-ruwudu/$VIRTUAL/google/fonts/ofl/ruwudu/config.yaml source/Ruwudu.designspace?b5aa4e6438 (default)",
+        "googlefonts/font-ruwudu/$VIRTUAL/google/fonts/ofl/ruwudu/config.yaml source/Ruwudu.designspace?b5aa4e6438 (gftools)",
         "silnrsi/font-scheherazade/$VIRTUAL/google/fonts/ofl/scheherazadenew/config.yaml source/ScheherazadeNew.designspace?60e64560db (default)",
         "silnrsi/font-scheherazade/$VIRTUAL/google/fonts/ofl/scheherazadenew/config.yaml source/ScheherazadeNew.designspace?60e64560db (gftools)"
       ]
@@ -361,18 +361,18 @@
       "text": "fea-rs emits a duplicate anonymous SingleSubst when a class lists the same glyph twice"
     }
   ],
-  "aliftype/reem-kufi/$VIRTUAL/google/fonts/ofl/reemkufi/config.yaml sources/ReemKufi.glyphspackage?d304c9a381 (default)": [
+  "googlefonts/reem-kufi/$VIRTUAL/google/fonts/ofl/reemkufi/config.yaml sources/ReemKufi.glyphspackage?d304c9a381 (default)": [
     {
       "text": "components in COLRv0 palette layers aren't remapped to the component's .colorN glyph, so the whole base glyph is painted",
       "link": "https://github.com/googlefonts/fontc/pull/2207",
       "also": [
-        "aliftype/reem-kufi/$VIRTUAL/google/fonts/ofl/reemkufi/config.yaml sources/ReemKufi.glyphspackage?d304c9a381 (gftools)"
+        "googlefonts/reem-kufi/$VIRTUAL/google/fonts/ofl/reemkufi/config.yaml sources/ReemKufi.glyphspackage?d304c9a381 (gftools)"
       ]
     },
     {
       "text": "the variable instance's 'Name Table Entry' custom parameter isn't applied (name ID 4)",
       "also": [
-        "aliftype/reem-kufi/$VIRTUAL/google/fonts/ofl/reemkufi/config.yaml sources/ReemKufi.glyphspackage?d304c9a381 (gftools)"
+        "googlefonts/reem-kufi/$VIRTUAL/google/fonts/ofl/reemkufi/config.yaml sources/ReemKufi.glyphspackage?d304c9a381 (gftools)"
       ]
     }
   ],
@@ -439,7 +439,7 @@
     {
       "text": "default fvar instance: fontc reuses nameID 2/17; fontTools allocates a new ID because the FEA featureNames add Mac records that 2/17 lack (both valid)",
       "also": [
-        "hyvyys/Tektur/sources/config.yaml UFO/Tektur.designspace?0313e9612e (default)",
+        "googlefonts/Tektur/sources/config.yaml UFO/Tektur.designspace?0313e9612e (default)",
         "notofonts/thai/sources/config-sans-thai.yaml NotoSansThai.designspace?f8f3f02470 (default)"
       ]
     },
@@ -635,11 +635,11 @@
       ]
     }
   ],
-  "TikTok/TikTokSans/sources/config.yaml TikTokSans.designspace?1cfe2b707a (default)": [
+  "googlefonts/TikTokSans/sources/config.yaml TikTokSans.designspace?1cfe2b707a (default)": [
     {
       "text": "sources are generated by the repo's own build script (Makefile, shell or Python) and aren't committed; crater doesn't run it, so neither compiler can find them",
       "also": [
-        "TikTok/TikTokSans/sources/config.yaml TikTokSans.designspace?1cfe2b707a (gftools)",
+        "googlefonts/TikTokSans/sources/config.yaml TikTokSans.designspace?1cfe2b707a (gftools)",
         "42dot/42dot-Sans/sources/config_variable.yaml 42dotSans.designspace?d23e87fe44 (default)",
         "42dot/42dot-Sans/sources/config_variable.yaml 42dotSans.designspace?d23e87fe44 (gftools)",
         "googlefonts/Asta-Sans/sources/config_variable.yaml AstaSans.designspace?62b8301ac4 (default)",
@@ -662,8 +662,8 @@
         "googlefonts/LxgwWenkaiTC/sources/project.yaml build/LXGWWenKaiTC-Regular.designspace?a5cf76f5bd (gftools)",
         "aaronbell/signika/sources/config.yaml Signika.designspace?bd066259b5 (default)",
         "aaronbell/signika/sources/config.yaml Signika.designspace?bd066259b5 (gftools)",
-        "arrowtype/shantell-sans/$VIRTUAL/google/fonts/ofl/shantellsans/config.yaml sources/shantell_sans-ital_wght_BNCE_INFM_SPAC-simplified.designspace?68f5eca149 (default)",
-        "arrowtype/shantell-sans/$VIRTUAL/google/fonts/ofl/shantellsans/config.yaml sources/shantell_sans-ital_wght_BNCE_INFM_SPAC-simplified.designspace?68f5eca149 (gftools)",
+        "googlefonts/shantell-sans/$VIRTUAL/google/fonts/ofl/shantellsans/config.yaml sources/shantell_sans-ital_wght_BNCE_INFM_SPAC-simplified.designspace?68f5eca149 (default)",
+        "googlefonts/shantell-sans/$VIRTUAL/google/fonts/ofl/shantellsans/config.yaml sources/shantell_sans-ital_wght_BNCE_INFM_SPAC-simplified.designspace?68f5eca149 (gftools)",
         "stipub/stixfonts/$VIRTUAL/google/fonts/ofl/stixtwotext/config.yaml source/STIXTwoTextVF-Italic.designspace?c4afdf3fa5 (default)",
         "stipub/stixfonts/$VIRTUAL/google/fonts/ofl/stixtwotext/config.yaml source/STIXTwoTextVF-Italic.designspace?c4afdf3fa5 (gftools)",
         "stipub/stixfonts/$VIRTUAL/google/fonts/ofl/stixtwotext/config.yaml source/STIXTwoTextVF-Roman.designspace?c4afdf3fa5 (default)",
@@ -883,12 +883,12 @@
         "googlefonts/Koho/$VIRTUAL/google/fonts/ofl/koho/config.yaml source/KoHo-Master.glyphs?066267ad87 (default)",
         "googlefonts/Krub/$VIRTUAL/google/fonts/ofl/krub/config.yaml source/Krub.glyphs?c568bc61bd (default)",
         "googlefonts/Mali/$VIRTUAL/google/fonts/ofl/mali/config.yaml source/Mali-Master.glyphs?4f4843c99a (default)",
-        "cadsondemak/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (default)",
-        "cadsondemak/Srisakdi/$VIRTUAL/google/fonts/ofl/srisakdi/config.yaml source/Srisakdi.glyphs?fc86bd7fea (default)",
-        "cadsondemak/Thasadith/$VIRTUAL/google/fonts/ofl/thasadith/config.yaml source/Thasadith_Master.glyphs?033efaea8d (default)",
+        "googlefonts/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (default)",
+        "googlefonts/Srisakdi/$VIRTUAL/google/fonts/ofl/srisakdi/config.yaml source/Srisakdi.glyphs?fc86bd7fea (default)",
+        "googlefonts/Thasadith/$VIRTUAL/google/fonts/ofl/thasadith/config.yaml source/Thasadith_Master.glyphs?033efaea8d (default)",
         "googlefonts/kanit/$VIRTUAL/google/fonts/ofl/kanit/config.yaml sources/Kanit_Italic_Master.glyphs?467dfe8421 (default)",
         "googlefonts/kanit/$VIRTUAL/google/fonts/ofl/kanit/config.yaml sources/Kanit_Upright_Master.glyphs?467dfe8421 (default)",
-        "christiannaths/redacted-font/RedactedScript/sources/config.yaml RedactedScript.glyphs?dae1afaa7d (default)",
+        "googlefonts/redacted-font/RedactedScript/sources/config.yaml RedactedScript.glyphs?dae1afaa7d (default)",
         "clauseggers/Inknut-Antiqua/$VIRTUAL/google/fonts/ofl/inknutantiqua/config.yaml Inknut Antiqua uprights.glyphs?9db4a5c235 (default)",
         "cyrealtype/Sumana/$VIRTUAL/google/fonts/ofl/sumana/config.yaml sources/Sumana.glyphs?68c5ce43ae (default)",
         "googlefonts/Battambang/Source/builder.yaml Battambang.glyphs?b2350045aa (default)",
@@ -996,12 +996,12 @@
       ]
     }
   ],
-  "slavonic/shafarik/sources/config.yaml Shafarik-Regular.ufo?e4045d59b2 (default)": [
+  "googlefonts/Shafarik/sources/config.yaml Shafarik-Regular.ufo?e4045d59b2 (default)": [
     {
       "text": "conflicting ligature rules (`sub uni2C42 uni2C32` to uF040E, then to uF0411) that feaLib >= 4.58.1 and fea-rs both reject; fixed upstream in c9905f3, but google/fonts pins e4045d59 (pre-fix)",
       "link": "https://github.com/slavonic/shafarik/issues/8",
       "also": [
-        "slavonic/shafarik/sources/config.yaml Shafarik-Regular.ufo?e4045d59b2 (gftools)"
+        "googlefonts/Shafarik/sources/config.yaml Shafarik-Regular.ufo?e4045d59b2 (gftools)"
       ]
     }
   ],
@@ -1045,11 +1045,11 @@
       ]
     }
   ],
-  "arrowtype/recursive/$VIRTUAL/google/fonts/ofl/recursive/config.yaml src/ufo/recursive-MONO_CASL_wght_slnt_ital--full_gsub.designspace?071fc21f21 (default)": [
+  "googlefonts/recursive/$VIRTUAL/google/fonts/ofl/recursive/config.yaml src/ufo/recursive-MONO_CASL_wght_slnt_ital--full_gsub.designspace?071fc21f21 (default)": [
     {
       "text": "the UFOs' features.fea includes ./features/*.fea, which the repo's mastering/build_files.py copies next to the UFOs before building; crater doesn't run it, so both compilers fail on the missing includes",
       "also": [
-        "arrowtype/recursive/$VIRTUAL/google/fonts/ofl/recursive/config.yaml src/ufo/recursive-MONO_CASL_wght_slnt_ital--full_gsub.designspace?071fc21f21 (gftools)"
+        "googlefonts/recursive/$VIRTUAL/google/fonts/ofl/recursive/config.yaml src/ufo/recursive-MONO_CASL_wght_slnt_ital--full_gsub.designspace?071fc21f21 (gftools)"
       ]
     }
   ],
@@ -1210,8 +1210,8 @@
       "text": "the config's recipe runs paintcompiler, which fails for both compilers: since fontTools 4.62 VariableScalar no longer fills in partial locations, so paints.py's partial locations collide with the default ('Locations must be unique')",
       "link": "https://github.com/jenskutilek/homecomputer-fonts/issues/93",
       "also": [
-        "jenskutilek/homecomputer-fonts/Sixtyfour/sources/config.yaml Sixtyfour.glyphs?09b2f79d68 (gftools)",
-        "jenskutilek/homecomputer-fonts/Sixtyfour/sources/config.yaml Sixtyfour.glyphs?3e0b1194c1 (gftools)"
+        "googlefonts/homecomputer-fonts/Sixtyfour/sources/config.yaml Sixtyfour.glyphs?09b2f79d68 (gftools)",
+        "googlefonts/homecomputer-fonts/Sixtyfour/sources/config.yaml Sixtyfour.glyphs?3e0b1194c1 (gftools)"
       ]
     }
   ],
@@ -1328,7 +1328,7 @@
         "googlefonts/Anybody/Sources/config.yaml Anybody.glyphs?fe7b55cf9d (gftools)",
         "googlefonts/roboto-serif/sources/config.yml RobotoSerif-Italic.designspace?1ecc2513e8 (gftools)",
         "googlefonts/roboto-serif/sources/config.yml RobotoSerif.designspace?1ecc2513e8 (gftools)",
-        "hyvyys/Tektur/sources/config.yaml UFO/Tektur.designspace?0313e9612e (gftools)"
+        "googlefonts/Tektur/sources/config.yaml UFO/Tektur.designspace?0313e9612e (gftools)"
       ]
     }
   ],
@@ -1349,7 +1349,7 @@
       "text": "gftools' crater mode (--experimental-simple-output) forces splitItalic: false, so the VF is built as X[ital,wght].ttf, but the config's per-file stat only lists the split roman and italic names, so gftools-gen-stat fails on both sides",
       "also": [
         "googlefonts/elms-sans/sources/config.yaml ElmsSans.glyphs?bc5a52f349 (gftools)",
-        "supernotes/sn-pro/sources/config.yaml SNPro.glyphspackage?e025ac4755 (gftools)"
+        "googlefonts/sn-pro/sources/config.yaml SNPro.glyphspackage?e025ac4755 (gftools)"
       ]
     }
   ],
@@ -2053,16 +2053,16 @@
         "googlefonts/Mali/$VIRTUAL/google/fonts/ofl/mali/config.yaml source/Mali-Master.glyphs?4f4843c99a (gftools: Mali Medium)",
         "googlefonts/Mali/$VIRTUAL/google/fonts/ofl/mali/config.yaml source/Mali-Master.glyphs?4f4843c99a (gftools: Mali SemiBold Italic)",
         "googlefonts/Mali/$VIRTUAL/google/fonts/ofl/mali/config.yaml source/Mali-Master.glyphs?4f4843c99a (gftools: Mali SemiBold)",
-        "cadsondemak/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun Bold Italic)",
-        "cadsondemak/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun Bold)",
-        "cadsondemak/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun ExtraLight Italic)",
-        "cadsondemak/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun ExtraLight)",
-        "cadsondemak/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun Light Italic)",
-        "cadsondemak/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun Light)",
-        "cadsondemak/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun Medium Italic)",
-        "cadsondemak/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun Medium)",
-        "cadsondemak/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun SemiBold Italic)",
-        "cadsondemak/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun SemiBold)",
+        "googlefonts/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun Bold Italic)",
+        "googlefonts/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun Bold)",
+        "googlefonts/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun ExtraLight Italic)",
+        "googlefonts/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun ExtraLight)",
+        "googlefonts/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun Light Italic)",
+        "googlefonts/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun Light)",
+        "googlefonts/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun Medium Italic)",
+        "googlefonts/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun Medium)",
+        "googlefonts/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun SemiBold Italic)",
+        "googlefonts/Sarabun/$VIRTUAL/google/fonts/ofl/sarabun/config.yaml source/Sarabun.glyphs?854cdbc6af (gftools: Sarabun SemiBold)",
         "clauseggers/Playfair/$VIRTUAL/google/fonts/ofl/playfairdisplaysc/config.yaml sources/Playfair-Display-Italic.glyphs?439686b0f8 (gftools: Playfair Display Bold Italic)",
         "clauseggers/Playfair/$VIRTUAL/google/fonts/ofl/playfairdisplaysc/config.yaml sources/Playfair-Display-Italic.glyphs?439686b0f8 (gftools: Playfair Display SC Bold Italic)",
         "clauseggers/Playfair/$VIRTUAL/google/fonts/ofl/playfairdisplaysc/config.yaml sources/Playfair-Display-Roman.glyphs?439686b0f8 (gftools: Playfair Display Bold)",
