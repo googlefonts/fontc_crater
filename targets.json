@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "fonts_repo_sha": "3be84ecb1cb6f259e6766badc72d86fcb28f5232",
+  "fonts_repo_sha": "1fff81abd4a2f26588c403bac6a2c0c12de95a1a",
   "sources": [
     {
       "repo_url": "https://github.com/42dot/42dot-Sans",
@@ -8,7 +8,7 @@
       "config": "sources/config_variable.yaml"
     },
     {
-      "repo_url": "https://github.com/42dot/Asta-Sans",
+      "repo_url": "https://github.com/googlefonts/Asta-Sans",
       "rev": "62b8301ac4b2e2ddf62eadca79b91fa944618848",
       "config": "sources/config_variable.yaml"
     },
@@ -28,7 +28,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/AlessioLaiso/aleo",
+      "repo_url": "https://github.com/googlefonts/aleo",
       "rev": "ce875e48d9983031648e87f38b7a269f4fbf5eb5",
       "config": "sources/config.yaml"
     },
@@ -49,7 +49,7 @@
       "config": "sources/config-expanded.yaml"
     },
     {
-      "repo_url": "https://github.com/BlackFoundryCom/Atma",
+      "repo_url": "https://github.com/googlefonts/Atma",
       "rev": "f805a3068057f9422e57427b4538c7d168684c7a",
       "config": "google/fonts/ofl/atma/config.yaml",
       "config_is_external": true
@@ -117,12 +117,12 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Dicotype/Afacad",
+      "repo_url": "https://github.com/googlefonts/Afacad",
       "rev": "b294b1f8610ff16a3846a255b1a6a2e6788a056e",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Dicotype/Afacad",
+      "repo_url": "https://github.com/googlefonts/Afacad",
       "rev": "b294b1f8610ff16a3846a255b1a6a2e6788a056e",
       "config": "sources/config_flux.yaml"
     },
@@ -169,7 +169,7 @@
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/EbenSorkin/Basic",
+      "repo_url": "https://github.com/googlefonts/Basic",
       "rev": "202e65ac93bd6977e83b2f10db6b1467e0b348db",
       "config": "google/fonts/ofl/basic/config.yaml",
       "config_is_external": true
@@ -191,57 +191,57 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/EkType/Anek",
+      "repo_url": "https://github.com/googlefonts/Anek",
       "rev": "34074c6b406f4112e20c7ad10254a6e954d0324b",
       "config": "sources/AnekBangla/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/EkType/Anek",
+      "repo_url": "https://github.com/googlefonts/Anek",
       "rev": "34074c6b406f4112e20c7ad10254a6e954d0324b",
       "config": "sources/AnekDevanagari/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/EkType/Anek",
+      "repo_url": "https://github.com/googlefonts/Anek",
       "rev": "34074c6b406f4112e20c7ad10254a6e954d0324b",
       "config": "sources/AnekGujarati/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/EkType/Anek",
+      "repo_url": "https://github.com/googlefonts/Anek",
       "rev": "34074c6b406f4112e20c7ad10254a6e954d0324b",
       "config": "sources/AnekGurmukhi/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/EkType/Anek",
+      "repo_url": "https://github.com/googlefonts/Anek",
       "rev": "34074c6b406f4112e20c7ad10254a6e954d0324b",
       "config": "sources/AnekKannada/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/EkType/Anek",
+      "repo_url": "https://github.com/googlefonts/Anek",
       "rev": "34074c6b406f4112e20c7ad10254a6e954d0324b",
       "config": "sources/AnekLatin/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/EkType/Anek",
+      "repo_url": "https://github.com/googlefonts/Anek",
       "rev": "34074c6b406f4112e20c7ad10254a6e954d0324b",
       "config": "sources/AnekMalayalam/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/EkType/Anek",
+      "repo_url": "https://github.com/googlefonts/Anek",
       "rev": "34074c6b406f4112e20c7ad10254a6e954d0324b",
       "config": "sources/AnekOdia/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/EkType/Anek",
+      "repo_url": "https://github.com/googlefonts/Anek",
       "rev": "34074c6b406f4112e20c7ad10254a6e954d0324b",
       "config": "sources/AnekTamil/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/EkType/Anek",
+      "repo_url": "https://github.com/googlefonts/Anek",
       "rev": "34074c6b406f4112e20c7ad10254a6e954d0324b",
       "config": "sources/AnekTelugu/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/EkType/Baloo2-Variable",
+      "repo_url": "https://github.com/googlefonts/Baloo2-Variable",
       "rev": "da4090c1dd5798a3e72d7138e379ee1f94d6349c",
       "config": "builder/BalooBhaijaan2.yaml"
     },
@@ -266,7 +266,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Etcetera-Type-Co/Anybody",
+      "repo_url": "https://github.com/googlefonts/Anybody",
       "rev": "fe7b55cf9d1563348ad95ac8e05f43b81a420c31",
       "config": "Sources/config.yaml"
     },
@@ -366,7 +366,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Gue3bara/Alexandria",
+      "repo_url": "https://github.com/googlefonts/Alexandria",
       "rev": "4fd1422be3488837c41fbdb84a77350f0f56a734",
       "config": "sources/config.yaml"
     },
@@ -463,7 +463,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/JAMO-TYPEFACE/BagelFat",
+      "repo_url": "https://github.com/googlefonts/BagelFat",
       "rev": "d8dd4e8b5dd0e74fbf87a78290ee9a9aaed1270b",
       "config": "Sources/config.yaml"
     },
@@ -579,7 +579,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/Mestaratype/AlYamama",
+      "repo_url": "https://github.com/googlefonts/AlYamama",
       "rev": "aecc9e395072c0e1d4cdd9dc296c0da5744f3360",
       "config": "sources/config.yaml"
     },
@@ -646,7 +646,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/NDISCOVER/Arima-Font",
+      "repo_url": "https://github.com/googlefonts/Arima-Font",
       "rev": "c5fd72960f129076fbf3759d6d777cedcbceb468",
       "config": "sources/builder.yaml"
     },
@@ -824,18 +824,18 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/Archivo",
+      "repo_url": "https://github.com/googlefonts/Archivo",
       "rev": "b5d63988ce19d044d3e10362de730af00526b672",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/ArchivoBlack",
+      "repo_url": "https://github.com/googlefonts/ArchivoBlack",
       "rev": "95df3c54d818473a3e362f30ae3059bd85b80036",
       "config": "google/fonts/ofl/archivoblack/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/ArchivoNarrow",
+      "repo_url": "https://github.com/googlefonts/ArchivoNarrow",
       "rev": "9793ec77b6682a26bc7a6ed523ca65cc3cb90aec",
       "config": "sources/config.yaml"
     },
@@ -856,33 +856,33 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/Bahiana",
+      "repo_url": "https://github.com/googlefonts/Bahiana",
       "rev": "e96af6905aadd095bf2568c44fc643c1b2c412d4",
       "config": "google/fonts/ofl/bahianita/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/Bahiana",
+      "repo_url": "https://github.com/googlefonts/Bahiana",
       "rev": "43505501149a661266ef6c7603fe0d6ddd58984e",
       "config": "google/fonts/ofl/bahiana/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/Ballet",
+      "repo_url": "https://github.com/googlefonts/Ballet",
       "rev": "bd239d606894c2139ad997b60d2141bee7856817",
       "config": "google/fonts/ofl/ballet/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/Barrio",
+      "repo_url": "https://github.com/googlefonts/Barrio",
       "rev": "4cb00e50284f63512cce98d382b495955bde4e72",
       "config": "google/fonts/ofl/barrio/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/Omnibus-Type/Barrio",
+      "repo_url": "https://github.com/googlefonts/Barrio",
       "rev": "8f33bf10cb73ecf914110fd7182e543a59a70382",
       "config": "google/fonts/ofl/barriecito/config.yaml",
       "config_is_external": true
@@ -1030,27 +1030,27 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SorkinType/Agbalumo",
+      "repo_url": "https://github.com/googlefonts/Agbalumo",
       "rev": "261ad51ef2291821685c1bebf10cf0fb9f7e08f9",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SorkinType/Alata",
+      "repo_url": "https://github.com/googlefonts/Alata",
       "rev": "3b051d2a6181deba154717cfd6be409effe32ffa",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SorkinType/Alatsi",
+      "repo_url": "https://github.com/googlefonts/Alatsi",
       "rev": "92b5663a41d41e2912ec46cb4e523303e33f9723",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SorkinType/Asar",
+      "repo_url": "https://github.com/googlefonts/Asar",
       "rev": "d04fb75bf304be9bfb0eff403a1d6ef8dc6c5f94",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/SorkinType/Asset",
+      "repo_url": "https://github.com/googlefonts/Asset",
       "rev": "8b65aa032ccd4cd76c6e1e6e28bad4601210c8fe",
       "config": "sources/config.yaml"
     },
@@ -1171,7 +1171,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Studio-DRAMA/BBH",
+      "repo_url": "https://github.com/googlefonts/BBH",
       "rev": "b8d40ef62b138be4c7c3dac2de117217f261b24b",
       "config": "sources/config.yaml"
     },
@@ -1342,18 +1342,18 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/Typedesigners/Anta-Regular",
+      "repo_url": "https://github.com/googlefonts/Anta-Regular",
       "rev": "7ef14d1901946d317cb3bc136a895ff6c74c246c",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/UNAL-OMD/UNAL-Ancizar",
+      "repo_url": "https://github.com/googlefonts/UNAL-Ancizar",
       "rev": "063bdd3121fef76289b035226acdc1b4e885f31a",
       "config": "sources/config-serif.yaml",
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/UNAL-OMD/UNAL-Ancizar",
+      "repo_url": "https://github.com/googlefonts/UNAL-Ancizar",
       "rev": "54a5aa2153b4485ff2710612d47183c346e6b842",
       "config": "sources/config-sans.yaml"
     },
@@ -1439,20 +1439,20 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/alexeiva/Arsenal",
+      "repo_url": "https://github.com/googlefonts/Arsenal",
       "rev": "878af0840749599133561eb6579d84f5c94f58f5",
       "config": "google/fonts/ofl/arsenal/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/alexeiva/Arsenal",
+      "repo_url": "https://github.com/googlefonts/Arsenal",
       "rev": "e34db566b2f5de986eea9b36986d602015d80615",
       "config": "google/fonts/ofl/arsenalsc/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/alexeiva/badscript",
+      "repo_url": "https://github.com/googlefonts/badscript",
       "rev": "dca2962433a2b5817f1e716d6731a743440fbd79",
       "config": "sources/config.yaml"
     },
@@ -1498,14 +1498,14 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/aliftype/amiri",
+      "repo_url": "https://github.com/googlefonts/amiri",
       "rev": "04d40ee68cc6b8cb6870eca81a8a7451165aa95a",
       "config": "google/fonts/ofl/amiri/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/aliftype/amiri",
+      "repo_url": "https://github.com/googlefonts/amiri",
       "rev": "480bb746e99ea700bb0d6b4dbf96302d58192103",
       "config": "google/fonts/ofl/amiriquran/config.yaml",
       "config_is_external": true
@@ -1558,7 +1558,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/anrt-type/ANRT-Baskervville",
+      "repo_url": "https://github.com/googlefonts/ANRT-Baskervville",
       "rev": "0629447774568fd957d98736487afb000be38b55",
       "config": "sources/config.yaml"
     },
@@ -1704,7 +1704,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/balsamiq/balsamiqsans",
+      "repo_url": "https://github.com/googlefonts/balsamiqsans",
       "rev": "b1dca64c3ceeaa3c274f69fae5a6f508b9a4dcc4",
       "config": "sources/config.yaml"
     },
@@ -1752,12 +1752,12 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cadsondemak/Anuphan",
+      "repo_url": "https://github.com/googlefonts/Anuphan",
       "rev": "a8ee8448324cc13fb69d585c4f6da4994f7652b0",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/cadsondemak/Bai-Jamjuree",
+      "repo_url": "https://github.com/googlefonts/Bai-Jamjuree",
       "rev": "e35cafdf694905d1ac0f27afc587c0e972be1260",
       "config": "google/fonts/ofl/baijamjuree/config.yaml",
       "config_is_external": true
@@ -1835,7 +1835,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cadsondemak/athiti",
+      "repo_url": "https://github.com/googlefonts/athiti",
       "rev": "541c0b5034964f8db50ef52921fede1422194abe",
       "config": "google/fonts/ofl/athiti/config.yaml",
       "config_is_external": true
@@ -1922,7 +1922,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/carolinashort/asimovian",
+      "repo_url": "https://github.com/googlefonts/asimovian",
       "rev": "ae24db36d32c554da5a4a831663700c18d1360cf",
       "config": "sources/config.yaml"
     },
@@ -2003,33 +2003,33 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cyrealtype/Adamina",
+      "repo_url": "https://github.com/googlefonts/Adamina",
       "rev": "719bd2a68700963ef0870bc707c77bc2b915dc7a",
       "config": "google/fonts/ofl/adamina/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/cyrealtype/Alice",
+      "repo_url": "https://github.com/googlefonts/Alice",
       "rev": "13be04734d33464e627bd201d35aa9697feed289",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/cyrealtype/Alike",
+      "repo_url": "https://github.com/googlefonts/Alike",
       "rev": "2de9216949bad46e02460fcb9e455be87d75462d",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/cyrealtype/Alike-Angular",
+      "repo_url": "https://github.com/googlefonts/Alike-Angular",
       "rev": "20765691758ef999907b9a20950d4f57f62de1d1",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/cyrealtype/Artifika",
+      "repo_url": "https://github.com/googlefonts/Artifika",
       "rev": "c317fd292b4e15dc5f42f91c3ec9dff3f7654535",
       "config": "sources/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/cyrealtype/Aubrey",
+      "repo_url": "https://github.com/googlefonts/Aubrey",
       "rev": "1946b0d99c0fec87702a59afc8b5b941a32e0171",
       "config": "sources/builder.yaml"
     },
@@ -2151,17 +2151,17 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/danhhong/Angkor",
+      "repo_url": "https://github.com/googlefonts/Angkor",
       "rev": "8a6117ad7d97eee87c364657b47f35742df3bba9",
       "config": "Source/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/danhhong/Battambang",
+      "repo_url": "https://github.com/googlefonts/Battambang",
       "rev": "b2350045aaa01ab6c4aa572d677432e25c338807",
       "config": "Source/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/danhhong/Bayon",
+      "repo_url": "https://github.com/googlefonts/Bayon",
       "rev": "1749b1d8a8321d4294aae0f73ebb473535c39aee",
       "config": "Source/builder.yaml"
     },
@@ -2242,7 +2242,7 @@
       "config": "Source/builder.yaml"
     },
     {
-      "repo_url": "https://github.com/dharmatype/Bebas-Neue",
+      "repo_url": "https://github.com/googlefonts/Bebas-Neue",
       "rev": "686d14af640c17af3691c597778f121d840d9051",
       "config": "google/fonts/ofl/bebasneue/config.yaml",
       "config_is_external": true
@@ -2253,7 +2253,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/displaay/Azeret",
+      "repo_url": "https://github.com/googlefonts/Azeret",
       "rev": "3d45a6c3e094f08bfc70551b525bd2037cac51ba",
       "config": "sources/config.yaml"
     },
@@ -2306,17 +2306,17 @@
       "config": "config.yaml"
     },
     {
-      "repo_url": "https://github.com/docrepair-fonts/agdasima-fonts",
+      "repo_url": "https://github.com/googlefonts/agdasima-fonts",
       "rev": "c971400d774dfd6d28e7a8e34aedc3b3dfdce6f9",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/docrepair-fonts/bacasime-antique-fonts",
+      "repo_url": "https://github.com/googlefonts/bacasime-antique-fonts",
       "rev": "673db74ee28486bb370847e062a97a5f94cec2e0",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/docrepair-fonts/belanosima-fonts",
+      "repo_url": "https://github.com/googlefonts/belanosima-fonts",
       "rev": "b772e9b7c44f32e17230f255fac9cac4bfaaa07f",
       "config": "sources/config.yaml"
     },
@@ -2341,7 +2341,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/domija/Aboreto",
+      "repo_url": "https://github.com/googlefonts/Aboreto",
       "rev": "6e64ee7e7ff1c53220d96b88a8d4bf2db9f76735",
       "config": "google/fonts/ofl/aboreto/config.yaml",
       "config_is_external": true
@@ -2421,13 +2421,13 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/etunni/Amita",
+      "repo_url": "https://github.com/googlefonts/Amita",
       "rev": "bc05021c474e3b5fbe7c97f037df6331f9fb2b53",
       "config": "google/fonts/ofl/amita/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/Arya",
+      "repo_url": "https://github.com/googlefonts/Arya",
       "rev": "103dc785f25067abe0e63de7b8e839e1863877a9",
       "config": "google/fonts/ofl/arya/config.yaml",
       "config_is_external": true
@@ -2455,19 +2455,19 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/arapey",
+      "repo_url": "https://github.com/googlefonts/arapey",
       "rev": "9c06862616bd689aec606d630cf5ad11ec5ea6f2",
       "config": "google/fonts/ofl/arapey/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/average",
+      "repo_url": "https://github.com/googlefonts/average",
       "rev": "6583341221fb0625ba1b9c3ee2a7490d57df951f",
       "config": "google/fonts/ofl/average/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/etunni/belleza",
+      "repo_url": "https://github.com/googlefonts/belleza",
       "rev": "af3974fe84e2cfd236455a14d2c708264b692167",
       "config": "google/fonts/ofl/belleza/config.yaml",
       "config_is_external": true
@@ -5733,7 +5733,7 @@
       "config": "sources/config.yml"
     },
     {
-      "repo_url": "https://github.com/haniadnansd/Badeen-Display",
+      "repo_url": "https://github.com/googlefonts/Badeen-Display",
       "rev": "c1370b602b4a9819c4ddce4af17962a42edb8bc3",
       "config": "source/config.yaml"
     },
@@ -5743,14 +5743,14 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/huertatipografica/Alegreya",
+      "repo_url": "https://github.com/googlefonts/Alegreya",
       "rev": "1dd6b28b57c50e3168db1cbbb8086e7978abcfbf",
       "config": "google/fonts/ofl/alegreya/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/huertatipografica/Alegreya",
+      "repo_url": "https://github.com/googlefonts/Alegreya",
       "rev": "d6aedcbb5a82a09dedb07ab99bb91803db8e02af",
       "config": "google/fonts/ofl/alegreyasc/config.yaml",
       "config_is_external": true
@@ -5769,7 +5769,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/huertatipografica/Andada-Pro",
+      "repo_url": "https://github.com/googlefonts/Andada-Pro",
       "rev": "a0b87b947003dee6c615809d3eebc8c1334dc575",
       "config": "sources/build.yaml"
     },
@@ -5813,12 +5813,12 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/ijvanl/Amarna",
+      "repo_url": "https://github.com/googlefonts/Amarna",
       "rev": "22819bafba78c7f3e4644b6f68683773180a5965",
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/impallari/Amiko-Devanagari",
+      "repo_url": "https://github.com/googlefonts/Amiko-Devanagari",
       "rev": "069f510b21d2e839950b007f3458eeb6aed073e7",
       "config": "google/fonts/ofl/amiko/config.yaml",
       "config_is_external": true
@@ -6039,19 +6039,19 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/jpt/barlow",
+      "repo_url": "https://github.com/googlefonts/barlow",
       "rev": "b4726ddf91525818e85e5fce111c285b9273d764",
       "config": "google/fonts/ofl/barlow/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/jpt/barlow",
+      "repo_url": "https://github.com/googlefonts/barlow",
       "rev": "b4726ddf91525818e85e5fce111c285b9273d764",
       "config": "google/fonts/ofl/barlowcondensed/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/jpt/barlow",
+      "repo_url": "https://github.com/googlefonts/barlow",
       "rev": "b4726ddf91525818e85e5fce111c285b9273d764",
       "config": "google/fonts/ofl/barlowsemicondensed/config.yaml",
       "config_is_external": true
@@ -6073,13 +6073,13 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/kemie/Bellota-Font",
+      "repo_url": "https://github.com/googlefonts/Bellota-Font",
       "rev": "db900d27103a2e9b37b76ef32386fbf9691ecac6",
       "config": "google/fonts/ofl/bellota/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/kemie/Bellota-Font",
+      "repo_url": "https://github.com/googlefonts/Bellota-Font",
       "rev": "db900d27103a2e9b37b76ef32386fbf9691ecac6",
       "config": "google/fonts/ofl/bellotatext/config.yaml",
       "config_is_external": true
@@ -6315,7 +6315,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/matsuba723/Aoboshi",
+      "repo_url": "https://github.com/googlefonts/Aoboshi",
       "rev": "97f6481745f4184f60e61a9a628e48f7ea5bdcf2",
       "config": "google/fonts/ofl/aoboshione/config.yaml",
       "config_is_external": true
@@ -6358,7 +6358,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/mooniak/abhaya-libre-font",
+      "repo_url": "https://github.com/googlefonts/abhaya-libre-font",
       "rev": "ade314aa678ceb44f892ed58169c6b270c775d02",
       "config": "google/fonts/ofl/abhayalibre/config.yaml",
       "config_is_external": true
@@ -6458,7 +6458,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/niteeshy/ar-one-sans",
+      "repo_url": "https://github.com/googlefonts/ar-one-sans",
       "rev": "6dc5e6850f2ced9f28e733c9a7860c54246e17a8",
       "config": "sources/config.yaml"
     },
@@ -7751,13 +7751,13 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/polarsys/b612",
+      "repo_url": "https://github.com/googlefonts/b612",
       "rev": "48ac6ba67ecab8123e8e36d6aa05367db0c7b638",
       "config": "google/fonts/ofl/b612/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/polarsys/b612",
+      "repo_url": "https://github.com/googlefonts/b612",
       "rev": "48ac6ba67ecab8123e8e36d6aa05367db0c7b638",
       "config": "google/fonts/ofl/b612mono/config.yaml",
       "config_is_external": true
@@ -8007,44 +8007,44 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/shinntype/bellefair",
+      "repo_url": "https://github.com/googlefonts/bellefair",
       "rev": "879a39cbf0b78b01a14f7f750927a075da4055f8",
       "config": "google/fonts/ofl/bellefair/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/silnrsi/font-abyssinica",
+      "repo_url": "https://github.com/googlefonts/font-abyssinica",
       "rev": "1f7e65b0e7367681198c980647b3049559ebefa0",
       "config": "google/fonts/ofl/abyssinicasil/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/silnrsi/font-akatab",
+      "repo_url": "https://github.com/googlefonts/font-akatab",
       "rev": "54e989b80bf4c99a2b16dc40710083b2b80ebaef",
       "config": "google/fonts/ofl/akatab/config.yaml",
       "config_is_external": true,
       "has_rev_conflict": true
     },
     {
-      "repo_url": "https://github.com/silnrsi/font-akatab",
+      "repo_url": "https://github.com/googlefonts/font-akatab",
       "rev": "faaa0ba74f0709b88969d83888508271d0a2f627",
       "config": "google/fonts/ofl/tirra/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/silnrsi/font-alkalami",
+      "repo_url": "https://github.com/googlefonts/font-alkalami",
       "rev": "aac8fee84607803af27a8c3bdae12056b0ba0aec",
       "config": "google/fonts/ofl/alkalami/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/silnrsi/font-andika",
+      "repo_url": "https://github.com/googlefonts/font-andika",
       "rev": "ca568520c61193de89a795ca676b6978fb435759",
       "config": "google/fonts/ofl/andika/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/silnrsi/font-annapurna",
+      "repo_url": "https://github.com/googlefonts/font-annapurna",
       "rev": "5bd915dff1934cf36041d7766784347713c812a3",
       "config": "google/fonts/ofl/annapurnasil/config.yaml",
       "config_is_external": true
@@ -8277,7 +8277,7 @@
       "config": "sources/config.yaml"
     },
     {
-      "repo_url": "https://github.com/suman51284/Alkatra",
+      "repo_url": "https://github.com/googlefonts/Alkatra",
       "rev": "0192cbf706f1dc560534c73153fd0e566323b31e",
       "config": "Sources/config.yaml"
     },
@@ -8411,7 +8411,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/theseunbadejo/Agu-Display",
+      "repo_url": "https://github.com/googlefonts/Agu-Display",
       "rev": "d520ebead8de4091a82040fe3d8f94d84c38c66f",
       "config": "sources/config.yaml"
     },
@@ -8514,7 +8514,7 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/usted/Albert-Sans",
+      "repo_url": "https://github.com/googlefonts/Albert-Sans",
       "rev": "f7f46082233f5a29cb71d6ae1d8d0ef9c7962d6c",
       "config": "sources/config.yaml"
     },
@@ -8525,13 +8525,13 @@
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/vaishnavimurthy/Akaya-Kanadaka",
+      "repo_url": "https://github.com/googlefonts/Akaya-Kanadaka",
       "rev": "24f25461789ee8642e184b43dd6d5d04ea7f49d1",
       "config": "google/fonts/ofl/akayakanadaka/config.yaml",
       "config_is_external": true
     },
     {
-      "repo_url": "https://github.com/vaishnavimurthy/Akaya-Telivigala",
+      "repo_url": "https://github.com/googlefonts/Akaya-Telivigala",
       "rev": "93b31e45b69178ecfdb48981a5aa8a8b33bb0340",
       "config": "google/fonts/ofl/akayatelivigala/config.yaml",
       "config_is_external": true
