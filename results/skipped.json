@@ -37,8 +37,8 @@
       "silnrsi/font-kanchenjunga/$VIRTUAL/google/fonts/ofl/kanchenjunga/config.yaml": "19a3efac0c",
       "silnrsi/font-kayphodu/$VIRTUAL/google/fonts/ofl/kayphodu/config.yaml": "4c49d8ac7a",
       "silnrsi/font-kedebideri/$VIRTUAL/google/fonts/ofl/kedebideri/config.yaml": "4973b2e025",
-      "silnrsi/font-lateef/$VIRTUAL/google/fonts/ofl/lateef/config.yaml": "d682ea7cc0",
-      "silnrsi/font-lisu-bosa/$VIRTUAL/google/fonts/ofl/lisubosa/config.yaml": "95b4da9504",
+      "googlefonts/font-lateef/$VIRTUAL/google/fonts/ofl/lateef/config.yaml": "d682ea7cc0",
+      "googlefonts/font-lisu-bosa/$VIRTUAL/google/fonts/ofl/lisubosa/config.yaml": "95b4da9504",
       "silnrsi/font-mingzat/$VIRTUAL/google/fonts/ofl/mingzat/config.yaml": "613ac08e03",
       "silnrsi/font-namdhinggo/$VIRTUAL/google/fonts/ofl/namdhinggo/config.yaml": "0523659e89",
       "silnrsi/font-narnoor/$VIRTUAL/google/fonts/ofl/narnoor/config.yaml": "53fa5d8f5c",
@@ -77,11 +77,11 @@
     "configs": {
       "itfoundry/Poppins/$VIRTUAL/google/fonts/ofl/poppins/config.yaml": "738d9d691b",
       "itfoundry/hind-colombo/$VIRTUAL/google/fonts/ofl/hindcolombo/config.yaml": "3cf4e8b840",
-      "itfoundry/hind-guntur/$VIRTUAL/google/fonts/ofl/hindguntur/config.yaml": "d1f95f8d9a",
+      "googlefonts/hind-guntur/$VIRTUAL/google/fonts/ofl/hindguntur/config.yaml": "d1f95f8d9a",
       "itfoundry/hind-jalandhar/$VIRTUAL/google/fonts/ofl/hindjalandhar/config.yaml": "6d0af0d80b",
       "itfoundry/hind-kochi/$VIRTUAL/google/fonts/ofl/hindkochi/config.yaml": "57ad6793ac",
-      "itfoundry/hind-madurai/$VIRTUAL/google/fonts/ofl/hindmadurai/config.yaml": "3f3bd22248",
-      "itfoundry/hind-mysuru/$VIRTUAL/google/fonts/ofl/hindmysuru/config.yaml": "7d7fe4cfa6",
+      "googlefonts/hind-madurai/$VIRTUAL/google/fonts/ofl/hindmadurai/config.yaml": "3f3bd22248",
+      "googlefonts/hind-mysuru/$VIRTUAL/google/fonts/ofl/hindmysuru/config.yaml": "7d7fe4cfa6",
       "itfoundry/hind-siliguri/$VIRTUAL/google/fonts/ofl/hindsiliguri/config.yaml": "affb7dbd00",
       "itfoundry/hind-vadodara/$VIRTUAL/google/fonts/ofl/hindvadodara/config.yaml": "d1972e4ebe",
       "itfoundry/kumar/$VIRTUAL/google/fonts/ofl/kumarone/config.yaml": "551e277f8f",
@@ -103,7 +103,7 @@
       "googlefonts/Cairo/sources/cairoplay.yaml": "73d16933c6",
       "RedHatOfficial/Overpass/sources/config.yaml": "c580d28bfa",
       "TikTok/TikTokSans/sources/config.yaml": "1cfe2b707a",
-      "aaronbell/LxgwWenkaiTC/sources/project.yaml": "a5cf76f5bd",
+      "googlefonts/LxgwWenkaiTC/sources/project.yaml": "a5cf76f5bd",
       "aaronbell/signika/sources/config.yaml": "bd066259b5",
       "arrowtype/shantell-sans/$VIRTUAL/google/fonts/ofl/shantellsans/config.yaml": "68f5eca149",
       "googlefonts/sawarabi-mincho/sources/config.yaml": "8bd1525717",
@@ -148,10 +148,10 @@
   },
   {
     "configs": {
-      "FontKai-Kaisei/Kaisei/$VIRTUAL/google/fonts/ofl/kaiseidecol/config.yaml": "b396c906d6",
-      "FontKai-Kaisei/Kaisei/$VIRTUAL/google/fonts/ofl/kaiseiharunoumi/config.yaml": "b396c906d6",
-      "FontKai-Kaisei/Kaisei/$VIRTUAL/google/fonts/ofl/kaiseiopti/config.yaml": "b396c906d6",
-      "FontKai-Kaisei/Kaisei/$VIRTUAL/google/fonts/ofl/kaiseitokumin/config.yaml": "b396c906d6"
+      "googlefonts/Kaisei/$VIRTUAL/google/fonts/ofl/kaiseidecol/config.yaml": "b396c906d6",
+      "googlefonts/Kaisei/$VIRTUAL/google/fonts/ofl/kaiseiharunoumi/config.yaml": "b396c906d6",
+      "googlefonts/Kaisei/$VIRTUAL/google/fonts/ofl/kaiseiopti/config.yaml": "b396c906d6",
+      "googlefonts/Kaisei/$VIRTUAL/google/fonts/ofl/kaiseitokumin/config.yaml": "b396c906d6"
     },
     "reason": "the repo's build.py merges the glyphs of the shared Kaisei-Shared source into each family's masters and replaces their features with sources/features.fea before compiling; crater builds each family's .glyphs alone",
     "link": "https://github.com/FontKai-Kaisei/Kaisei/blob/b396c906d67ddbfde60c2c78588f8de00b46c891/build.py#L21-L47"
@@ -168,7 +168,7 @@
     "configs": {
       "Etcetera-Type-Co/Trispace/$VIRTUAL/google/fonts/ofl/trispace/config.yaml": "8f332ade4a",
       "huertatipografica/piazzolla/$VIRTUAL/google/fonts/ofl/piazzolla/config.yaml": "fbd775f98a",
-      "indestructible-type/Jost/$VIRTUAL/google/fonts/ofl/jost/config.yaml": "35f141c970"
+      "googlefonts/Jost/$VIRTUAL/google/fonts/ofl/jost/config.yaml": "35f141c970"
     },
     "reason": "the repo's build script rewrites the design space before compiling: Piazzolla's tools/processDesignSpace.py remaps wght and generates the opsz masters from re-spaced, scaled copies; Jost's scripts/build-GF.sh compiles a sed-rewritten copy of sources/ with regenerated italic masters and instances; Trispace's build-vf.sh compiles a hand-written designspace that puts the masters at wght 800 and wdth 125 where the .glyphs says 900 and 200; crater builds the committed sources",
     "link": "https://github.com/huertatipografica/piazzolla/blob/fbd775f98a0a27570de0eaf20206860021c68b6b/tools/processDesignSpace.py"
