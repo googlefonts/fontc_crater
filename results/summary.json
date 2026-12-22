@@ -18375,5 +18375,28 @@
     "reused_unchanged_results": 0,
     "reused_cached_results": 3885,
     "reused_fontmake_failures": 444
+  },
+  {
+    "began": "2026-12-22T04:01:39.940894Z",
+    "finished": "2026-12-22T06:01:19.548728Z",
+    "fontc_rev": "0d1aabd3",
+    "pip_freeze_sha": "967071ec9782b9ad02f491b9438c7b6962c85e56  -",
+    "results_file": "2026-12-18-165455.json",
+    "input_file_sha": "f4bc98e4fc79e9ec55656a902bf658eb7c350800  /Users/rofls/dev/projects/fontville/fontc_crater/targets.json",
+    "stats": {
+      "total_targets": 4471,
+      "identical": 3611,
+      "produced_diff": 181,
+      "fontc_failed": 58,
+      "fontmake_failed": 92,
+      "both_failed": 216,
+      "other_failure": 5,
+      "accepted_failure": 308,
+      "diff_perc_including_failures": 91.656075,
+      "diff_perc_excluding_failures": 99.94575
+    },
+    "reused_unchanged_results": 0,
+    "reused_cached_results": 3,
+    "reused_fontmake_failures": 6
   }
 ]
